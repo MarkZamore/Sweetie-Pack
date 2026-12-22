@@ -1,6 +1,6 @@
 """Validate the exact author stage and approved active payload before publication."""
 from pathlib import Path
-import argparse, json, hashlib, runpy, subprocess, sys
+import io, zipfile, argparse, json, hashlib, runpy, subprocess, sys
 root=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser()
 parser.add_argument('--stage',type=Path,required=True)
@@ -33,7 +33,8 @@ runpy.run_path(str(root/'tools/network_logging_policy.py'))['verify'](root)
 subprocess.run([sys.executable,'-B',root/'tools/qa/controls.py'],check=True)
 revision=subprocess.check_output(['git','-C',root,'rev-parse','HEAD'],text=True).strip()
 require(not subprocess.check_output(['git','-C',root,'status','--porcelain']),'Commit reviewed source first')
-card=json.loads(pack_library.build_library(stage/'game',revision,metadata_root=root))
+with zipfile.ZipFile(io.BytesIO(pack_library.build_library(stage/'game',revision,metadata_root=root))) as bundle:
+    card=json.loads(bundle.read('library.json'))
 require(card['name']=='Sweetie Pack' and card['relativePath']==card['name'] and card['id']=='minecraft-26','Wrong card')
 require(sum(x['isLoadedMod'] for x in card['mods'])==len(read(root/'library/loaded-mods.json')['mods']),'Unexpected loaded mod count')
 if not args.verify_only:
