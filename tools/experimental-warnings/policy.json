@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "policy": "skip-experimental-world-confirmation-v1",
+  "platform": {
+    "minecraftVersion": "1.20.1",
+    "loader": {
+      "type": "forge",
+      "version": "47.4.10"
+    }
+  },
+  "files": {
+    "config/lanminecraft/experimental-world-confirmation.jar": {
+      "sizeBytes": 385429,
+      "sha256": "50e0efc2d4850105b8e7dfa6fdfad39c48b1a86f39cd1234e7b066f15fd666cf"
+    },
+    "launcher/jvm-args.txt": {
+      "sizeBytes": 111,
+      "sha256": "6d1dd3ea430f376463bda0836f9b2cdcb5ee6d032c17b1fdf9100b647d5323d2"
+    },
+    "launcher/pack-owned.txt": {
+      "sizeBytes": 74,
+      "sha256": "6157be94a8289c8638cff19b3428ad3c634b25ca744080ccd210b71a3dbd3ed1"
+    }
+  },
+  "sources": {},
+  "nativeProof": "Forge 47.4.10 WorldOpenFlows.m_269260_ IF_ACMPEQ -> stable continuation at offset 85, deprecated path unchanged."
+}

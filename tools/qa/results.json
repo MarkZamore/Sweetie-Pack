@@ -1,0 +1,348 @@
+{
+  "platform": "1.20.1 Forge 47.4.10 Temurin 17.0.20.1+1",
+  "reopenInputSha256": "99800e6e7da53b87d6fb11107dbccfab017ed2373ff9e490f42ee2a17ddbaa8c",
+  "runs": {
+    "host": {
+      "events": [
+        {
+          "kind": "started",
+          "utc": "2026-12-22T04:54:23.765733400Z",
+          "world": "LanMcSteamQa120",
+          "twoAccounts": "NOT RUN",
+          "transforms": false,
+          "computerUse": false,
+          "minecraft": "1.20.1"
+        },
+        {
+          "kind": "window_title",
+          "utc": "2026-12-22T04:55:02.276999900Z",
+          "matches": true,
+          "expected": "Sweetie Pack",
+          "phase": "startup",
+          "actual": "Sweetie Pack",
+          "nativeWindow": true
+        },
+        {
+          "kind": "world_created",
+          "utc": "2026-12-22T04:56:20.945616300Z",
+          "gameMode": "SURVIVAL",
+          "commands": false
+        },
+        {
+          "kind": "window_title",
+          "utc": "2026-12-22T04:56:20.994125Z",
+          "matches": true,
+          "expected": "Sweetie Pack",
+          "phase": "world_before_steam",
+          "actual": "Sweetie Pack",
+          "nativeWindow": true
+        },
+        {
+          "kind": "pause_before_publish",
+          "utc": "2026-12-22T04:56:21.024829700Z",
+          "nativeButtonCallback": true,
+          "shareToLan": 1,
+          "worldSettingsOrCheats": false
+        },
+        {
+          "kind": "published",
+          "utc": "2026-12-22T04:56:21.106327100Z",
+          "nativeListener": true,
+          "settingsClosedOnPublication": true
+        },
+        {
+          "kind": "native_permissions",
+          "utc": "2026-12-22T04:56:22.167434Z",
+          "syntheticGuest": true,
+          "actualPlayerList": true,
+          "checks": {
+            "hostBefore": false,
+            "savedAllowsCommands": false,
+            "hostAfter": false,
+            "savedSurvivalMode": true,
+            "guestAfter": false,
+            "guestBefore": false
+          }
+        },
+        {
+          "kind": "pause_after_publish",
+          "utc": "2026-12-22T04:56:22.255165300Z",
+          "reports": true,
+          "shareToLanGone": true,
+          "worldSettingsOrCheats": false
+        },
+        {
+          "kind": "chat",
+          "utc": "2026-12-22T04:56:22.432672500Z",
+          "privateEndpointRecorded": false,
+          "greenCopyableAddress": true,
+          "readyLines": 1,
+          "redCloseAction": true,
+          "blueInviteAction": true,
+          "localPortLines": 1,
+          "nativeLocalHistory": true
+        },
+        {
+          "kind": "window_title",
+          "utc": "2026-12-22T04:56:22.448189500Z",
+          "matches": true,
+          "expected": "Sweetie Pack",
+          "phase": "world_after_steam",
+          "actual": "Sweetie Pack",
+          "nativeWindow": true
+        },
+        {
+          "kind": "steam_lobby_metadata",
+          "utc": "2026-12-22T04:56:22.454717400Z",
+          "matchesWorldName": true,
+          "secondAccountDiscovery": "NOT RUN",
+          "matchesLauncherPlayer": true,
+          "actualSteamLobby": true,
+          "displayFlag": true
+        },
+        {
+          "kind": "world_saved",
+          "utc": "2026-12-22T04:56:28.524891200Z",
+          "levelDatBytes": 187782,
+          "levelDatSha256": "08d51cdf1f0c73d85c07254a4239a1c33a3f44f7aec6745f791752b48ef913ad"
+        },
+        {
+          "kind": "complete",
+          "utc": "2026-12-22T04:56:28.525892600Z",
+          "nativeSteamHost": "PASS",
+          "guestConnection": "NOT RUN"
+        }
+      ],
+      "errorCount": 83,
+      "modCountIncludingPlatformAndTransport": 106
+    },
+    "reopen": {
+      "events": [
+        {
+          "kind": "started",
+          "utc": "2026-12-22T04:57:01.045449700Z",
+          "twoAccounts": "NOT RUN",
+          "transforms": false,
+          "computerUse": false,
+          "minecraft": "1.20.1",
+          "world": "LanMcSteamQa120"
+        },
+        {
+          "kind": "window_title",
+          "utc": "2026-12-22T04:57:35.339911Z",
+          "phase": "startup",
+          "actual": "Sweetie Pack",
+          "nativeWindow": true,
+          "matches": true,
+          "expected": "Sweetie Pack"
+        },
+        {
+          "kind": "world_reopened",
+          "utc": "2026-12-22T04:57:52.143540100Z",
+          "gameMode": "SURVIVAL",
+          "commands": false
+        },
+        {
+          "kind": "window_title",
+          "utc": "2026-12-22T04:57:52.427179300Z",
+          "phase": "world_before_steam",
+          "actual": "Sweetie Pack",
+          "nativeWindow": true,
+          "matches": true,
+          "expected": "Sweetie Pack"
+        },
+        {
+          "kind": "pause_before_publish",
+          "utc": "2026-12-22T04:57:52.484023200Z",
+          "nativeButtonCallback": true,
+          "shareToLan": 1,
+          "worldSettingsOrCheats": false
+        },
+        {
+          "kind": "published",
+          "utc": "2026-12-22T04:57:52.641845100Z",
+          "nativeListener": true,
+          "settingsClosedOnPublication": true
+        },
+        {
+          "kind": "native_permissions",
+          "utc": "2026-12-22T04:57:54.470636800Z",
+          "checks": {
+            "savedSurvivalMode": true,
+            "guestAfter": false,
+            "guestBefore": false,
+            "hostBefore": false,
+            "savedAllowsCommands": false,
+            "hostAfter": false
+          },
+          "syntheticGuest": true,
+          "actualPlayerList": true
+        },
+        {
+          "kind": "pause_after_publish",
+          "utc": "2026-12-22T04:57:54.498538Z",
+          "reports": true,
+          "shareToLanGone": true,
+          "worldSettingsOrCheats": false
+        },
+        {
+          "kind": "chat",
+          "utc": "2026-12-22T04:57:54.564691500Z",
+          "blueInviteAction": true,
+          "localPortLines": 1,
+          "nativeLocalHistory": true,
+          "privateEndpointRecorded": false,
+          "greenCopyableAddress": true,
+          "readyLines": 1,
+          "redCloseAction": true
+        },
+        {
+          "kind": "window_title",
+          "utc": "2026-12-22T04:57:54.566689Z",
+          "phase": "world_after_steam",
+          "actual": "Sweetie Pack",
+          "nativeWindow": true,
+          "matches": true,
+          "expected": "Sweetie Pack"
+        },
+        {
+          "kind": "steam_lobby_metadata",
+          "utc": "2026-12-22T04:57:54.688899400Z",
+          "actualSteamLobby": true,
+          "displayFlag": true,
+          "matchesWorldName": true,
+          "secondAccountDiscovery": "NOT RUN",
+          "matchesLauncherPlayer": true
+        },
+        {
+          "kind": "world_saved",
+          "utc": "2026-12-22T04:58:10.845729900Z",
+          "levelDatSha256": "94f9c1a78d7f0a8aa01270abcb670b8ae7d125a0c343a52b58147198a8e7faa8",
+          "levelDatBytes": 188878
+        },
+        {
+          "kind": "complete",
+          "utc": "2026-12-22T04:58:10.846730200Z",
+          "guestConnection": "NOT RUN",
+          "nativeSteamHost": "PASS"
+        }
+      ],
+      "errorCount": 83,
+      "modCountIncludingPlatformAndTransport": 106
+    },
+    "commands": {
+      "events": [
+        {
+          "kind": "started",
+          "utc": "2026-12-22T04:58:29.841466900Z",
+          "world": "LanMcSteamQa120Commands",
+          "twoAccounts": "NOT RUN",
+          "transforms": false,
+          "computerUse": false,
+          "minecraft": "1.20.1"
+        },
+        {
+          "kind": "window_title",
+          "utc": "2026-12-22T04:59:08.254806600Z",
+          "expected": "Sweetie Pack",
+          "phase": "startup",
+          "actual": "Sweetie Pack",
+          "nativeWindow": true,
+          "matches": true
+        },
+        {
+          "kind": "world_created",
+          "utc": "2026-12-22T05:00:06.595024300Z",
+          "commands": true,
+          "gameMode": "SURVIVAL"
+        },
+        {
+          "kind": "window_title",
+          "utc": "2026-12-22T05:00:10.005659200Z",
+          "expected": "Sweetie Pack",
+          "phase": "world_before_steam",
+          "actual": "Sweetie Pack",
+          "nativeWindow": true,
+          "matches": true
+        },
+        {
+          "kind": "pause_before_publish",
+          "utc": "2026-12-22T05:00:10.085271900Z",
+          "nativeButtonCallback": true,
+          "shareToLan": 1,
+          "worldSettingsOrCheats": false
+        },
+        {
+          "kind": "published",
+          "utc": "2026-12-22T05:00:10.227116300Z",
+          "nativeListener": true,
+          "settingsClosedOnPublication": true
+        },
+        {
+          "kind": "native_permissions",
+          "utc": "2026-12-22T05:00:10.999454800Z",
+          "actualPlayerList": true,
+          "checks": {
+            "savedSurvivalMode": true,
+            "guestAfter": true,
+            "guestBefore": true,
+            "hostBefore": true,
+            "savedAllowsCommands": true,
+            "hostAfter": true
+          },
+          "syntheticGuest": true
+        },
+        {
+          "kind": "pause_after_publish",
+          "utc": "2026-12-22T05:00:11.019259Z",
+          "reports": true,
+          "shareToLanGone": true,
+          "worldSettingsOrCheats": false
+        },
+        {
+          "kind": "chat",
+          "utc": "2026-12-22T05:00:11.432219600Z",
+          "redCloseAction": true,
+          "blueInviteAction": true,
+          "localPortLines": 1,
+          "nativeLocalHistory": true,
+          "privateEndpointRecorded": false,
+          "greenCopyableAddress": true,
+          "readyLines": 1
+        },
+        {
+          "kind": "window_title",
+          "utc": "2026-12-22T05:00:11.532107500Z",
+          "expected": "Sweetie Pack",
+          "phase": "world_after_steam",
+          "actual": "Sweetie Pack",
+          "nativeWindow": true,
+          "matches": true
+        },
+        {
+          "kind": "steam_lobby_metadata",
+          "utc": "2026-12-22T05:00:11.537305300Z",
+          "matchesLauncherPlayer": true,
+          "actualSteamLobby": true,
+          "displayFlag": true,
+          "matchesWorldName": true,
+          "secondAccountDiscovery": "NOT RUN"
+        },
+        {
+          "kind": "world_saved",
+          "utc": "2026-12-22T05:00:15.873285600Z",
+          "levelDatBytes": 187837,
+          "levelDatSha256": "547764805565d8c6a8177a097cdd65840526b07898613ebe865804bc5ae5b565"
+        },
+        {
+          "kind": "complete",
+          "utc": "2026-12-22T05:00:15.874293700Z",
+          "guestConnection": "NOT RUN",
+          "nativeSteamHost": "PASS"
+        }
+      ],
+      "errorCount": 83,
+      "modCountIncludingPlatformAndTransport": 106
+    }
+  }
+}

@@ -1,0 +1,765 @@
+{
+  "mods/Aquaculture-1.20.1-2.5.7.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aquaculture",
+    "credit": "Aquaculture 2 (by Shadow)",
+    "projectId": 60028,
+    "fileId": 7331172,
+    "sha256": "4c96cf0dd3363a8e15f9ef6b6bfc00ac7d4791e8e9eeebe19b8092c59e800f8f"
+  },
+  "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "credit": "Mouse Tweaks (by YaLTeR)",
+    "projectId": 60089,
+    "fileId": 5338457,
+    "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08"
+  },
+  "mods/BiomesOPlenty-1.20.1-18.0.0.592.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty",
+    "credit": "Biomes O' Plenty (by Forstride)",
+    "projectId": 220318,
+    "fileId": 4617259,
+    "sha256": "c587b49931e62f89c2673936a5e7269c6daabb713dbcc30813cb0f76da37e01d"
+  },
+  "mods/twilightforest-1.20.1-4.3.2508-universal.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest",
+    "credit": "The Twilight Forest (by Benimatic)",
+    "projectId": 227639,
+    "fileId": 5468648,
+    "sha256": "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778"
+  },
+  "mods/AI-Improvements-1.20-0.5.2.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ai-improvements",
+    "credit": "AI Improvements (by QueenOfMissiles)",
+    "projectId": 233019,
+    "fileId": 4578262,
+    "sha256": "575a4a8e00f982c064d54bb3e73e5cda2d14414de054a471a3daf3f58bdf560a"
+  },
+  "mods/coroutil-forge-1.20.1-1.3.7.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/coroutil",
+    "credit": "CoroUtil (by Corosus)",
+    "projectId": 237749,
+    "fileId": 5096038,
+    "sha256": "11448808a42c17425cf2ea39701841008683d6ad6e2838a34eef0253251a870f"
+  },
+  "mods/zombieawareness-1.20.1-1.13.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/zombie-awareness",
+    "credit": "Zombie Awareness (by Corosus)",
+    "projectId": 237754,
+    "fileId": 5096285,
+    "sha256": "4f5104f7d29e1d065364d2483885f3751da2bef09a734cead2fce81c82c46586"
+  },
+  "mods/jei-1.20.1-forge-15.20.0.112.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jei",
+    "credit": "Just Enough Items (JEI) (by mezz)",
+    "projectId": 238222,
+    "fileId": 6600311,
+    "sha256": "2d3a86f503dbde51afa5142951525c37e227016ce8d9e7dfd10bbdd9233f0204"
+  },
+  "mods/gravestone-forge-1.20.1-1.0.35.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/gravestone-mod",
+    "credit": "GraveStone Mod (by henkelmax)",
+    "projectId": 238551,
+    "fileId": 7099725,
+    "sha256": "3d31bd224bc1f9055c502cf675416ae8046dbc15bf2db6627e26a032da437e85"
+  },
+  "mods/appleskin-forge-mc1.20.1-2.5.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/appleskin",
+    "credit": "AppleSkin (by squeek502)",
+    "projectId": 248787,
+    "fileId": 4770828,
+    "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426"
+  },
+  "mods/xaerominimap-forge-1.20.1-26.4.2.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap",
+    "credit": "Xaero's Minimap (by xaero96)",
+    "projectId": 263420,
+    "fileId": 8449808,
+    "sha256": "8143f332ed20a61a518692b42c793e021b6bd2d0d9d61cf3938fb9cfa07eb59c"
+  },
+  "mods/AgeOfWeapons - Reforged v.1.3.2c.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/age-of-weapons",
+    "credit": "Age of Weapons (by XxRexRaptorxX)",
+    "projectId": 265090,
+    "fileId": 6500100,
+    "sha256": "7cdd3830e40d4d7f5a2fb19dbad26097f49e1daebc67c55cad4acbb15fc50a1c"
+  },
+  "mods/Placebo-1.20.1-8.6.3.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/placebo",
+    "credit": "Placebo (by Shadows_of_Fire)",
+    "projectId": 283644,
+    "fileId": 6274231,
+    "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571"
+  },
+  "mods/Patchouli-1.20.1-85-FORGE.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/patchouli",
+    "credit": "Patchouli (by Vazkii)",
+    "projectId": 306770,
+    "fileId": 7731017,
+    "sha256": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5"
+  },
+  "mods/caelus-forge-3.2.0+1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/caelus",
+    "credit": "Caelus API (by TheIllusiveC4)",
+    "projectId": 308989,
+    "fileId": 5281700,
+    "sha256": "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368"
+  },
+  "mods/curios-forge-5.14.1+1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/curios",
+    "credit": "Curios API (by TheIllusiveC4)",
+    "projectId": 309927,
+    "fileId": 6418456,
+    "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
+  },
+  "mods/Apotheosis-1.20.1-7.4.8.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/apotheosis",
+    "credit": "Apotheosis (by Shadows_of_Fire)",
+    "projectId": 313970,
+    "fileId": 6461960,
+    "sha256": "5ed8c17cf62837bb649d1054e3e4fe93c4d9bdec98fe9f332e2637a260da30da"
+  },
+  "mods/xaeroworldmap-forge-1.20.1-1.45.0.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map",
+    "credit": "Xaero's World Map (by xaero96)",
+    "projectId": 317780,
+    "fileId": 8698646,
+    "sha256": "747e2f3c203f8c294887fe400184ad48c02df008e1d69ad7f7d01809853a7ba2"
+  },
+  "mods/travelersbackpack-forge-1.20.1-9.1.56.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/travelers-backpack",
+    "credit": "Traveler's Backpack (by Tiviacz1337)",
+    "projectId": 321117,
+    "fileId": 8486646,
+    "sha256": "04e7b39179e95f1a69107a07a63d7bce52243149edffa3b03cfe6eb23503579e"
+  },
+  "shaderpacks/BSL_v8.4.zip": {
+    "url": "https://www.curseforge.com/minecraft/shaders/bsl-shaders",
+    "credit": "BSL Shaders (by capttatsu)",
+    "projectId": 322506,
+    "fileId": 5905130,
+    "sha256": "f57821c6f0d744ca72b41d3ad9762452e53d5b0eb3a888c0636ad29b7d0d1548"
+  },
+  "mods/Jade-1.20.1-Forge-11.13.3.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jade",
+    "credit": "Jade 🔍 (by Snownee)",
+    "projectId": 324717,
+    "fileId": 8479276,
+    "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4"
+  },
+  "mods/callablehorses-1.20.1-1.3.0.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/callable-horses",
+    "credit": "Callable Horses (by Tschipp)",
+    "projectId": 331746,
+    "fileId": 4730035,
+    "sha256": "7f28c7d5255292c08cdf200295fd5c92689a5009a056e7a47c255e97d9de520b"
+  },
+  "mods/citadel-2.6.3-1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/citadel",
+    "credit": "Citadel (by sbom_xela)",
+    "projectId": 331936,
+    "fileId": 7476570,
+    "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce"
+  },
+  "mods/collective-1.20.1-8.39.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/collective",
+    "credit": "Collective (by Serilum)",
+    "projectId": 342584,
+    "fileId": 8341458,
+    "sha256": "594bc5d40f2a3fec1ad95732524f65e01a27ac2abeb9d59889cd9f01fd8db6cb"
+  },
+  "mods/cloth-config-11.1.136-forge.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cloth-config",
+    "credit": "Cloth Config API (Fabric/Forge/NeoForge) (by shedaniel)",
+    "projectId": 348521,
+    "fileId": 5729105,
+    "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2"
+  },
+  "mods/whisperwoods-1.20.1-2.1.2-forge.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/whisperwoods",
+    "credit": "Whisperwoods (by itsmeowdev)",
+    "projectId": 349597,
+    "fileId": 5695203,
+    "sha256": "211f99245543494e063ce64a8d4f964a0999df6adb53304d259d97413406358c"
+  },
+  "mods/kotlinforforge-4.12.0-all.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge",
+    "credit": "Kotlin for Forge (by thedarkcolour)",
+    "projectId": 351264,
+    "fileId": 7291067,
+    "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae"
+  },
+  "mods/inventoryhud.forge.1.20.1-3.4.26.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge",
+    "credit": "Inventory HUD+ (by dmitrylovin)",
+    "projectId": 357540,
+    "fileId": 5639966,
+    "sha256": "01d9a2d1e26fffff78eb47f3e4837189e7567dde849810b1bf6d278520c1e971"
+  },
+  "mods/incubation-1.20.1-4.0.4.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/incubation",
+    "credit": "Incubation (by TeamAbnormals)",
+    "projectId": 361718,
+    "fileId": 6133781,
+    "sha256": "1fd211be85e00b8aadd5ac07f99d5e3d7b70e1d1fe411ac49a268ee89526d8dc"
+  },
+  "shaderpacks/UShader_v2.2.zip": {
+    "url": "https://www.curseforge.com/minecraft/shaders/ushader",
+    "credit": "UShader (by RRe36)",
+    "projectId": 363825,
+    "fileId": 6247611,
+    "sha256": "89afb9c0a7ad56810b01c4113a24443f312fd614647031c5ab01c6e6dc975419"
+  },
+  "mods/treeharvester-1.20.1-9.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tree-harvester",
+    "credit": "Tree Harvester (by Serilum)",
+    "projectId": 367178,
+    "fileId": 6184914,
+    "sha256": "97632ffc055a41970ad3d3390ea726d6629636abe7c07321a0eb94cfea21d186"
+  },
+  "mods/blueprint-1.20.1-7.1.4.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/blueprint",
+    "credit": "Blueprint (by TeamAbnormals)",
+    "projectId": 382216,
+    "fileId": 8048579,
+    "sha256": "41152bfac14637edbf3dd868e92c19a48c6c0a25513a2ecdada2366593c883c0"
+  },
+  "shaderpacks/ComplementaryUnbound_r5.8.1.zip": {
+    "url": "https://www.curseforge.com/minecraft/shaders/complementary-unbound",
+    "credit": "Complementary Shaders - Unbound (by EminGT)",
+    "projectId": 385587,
+    "fileId": 8123288,
+    "sha256": "bb89b1fc54687d4147a837fb2e3c3f7261a13bee51819761e9b6a91cb7915965"
+  },
+  "mods/geckolib-forge-1.20.1-4.8.4.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/geckolib",
+    "credit": "GeckoLib (by Gecko)",
+    "projectId": 388172,
+    "fileId": 8285794,
+    "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747"
+  },
+  "mods/polymorph-forge-0.49.10+1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/polymorph",
+    "credit": "Polymorph (Fabric/Forge/Quilt) (by TheIllusiveC4)",
+    "projectId": 388800,
+    "fileId": 6450982,
+    "sha256": "cbe63a0a1cb6ae8dbc0e29bb96d149a137cd4e714b295fa49d230994091d157f"
+  },
+  "mods/FarmersDelight-1.20.1-1.3.3.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight",
+    "credit": "Farmer's Delight (by vectorwing)",
+    "projectId": 398521,
+    "fileId": 8672742,
+    "sha256": "a287d9fc0315c1958d0582c4585468e3c0b9f7dbbff54898189068f3c96c01dd"
+  },
+  "resourcepacks/Better_Dogs_V0.41.zip": {
+    "url": "https://www.curseforge.com/minecraft/texture-packs/better-dogs",
+    "credit": "Better Dogs (by mrblueyeti)",
+    "projectId": 407973,
+    "fileId": 5326126,
+    "sha256": "27f19f08cd13a42786722dc18b0a14aaf83411b9a3e4efa51f3f92caa3bb3523"
+  },
+  "mods/supplementaries-1.20-3.1.43-forge.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/supplementaries",
+    "credit": "Supplementaries (by MehVahdJukaar)",
+    "projectId": 412082,
+    "fileId": 7884611,
+    "sha256": "6132fc23a2fe1da0ca57439b35526ee9a1a8d898397ff8e61b2d08fb951cdf6a"
+  },
+  "mods/architectury-9.2.14-forge.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/architectury-api",
+    "credit": "Architectury API (by shedaniel)",
+    "projectId": 419699,
+    "fileId": 5137938,
+    "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+  },
+  "mods/YungsApi-1.20-Forge-4.0.6.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-api",
+    "credit": "YUNG's API (Forge/NeoForge) (by YUNGNICKYOUNG)",
+    "projectId": 421850,
+    "fileId": 5769971,
+    "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1"
+  },
+  "mods/alexsmobs-1.22.9.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs",
+    "credit": "Alex's Mobs (by sbom_xela)",
+    "projectId": 426558,
+    "fileId": 5698791,
+    "sha256": "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c"
+  },
+  "mods/ferritecore-6.0.1-forge.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ferritecore",
+    "credit": "FerriteCore ((Neo)Forge) (by malte0811)",
+    "projectId": 429235,
+    "fileId": 4810975,
+    "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+  },
+  "mods/notenoughanimations-forge-1.12.4-mc1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/not-enough-animations",
+    "credit": "Not Enough Animations (by tr7zw)",
+    "projectId": 433760,
+    "fileId": 8274895,
+    "sha256": "510537a4149e3e838077750dd94906e582195eb55200344077218bddddd688c7"
+  },
+  "mods/DungeonsArise-1.20.x-2.1.58-release.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise",
+    "credit": "When Dungeons Arise - Forge! (by Aureljz)",
+    "projectId": 442508,
+    "fileId": 4983862,
+    "sha256": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90"
+  },
+  "mods/configured-forge-1.20.1-2.2.3.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/configured",
+    "credit": "Configured (by MrCrayfish)",
+    "projectId": 457570,
+    "fileId": 5180900,
+    "sha256": "05dceddd57825f911135c929504ef320b75953d05e7dc918dba58a0574e5315f"
+  },
+  "mods/Chunky-1.3.146.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator-forge",
+    "credit": "Chunky (Forge/NeoForge) (by pop4959)",
+    "projectId": 485681,
+    "fileId": 5320028,
+    "sha256": "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141"
+  },
+  "mods/InventoryProfilesNext-forge-1.20-1.10.20.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/inventory-profiles-next",
+    "credit": "Inventory Profiles Next (by mirinimi)",
+    "projectId": 495267,
+    "fileId": 7565992,
+    "sha256": "2f664f23ed031f6cfacce01b0461c450e2248435936cb6b7e2e0463c6ec56343"
+  },
+  "mods/moonlight-1.20-2.16.34-forge.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/selene",
+    "credit": "Moonlight Lib (by MehVahdJukaar)",
+    "projectId": 499980,
+    "fileId": 8261419,
+    "sha256": "007c05ae799417ca7aa26669c5d97be9dface5b6fc27aca4ca8031cafe4ddd6e"
+  },
+  "mods/YungsBetterDungeons-1.20-Forge-4.0.4.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons",
+    "credit": "YUNG's Better Dungeons (Forge/NeoForge) (by YUNGNICKYOUNG)",
+    "projectId": 510089,
+    "fileId": 5271360,
+    "sha256": "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5"
+  },
+  "mods/skinlayers3d-forge-1.11.2-mc1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d",
+    "credit": "Skin Layers 3D (by tr7zw)",
+    "projectId": 521480,
+    "fileId": 8274803,
+    "sha256": "2d35eff3e2642e8a6f7fb4cc7461211699ee2e32b9644e0d3b3bd6ba1574551c"
+  },
+  "mods/The_Graveyard_3.1_(FORGE)_for_1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/the-graveyard-forge",
+    "credit": "The Graveyard (FORGE/NEOFORGE) (by LithiumPlus)",
+    "projectId": 531188,
+    "fileId": 5114579,
+    "sha256": "f26aace5460890b9a46094586530708517b58fc1e8752055882fd4f03912f07d"
+  },
+  "mods/framework-forge-1.20.1-0.8.0.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/framework",
+    "credit": "Framework (by MrCrayfish)",
+    "projectId": 549225,
+    "fileId": 7573740,
+    "sha256": "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0"
+  },
+  "mods/farmersrespite-1.20.1-2.1.2.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-respite",
+    "credit": "Farmer's Respite (by lumpazl)",
+    "projectId": 551453,
+    "fileId": 5543547,
+    "sha256": "21c15ef71f66684cbd94080e04649741bdf2b2ea6a6d542783e8961365d090bb"
+  },
+  "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/terrablender",
+    "credit": "TerraBlender (Forge) (by TheAdubbz)",
+    "projectId": 563928,
+    "fileId": 6290448,
+    "sha256": "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1"
+  },
+  "mods/ecologics-forge-1.20.1-2.2.7.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ecologics",
+    "credit": "Ecologics (by SameDifferent)",
+    "projectId": 570463,
+    "fileId": 8350221,
+    "sha256": "1d9f7d1f460c1550fc67687c71881f567e6e0f66bb852156e44580e880fe97f6"
+  },
+  "mods/oculus-mc1.20.1-1.8.0.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/oculus",
+    "credit": "Oculus (by Asek3)",
+    "projectId": 581495,
+    "fileId": 6020952,
+    "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
+  },
+  "mods/JadeAddons-1.20.1-Forge-5.5.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jade-addons",
+    "credit": "Jade Addons (Neo/Forge) (by Snownee)",
+    "projectId": 583345,
+    "fileId": 8203724,
+    "sha256": "faf39cd0326e5127004be0b0c96ba7d52fa40cf9c7f85854bd47e3ebfc402f4c"
+  },
+  "mods/Ribbits-1.20.1-Forge-3.0.5.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ribbits",
+    "credit": "Ribbits (by joosh_7889)",
+    "projectId": 622967,
+    "fileId": 7354928,
+    "sha256": "e04aa665df7e96844fe8833f29cc343feefac8ad7b949399d7b4a60475123e2b"
+  },
+  "mods/largemeals-1.20.1-1.3.0.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/large-meals-an-add-on-for-farmers-delight",
+    "credit": "Large Meals (An Add-on for Farmer's Delight) (by LostWiz08)",
+    "projectId": 625110,
+    "fileId": 5870553,
+    "sha256": "50c8eb0f04b590861df7a3eea1f57f35fd0d823c7a325aff8b9af813b5756c4b"
+  },
+  "shaderpacks/ComplementaryReimagined_r5.8.1.zip": {
+    "url": "https://www.curseforge.com/minecraft/shaders/complementary-reimagined",
+    "credit": "Complementary Shaders - Reimagined (by EminGT)",
+    "projectId": 627557,
+    "fileId": 8123287,
+    "sha256": "3f1cd389e717b2e62f58edff222059b9c60de71b14bb49b517eb58318ce35b15"
+  },
+  "mods/naturalist-5.0pre2+forge-1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/naturalist",
+    "credit": "Naturalist (by crispytwig)",
+    "projectId": 627986,
+    "fileId": 6322818,
+    "sha256": "2bdf7df54d5d0287016aa0f4228e426be74ce83a4ef30c7107d3010056a1d4d2"
+  },
+  "mods/bettercombat-forge-1.9.0+1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus",
+    "credit": "Better Combat [Fabric & Forge] (by daedelus_dev)",
+    "projectId": 639842,
+    "fileId": 7287334,
+    "sha256": "49c69dccf2c641246b4e3deca81ebac21f0ee119e81fc713b838b8e33569eea1"
+  },
+  "resourcepacks/Better_Farm_Animals_v0.08.zip": {
+    "url": "https://www.curseforge.com/minecraft/texture-packs/better-farm-animals",
+    "credit": "Better Farm Animals (by mrblueyeti)",
+    "projectId": 656215,
+    "fileId": 5621787,
+    "sha256": "24a100e291fc748257ed53f018972f1fc9f489c5e18ecfe0a5563bfd45d08fcb"
+  },
+  "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/playeranimator",
+    "credit": "playerAnimator (by KosmX)",
+    "projectId": 658587,
+    "fileId": 4587214,
+    "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691"
+  },
+  "mods/RegionsUnexploredForge-0.5.6+1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/regions-unexplored",
+    "credit": "Regions Unexplored (by Apollo)",
+    "projectId": 659110,
+    "fileId": 5558225,
+    "sha256": "5ba96a83d12c0e2eb3b22c0fa11262ff6d49ba8d2ebd03e1c59ab47ea7dcc2c6"
+  },
+  "mods/darkquesting-forge-1.20.1-1.1.7b.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/darkquesting",
+    "credit": "DarkQuesting - RPG Quests and Casino (by GamerPotion)",
+    "projectId": 661661,
+    "fileId": 6924858,
+    "sha256": "841571c554b1fbae0d50fabefc0a2ec03d13c2cd5fee4b629f36cfff82c7b141"
+  },
+  "shaderpacks/Solas Shader V3.7b.zip": {
+    "url": "https://www.curseforge.com/minecraft/shaders/solas-shader",
+    "credit": "Solas Shader (by Septonious)",
+    "projectId": 678384,
+    "fileId": 8713668,
+    "sha256": "b7dfe4c7353d677a92cc4c86b87bc0633f1014305d927ca6a482c303427bf825"
+  },
+  "mods/libIPN-forge-1.20-4.0.2.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/libipn",
+    "credit": "libIPN (by mirinimi)",
+    "projectId": 679177,
+    "fileId": 5208511,
+    "sha256": "cb96fa15eddc74c243677f7f5b6e3ecaa87bb33f4854ae0353646f304058add6"
+  },
+  "mods/tectonic-3.0.17-forge-1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tectonic",
+    "credit": "Tectonic (by Apollo)",
+    "projectId": 686836,
+    "fileId": 7197834,
+    "sha256": "c6de479b27cf090510de3f029918afc9fe17226981bd703e0002f7a25f4d8969"
+  },
+  "mods/DoggyTalentsNext-1.20.1-1.19.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/doggy-talents-next",
+    "credit": "Doggy Talents Next (by dashiedev)",
+    "projectId": 694492,
+    "fileId": 8726911,
+    "sha256": "4e4e0aeee636906dba48b0055cb44ec591308180f9bc509c9040b278a815cb96"
+  },
+  "mods/modernfix-forge-5.27.77+mc1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/modernfix",
+    "credit": "ModernFix (by embeddedt)",
+    "projectId": 790626,
+    "fileId": 8696268,
+    "sha256": "d4be9281c569eb761a5764a27c7733e6cb6a34adaff5392b711edf09bba32636"
+  },
+  "mods/oceansdelight-1.0.2-1.20.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/oceans-delight",
+    "credit": "Ocean's Delight (by scouter567)",
+    "projectId": 841262,
+    "fileId": 4652060,
+    "sha256": "ea6ae6bd1459046b7d7fd2c515a80b6966ff2c629bdf22d6298f0a73432b932d"
+  },
+  "mods/DragN_Bettas-1.20.1-1.3.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/dragns-bettas-aquatics",
+    "credit": "DragN’s Bettas & Aquatics! (by DragN0007)",
+    "projectId": 842591,
+    "fileId": 6511872,
+    "sha256": "ad1fe4cfdc5423cd2d709e7e1368bba0859fe8f527f1dc1c4193b15abddc92be"
+  },
+  "mods/cristellib-1.1.6-forge.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cristel-lib",
+    "credit": "Cristel Lib (by Cristelknight)",
+    "projectId": 856996,
+    "fileId": 5869180,
+    "sha256": "3856ad565ea45d6189452d813e2f021b365b686d3b1adae5f747c56a1e535d9f"
+  },
+  "resourcepacks/RTF_v.2.8.4_1.20.x.zip": {
+    "url": "https://www.curseforge.com/minecraft/texture-packs/rtf",
+    "credit": "Russian Translations and Fixes | Переводы модификаций на русский (by Exelerium)",
+    "projectId": 871190,
+    "fileId": 5099570,
+    "sha256": "fee98ce0d181d22ec9ab665092f6a7b0899a6d12d57893dda41e76eab097929e"
+  },
+  "mods/amendments-1.20-2.2.6.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/amendments",
+    "credit": "Amendments (by plantspookable)",
+    "projectId": 896746,
+    "fileId": 8657397,
+    "sha256": "46c7e1276bc77a0843267a6aeee381af61f16bedc7949447fff49eeb7aeb7917"
+  },
+  "mods/refurbished_furniture-forge-1.20.1-1.0.20.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture",
+    "credit": "MrCrayfish's Furniture Mod: Refurbished (by MrCrayfish)",
+    "projectId": 897116,
+    "fileId": 7110922,
+    "sha256": "480546202aa21fa07e6b1571f3e3263e5690e9804afb7c35984642bcf473bc6e"
+  },
+  "mods/YungsBetterJungleTemples-1.20-Forge-2.0.5.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-jungle-temples",
+    "credit": "YUNG's Better Jungle Temples (Forge/NeoForge) (by YUNGNICKYOUNG)",
+    "projectId": 897669,
+    "fileId": 5331760,
+    "sha256": "728c0a807742356887edf7d4f736b3870b7c84007ec9c495c27da1dc0b61078d"
+  },
+  "mods/ApothicAttributes-1.20.1-1.3.7.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/apothic-attributes",
+    "credit": "Apothic Attributes (by Shadows_of_Fire)",
+    "projectId": 898963,
+    "fileId": 5634071,
+    "sha256": "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a"
+  },
+  "mods/embeddium-0.3.31+mc1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/embeddium",
+    "credit": "Embeddium (by FiniteReality)",
+    "projectId": 908741,
+    "fileId": 5681725,
+    "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
+  },
+  "mods/Better_Dogs_X_Doggy_Talents_Next_v1.2.2 [Forge] - [1.20-1.20.1].jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/better-dogs-x-doggy-talents-next",
+    "credit": "Better Dogs X Doggy Talents Next (by mrblueyeti)",
+    "projectId": 922672,
+    "fileId": 5375499,
+    "sha256": "f2d880b56586ef64f8acc00513365b2ed8bc3976987b93f6aa7c4b2a4eb78882"
+  },
+  "mods/alexscaves-2.0.2.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves",
+    "credit": "Alex's Caves (by sbom_xela)",
+    "projectId": 924854,
+    "fileId": 5848216,
+    "sha256": "131e205ce3eed384d701b336d8a0d4a671108ed56b6eff6014f0e407db2997f0"
+  },
+  "mods/lithostitched-forge-1.20.1-1.4.11.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/lithostitched",
+    "credit": "Lithostitched (by Apollo)",
+    "projectId": 936015,
+    "fileId": 6742615,
+    "sha256": "c19a5a36c0e6cb3782cf7ca5b9648fb1bce5fc41fd737bed423a1f4971bccf75"
+  },
+  "mods/constantmusic-forge-1.0.6+mc1.20.2.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/constant-music",
+    "credit": "Constant Music (by OdinOkland)",
+    "projectId": 949032,
+    "fileId": 6953952,
+    "sha256": "8d5a553f77b5d1ffe139fe43a7a7c7bf8239bb4d879da45c2118165c73624b57"
+  },
+  "mods/hamsters-forge-1.0.3-1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/hamsters",
+    "credit": "Hamsters Plus Lite (by crispytwig)",
+    "projectId": 952435,
+    "fileId": 5121305,
+    "sha256": "68a81007153fa97e8986306a2e358fcaa8a240d2fe8f30d361acfc43f8f7c51f"
+  },
+  "mods/GlitchCore-forge-1.20.1-0.0.1.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/glitchcore",
+    "credit": "GlitchCore (by TheAdubbz)",
+    "projectId": 955399,
+    "fileId": 5787839,
+    "sha256": "e42a8b513da08a910c133caeafad9fc2fcc22fdaaa2eb3e2516e9112a5a0db61"
+  },
+  "mods/aquaculturedelight-1.1.1-forge-1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aquaculture-delight",
+    "credit": "Aquaculture Delight (A Farmer's Delight Add-on) (by NoCube)",
+    "projectId": 961988,
+    "fileId": 6259758,
+    "sha256": "eae5e753536614fbcf968f3f11cae54779d07e8547199ea5800dbb17617bfeee"
+  },
+  "resourcepacks/Xaeros Naturalist Icons - 1.20.1.zip": {
+    "url": "https://www.curseforge.com/minecraft/texture-packs/xaeros-naturalist-icons",
+    "credit": "Xaero's Naturalist Icons (by brenbronze)",
+    "projectId": 963438,
+    "fileId": 5477331,
+    "sha256": "5375adaf7224a278cd89d34e74faae61a057b2ec5431d229740bb9e4a61c9add"
+  },
+  "mods/rustic_engineer-1.1.4-forge-1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rustic-engineer",
+    "credit": "Rustic Engineer (by Mizzx)",
+    "projectId": 1026067,
+    "fileId": 7121055,
+    "sha256": "bd8034b3135c87d26ab3477d4231f9fbd64a747574f2427611052eefe23b26df"
+  },
+  "mods/vminus-3.3.2.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/vminus",
+    "credit": "VMinus (by lixir)",
+    "projectId": 1072978,
+    "fileId": 7430964,
+    "sha256": "9028afdfcc0de38167e484db87c0a899dc97a70ae7f81b5ec9d2b5fd86519c5a"
+  },
+  "mods/FarmersStructures-1.0.4-1.20.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-structures",
+    "credit": "Farmers Structures (by BlackAuresArt)",
+    "projectId": 1088877,
+    "fileId": 7280525,
+    "sha256": "f2b928394535398a609ec91858fbc63d2233fa957db83fda3372eefa645d02df"
+  },
+  "mods/Luminous Beasts V1.2.7 - Forge 1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/luminous-beasts",
+    "credit": "LUMINOUS: BEASTS (by RipleysMods)",
+    "projectId": 1089627,
+    "fileId": 8165506,
+    "sha256": "dd27bea022dab3aca47011819e17e6252315c1c8b1c5bb5d969481f0470d34b3"
+  },
+  "mods/spiceoflife_classic-forge-2.11.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/foodvariations",
+    "credit": "Spice of Life: Classic Edition (by leopoko)",
+    "projectId": 1109288,
+    "fileId": 7779893,
+    "sha256": "9341cf0da09ec4d4fd92c03c99565820baed6cfc35dd7b8c92f115b16635cd45"
+  },
+  "resourcepacks/Realistic Mobs - 6.0.zip": {
+    "url": "https://www.curseforge.com/minecraft/texture-packs/realistic-mobs",
+    "credit": "Realistic Mobs (by Lupin)",
+    "projectId": 1109370,
+    "fileId": 7890874,
+    "sha256": "23a6f7dc0950d3a23f5c6fad2a9d2d66431b168e6cd9edd7bb5640bd238830ed"
+  },
+  "mods/faunify-forge-1.20.1-1.3.3.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/faunify",
+    "credit": "Faunify (by Peppercorn)",
+    "projectId": 1123041,
+    "fileId": 8497803,
+    "sha256": "65e908c6c0aacb0178e949517c0b15ab951e738b0679d708aca13111e17d6246"
+  },
+  "mods/gravestonecurioscompat-1.20.x-Forge-3.0.0.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/gravestone-x-curios-api-compat",
+    "credit": "Gravestone x Curios API Compat (by Project8gbDeRam)",
+    "projectId": 1139062,
+    "fileId": 6544424,
+    "sha256": "8a31efb5ae9a899c6dffd97e5988a9b93c6171aa79ff17d6a558665750eca2ca"
+  },
+  "mods/GalesBugcatching_0.0.2_Forge_1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/gales-bugcatching",
+    "credit": "Gale's Bugcatching (by galesongart)",
+    "projectId": 1143437,
+    "fileId": 5916903,
+    "sha256": "5d0e09efaf7257de76eb221b4d4e672a1b57c324a081155977a9cbbe6870a8be"
+  },
+  "mods/GuardRibbits-1.20.1-Forge-1.0.7.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/guard-ribbits",
+    "credit": "Guard Ribbits (by sunbatheproductions28)",
+    "projectId": 1148985,
+    "fileId": 6281646,
+    "sha256": "04d1dd24d82ce5a09139fd5568383616b9f3bbc43742d820b077f39c5634def2"
+  },
+  "mods/Compat_AlexsMobs-Naturalist.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-naturalist-compat",
+    "credit": "Alex's Mobs - Naturalist Compat (by Kanadeyoru)",
+    "projectId": 1150228,
+    "fileId": 6915956,
+    "sha256": "9e821f389effb3f32421985aeaab20905a6802e46ec92062a34848fa6419b67d"
+  },
+  "mods/Pretty Rain-1.20.1-Forge-1.1.3.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/pretty-rain",
+    "credit": "Pretty Rain (by Project8gbDeRam)",
+    "projectId": 1163800,
+    "fileId": 6411988,
+    "sha256": "4d61ef6e1d1b4a3fb4acfc876fe0cfe14d56afe2097f952332c8c23838096ddf"
+  },
+  "mods/farmerd_naturalist_compat-0.3-1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/naturalist-delight",
+    "credit": "Naturalist Delight (by slickson77)",
+    "projectId": 1236964,
+    "fileId": 8555848,
+    "sha256": "73dfc3d87426f0373530faf0cd20fd4da90bd7ba290ed7d89fac1062af25f1ee"
+  },
+  "mods/baguettelib-1.20.1-Forge-1.1.6.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/baguettelib",
+    "credit": "BaguetteLib (by Project8gbDeRam)",
+    "projectId": 1264423,
+    "fileId": 7544807,
+    "sha256": "2e61c531121902499b558aa22b9860a5a1d7aaa26f9b5ea727d8a758d808470f"
+  },
+  "mods/tf_dnv-1.2.3.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/twilight-forest-dungeons-villages",
+    "credit": "Twilight Forest - Dungeons & Villages (by cfarielsl)",
+    "projectId": 1271268,
+    "fileId": 7178171,
+    "sha256": "f6c4780c214c098a20b5d666f8ef0b8d6e92fa67a36f68f8259de1d9a12ed6f8"
+  },
+  "shaderpacks/photon_v1.3b.zip": {
+    "url": "https://www.curseforge.com/minecraft/shaders/photon-shader",
+    "credit": "Photon Shader (by sixthsurge)",
+    "projectId": 1312687,
+    "fileId": 7927503,
+    "sha256": "120897768eaa8cb1f14a3e98f88dff009ae3204ee3b96904a4fe8586edfc1ead"
+  },
+  "mods/useful_ribbits-1.0.2-forge-1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/useful-ribbits",
+    "credit": "Useful Ribbits (by Rogue_one12)",
+    "projectId": 1328119,
+    "fileId": 6919387,
+    "sha256": "2b56007a985b162477113bb2ea1776d9ce2ce602886ea21a88d8b2500d2ded5d"
+  },
+  "shaderpacks/EclipseShaders.zip": {
+    "url": "https://www.curseforge.com/minecraft/shaders/eclipse",
+    "credit": "Eclipse (by gamerbenyt)",
+    "projectId": 1328330,
+    "fileId": 6892552,
+    "sha256": "de2326c6ba11f592cc50c925dee3b021950725a10b66797865aa2dc5c856d2c5"
+  },
+  "mods/furniture_mod_tools_refurbished-1.0.1-forge-1.20.1.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mrcrayfishs-furniture-mod-tools-refurbished",
+    "credit": "MrCrayfish's Furniture Mod Tools: Refurbished (by MrPup)",
+    "projectId": 1405249,
+    "fileId": 7967143,
+    "sha256": "fd5484beed0481f82757f6185f9762f11160f8fb062506a31cada69f8bc691e3"
+  },
+  "mods/inhabitants-1.2.0.jar": {
+    "url": "https://www.curseforge.com/minecraft/mc-mods/inhabitants",
+    "credit": "Inhabitants (by JeremySeq)",
+    "projectId": 1436034,
+    "fileId": 8343650,
+    "sha256": "fc41995f1efc2dbf0d71a9f462bc77d1cc0396a6dc9e0fd9aa39e381e56e480c"
+  },
+  "resourcepacks/BDxDTN.zip": {
+    "url": "https://www.curseforge.com/minecraft/texture-packs/better-dogs-x-doggy-talents-next-rp",
+    "credit": "Better Dogs X Doggy Talents Next! (by mrblueyeti)",
+    "projectId": 1491852,
+    "fileId": 7790420,
+    "sha256": "5c647ed9712bce7f7db3e31d59d1af1df3e16ce390dcefd8b96baca7cd7cc4ea"
+  }
+}

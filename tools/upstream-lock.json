@@ -1,0 +1,3529 @@
+{
+  "client": {
+    "fileId": 8729117,
+    "fileName": "Sweetie Pack.zip",
+    "metadataUrl": "https://www.curseforge.com/api/v1/mods/1667460/files/8729117",
+    "originHashes": {},
+    "projectId": 1667460,
+    "sha256": "263911a47eb730f7902cbdb670e8f0e4db084f16b26685464a982b6751b194c1",
+    "sizeBytes": 206276,
+    "sourceUrl": "https://www.curseforge.com/api/v1/mods/1667460/files/8729117/download"
+  },
+  "declaredDependencies": [
+    {
+      "fileId": 7331172,
+      "projectId": 60028,
+      "required": true
+    },
+    {
+      "fileId": 5338457,
+      "projectId": 60089,
+      "required": true
+    },
+    {
+      "fileId": 4617259,
+      "projectId": 220318,
+      "required": true
+    },
+    {
+      "fileId": 5468648,
+      "projectId": 227639,
+      "required": true
+    },
+    {
+      "fileId": 4578262,
+      "projectId": 233019,
+      "required": true
+    },
+    {
+      "fileId": 5096038,
+      "projectId": 237749,
+      "required": true
+    },
+    {
+      "fileId": 5096285,
+      "projectId": 237754,
+      "required": true
+    },
+    {
+      "fileId": 6600311,
+      "projectId": 238222,
+      "required": true
+    },
+    {
+      "fileId": 7099725,
+      "projectId": 238551,
+      "required": true
+    },
+    {
+      "fileId": 4770828,
+      "projectId": 248787,
+      "required": true
+    },
+    {
+      "fileId": 8449808,
+      "projectId": 263420,
+      "required": true
+    },
+    {
+      "fileId": 6500100,
+      "projectId": 265090,
+      "required": true
+    },
+    {
+      "fileId": 6274231,
+      "projectId": 283644,
+      "required": true
+    },
+    {
+      "fileId": 7731017,
+      "projectId": 306770,
+      "required": true
+    },
+    {
+      "fileId": 5281700,
+      "projectId": 308989,
+      "required": true
+    },
+    {
+      "fileId": 6418456,
+      "projectId": 309927,
+      "required": true
+    },
+    {
+      "fileId": 6461960,
+      "projectId": 313970,
+      "required": true
+    },
+    {
+      "fileId": 8698646,
+      "projectId": 317780,
+      "required": true
+    },
+    {
+      "fileId": 8486646,
+      "projectId": 321117,
+      "required": true
+    },
+    {
+      "fileId": 5905130,
+      "projectId": 322506,
+      "required": true
+    },
+    {
+      "fileId": 8479276,
+      "projectId": 324717,
+      "required": true
+    },
+    {
+      "fileId": 4730035,
+      "projectId": 331746,
+      "required": true
+    },
+    {
+      "fileId": 7476570,
+      "projectId": 331936,
+      "required": true
+    },
+    {
+      "fileId": 8341458,
+      "projectId": 342584,
+      "required": true
+    },
+    {
+      "fileId": 5729105,
+      "projectId": 348521,
+      "required": true
+    },
+    {
+      "fileId": 5695203,
+      "projectId": 349597,
+      "required": true
+    },
+    {
+      "fileId": 7291067,
+      "projectId": 351264,
+      "required": true
+    },
+    {
+      "fileId": 5639966,
+      "projectId": 357540,
+      "required": true
+    },
+    {
+      "fileId": 6133781,
+      "projectId": 361718,
+      "required": true
+    },
+    {
+      "fileId": 6247611,
+      "projectId": 363825,
+      "required": true
+    },
+    {
+      "fileId": 6184914,
+      "projectId": 367178,
+      "required": true
+    },
+    {
+      "fileId": 8048579,
+      "projectId": 382216,
+      "required": true
+    },
+    {
+      "fileId": 8123288,
+      "projectId": 385587,
+      "required": true
+    },
+    {
+      "fileId": 8285794,
+      "projectId": 388172,
+      "required": true
+    },
+    {
+      "fileId": 6450982,
+      "projectId": 388800,
+      "required": true
+    },
+    {
+      "fileId": 8672742,
+      "projectId": 398521,
+      "required": true
+    },
+    {
+      "fileId": 5326126,
+      "projectId": 407973,
+      "required": true
+    },
+    {
+      "fileId": 7884611,
+      "projectId": 412082,
+      "required": true
+    },
+    {
+      "fileId": 5137938,
+      "projectId": 419699,
+      "required": true
+    },
+    {
+      "fileId": 5769971,
+      "projectId": 421850,
+      "required": true
+    },
+    {
+      "fileId": 5698791,
+      "projectId": 426558,
+      "required": true
+    },
+    {
+      "fileId": 4810975,
+      "projectId": 429235,
+      "required": true
+    },
+    {
+      "fileId": 8274895,
+      "projectId": 433760,
+      "required": true
+    },
+    {
+      "fileId": 4983862,
+      "projectId": 442508,
+      "required": true
+    },
+    {
+      "fileId": 5180900,
+      "projectId": 457570,
+      "required": true
+    },
+    {
+      "fileId": 5320028,
+      "projectId": 485681,
+      "required": true
+    },
+    {
+      "fileId": 7565992,
+      "projectId": 495267,
+      "required": true
+    },
+    {
+      "fileId": 8261419,
+      "projectId": 499980,
+      "required": true
+    },
+    {
+      "fileId": 5271360,
+      "projectId": 510089,
+      "required": true
+    },
+    {
+      "fileId": 8274803,
+      "projectId": 521480,
+      "required": true
+    },
+    {
+      "fileId": 5114579,
+      "projectId": 531188,
+      "required": true
+    },
+    {
+      "fileId": 7573740,
+      "projectId": 549225,
+      "required": true
+    },
+    {
+      "fileId": 5543547,
+      "projectId": 551453,
+      "required": true
+    },
+    {
+      "fileId": 6290448,
+      "projectId": 563928,
+      "required": true
+    },
+    {
+      "fileId": 8350221,
+      "projectId": 570463,
+      "required": true
+    },
+    {
+      "fileId": 6020952,
+      "projectId": 581495,
+      "required": true
+    },
+    {
+      "fileId": 8203724,
+      "projectId": 583345,
+      "required": true
+    },
+    {
+      "fileId": 7354928,
+      "projectId": 622967,
+      "required": true
+    },
+    {
+      "fileId": 5870553,
+      "projectId": 625110,
+      "required": true
+    },
+    {
+      "fileId": 8123287,
+      "projectId": 627557,
+      "required": true
+    },
+    {
+      "fileId": 6322818,
+      "projectId": 627986,
+      "required": true
+    },
+    {
+      "fileId": 7287334,
+      "projectId": 639842,
+      "required": true
+    },
+    {
+      "fileId": 5621787,
+      "projectId": 656215,
+      "required": true
+    },
+    {
+      "fileId": 4587214,
+      "projectId": 658587,
+      "required": true
+    },
+    {
+      "fileId": 5558225,
+      "projectId": 659110,
+      "required": true
+    },
+    {
+      "fileId": 6924858,
+      "projectId": 661661,
+      "required": true
+    },
+    {
+      "fileId": 8713668,
+      "projectId": 678384,
+      "required": true
+    },
+    {
+      "fileId": 5208511,
+      "projectId": 679177,
+      "required": true
+    },
+    {
+      "fileId": 7197834,
+      "projectId": 686836,
+      "required": true
+    },
+    {
+      "fileId": 8726911,
+      "projectId": 694492,
+      "required": true
+    },
+    {
+      "fileId": 8696268,
+      "projectId": 790626,
+      "required": true
+    },
+    {
+      "fileId": 4652060,
+      "projectId": 841262,
+      "required": true
+    },
+    {
+      "fileId": 6511872,
+      "projectId": 842591,
+      "required": true
+    },
+    {
+      "fileId": 5869180,
+      "projectId": 856996,
+      "required": true
+    },
+    {
+      "fileId": 5099570,
+      "projectId": 871190,
+      "required": true
+    },
+    {
+      "fileId": 8657397,
+      "projectId": 896746,
+      "required": true
+    },
+    {
+      "fileId": 7110922,
+      "projectId": 897116,
+      "required": true
+    },
+    {
+      "fileId": 5331760,
+      "projectId": 897669,
+      "required": true
+    },
+    {
+      "fileId": 5634071,
+      "projectId": 898963,
+      "required": true
+    },
+    {
+      "fileId": 5681725,
+      "projectId": 908741,
+      "required": true
+    },
+    {
+      "fileId": 5375499,
+      "projectId": 922672,
+      "required": true
+    },
+    {
+      "fileId": 5848216,
+      "projectId": 924854,
+      "required": true
+    },
+    {
+      "fileId": 6742615,
+      "projectId": 936015,
+      "required": true
+    },
+    {
+      "fileId": 6953952,
+      "projectId": 949032,
+      "required": true
+    },
+    {
+      "fileId": 5121305,
+      "projectId": 952435,
+      "required": true
+    },
+    {
+      "fileId": 5787839,
+      "projectId": 955399,
+      "required": true
+    },
+    {
+      "fileId": 6259758,
+      "projectId": 961988,
+      "required": true
+    },
+    {
+      "fileId": 5477331,
+      "projectId": 963438,
+      "required": true
+    },
+    {
+      "fileId": 7121055,
+      "projectId": 1026067,
+      "required": true
+    },
+    {
+      "fileId": 7430964,
+      "projectId": 1072978,
+      "required": true
+    },
+    {
+      "fileId": 7280525,
+      "projectId": 1088877,
+      "required": true
+    },
+    {
+      "fileId": 8165506,
+      "projectId": 1089627,
+      "required": true
+    },
+    {
+      "fileId": 7779893,
+      "projectId": 1109288,
+      "required": true
+    },
+    {
+      "fileId": 7890874,
+      "projectId": 1109370,
+      "required": true
+    },
+    {
+      "fileId": 8497803,
+      "projectId": 1123041,
+      "required": true
+    },
+    {
+      "fileId": 6544424,
+      "projectId": 1139062,
+      "required": true
+    },
+    {
+      "fileId": 5916903,
+      "projectId": 1143437,
+      "required": true
+    },
+    {
+      "fileId": 6281646,
+      "projectId": 1148985,
+      "required": true
+    },
+    {
+      "fileId": 6915956,
+      "projectId": 1150228,
+      "required": true
+    },
+    {
+      "fileId": 6411988,
+      "projectId": 1163800,
+      "required": true
+    },
+    {
+      "fileId": 8555848,
+      "projectId": 1236964,
+      "required": true
+    },
+    {
+      "fileId": 7544807,
+      "projectId": 1264423,
+      "required": true
+    },
+    {
+      "fileId": 7178171,
+      "projectId": 1271268,
+      "required": true
+    },
+    {
+      "fileId": 7927503,
+      "projectId": 1312687,
+      "required": true
+    },
+    {
+      "fileId": 6919387,
+      "projectId": 1328119,
+      "required": true
+    },
+    {
+      "fileId": 6892552,
+      "projectId": 1328330,
+      "required": true
+    },
+    {
+      "fileId": 7967143,
+      "projectId": 1405249,
+      "required": true
+    },
+    {
+      "fileId": 8343650,
+      "projectId": 1436034,
+      "required": true
+    },
+    {
+      "fileId": 7790420,
+      "projectId": 1491852,
+      "required": true
+    }
+  ],
+  "descriptor": {
+    "javaMajorVersion": 17,
+    "loader": {
+      "type": "forge",
+      "version": "47.4.10"
+    },
+    "minecraftVersion": "1.20.1",
+    "schemaVersion": 1
+  },
+  "files": [
+    {
+      "fileId": 7331172,
+      "fileName": "Aquaculture-1.20.1-2.5.7.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/60028/files/7331172",
+      "originHashes": {},
+      "path": "mods/Aquaculture-1.20.1-2.5.7.jar",
+      "projectId": 60028,
+      "required": true,
+      "sha256": "4c96cf0dd3363a8e15f9ef6b6bfc00ac7d4791e8e9eeebe19b8092c59e800f8f",
+      "sizeBytes": 601839,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/60028/files/7331172/download"
+    },
+    {
+      "fileId": 5338457,
+      "fileName": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/60089/files/5338457",
+      "originHashes": {},
+      "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "projectId": 60089,
+      "required": true,
+      "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08",
+      "sizeBytes": 76237,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/60089/files/5338457/download"
+    },
+    {
+      "fileId": 4617259,
+      "fileName": "BiomesOPlenty-1.20.1-18.0.0.592.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/220318/files/4617259",
+      "originHashes": {},
+      "path": "mods/BiomesOPlenty-1.20.1-18.0.0.592.jar",
+      "projectId": 220318,
+      "required": true,
+      "sha256": "c587b49931e62f89c2673936a5e7269c6daabb713dbcc30813cb0f76da37e01d",
+      "sizeBytes": 21800460,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/220318/files/4617259/download"
+    },
+    {
+      "fileId": 5468648,
+      "fileName": "twilightforest-1.20.1-4.3.2508-universal.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/227639/files/5468648",
+      "originHashes": {},
+      "path": "mods/twilightforest-1.20.1-4.3.2508-universal.jar",
+      "projectId": 227639,
+      "required": true,
+      "sha256": "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778",
+      "sizeBytes": 23332091,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/227639/files/5468648/download"
+    },
+    {
+      "fileId": 4578262,
+      "fileName": "AI-Improvements-1.20-0.5.2.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/233019/files/4578262",
+      "originHashes": {},
+      "path": "mods/AI-Improvements-1.20-0.5.2.jar",
+      "projectId": 233019,
+      "required": true,
+      "sha256": "575a4a8e00f982c064d54bb3e73e5cda2d14414de054a471a3daf3f58bdf560a",
+      "sizeBytes": 29553,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/233019/files/4578262/download"
+    },
+    {
+      "fileId": 5096038,
+      "fileName": "coroutil-forge-1.20.1-1.3.7.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/237749/files/5096038",
+      "originHashes": {},
+      "path": "mods/coroutil-forge-1.20.1-1.3.7.jar",
+      "projectId": 237749,
+      "required": true,
+      "sha256": "11448808a42c17425cf2ea39701841008683d6ad6e2838a34eef0253251a870f",
+      "sizeBytes": 64187,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/237749/files/5096038/download"
+    },
+    {
+      "fileId": 5096285,
+      "fileName": "zombieawareness-1.20.1-1.13.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/237754/files/5096285",
+      "originHashes": {},
+      "path": "mods/zombieawareness-1.20.1-1.13.1.jar",
+      "projectId": 237754,
+      "required": true,
+      "sha256": "4f5104f7d29e1d065364d2483885f3751da2bef09a734cead2fce81c82c46586",
+      "sizeBytes": 291139,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/237754/files/5096285/download"
+    },
+    {
+      "fileId": 6600311,
+      "fileName": "jei-1.20.1-forge-15.20.0.112.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/238222/files/6600311",
+      "originHashes": {},
+      "path": "mods/jei-1.20.1-forge-15.20.0.112.jar",
+      "projectId": 238222,
+      "required": true,
+      "sha256": "2d3a86f503dbde51afa5142951525c37e227016ce8d9e7dfd10bbdd9233f0204",
+      "sizeBytes": 1385600,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/238222/files/6600311/download"
+    },
+    {
+      "fileId": 7099725,
+      "fileName": "gravestone-forge-1.20.1-1.0.35.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/238551/files/7099725",
+      "originHashes": {},
+      "path": "mods/gravestone-forge-1.20.1-1.0.35.jar",
+      "projectId": 238551,
+      "required": true,
+      "sha256": "3d31bd224bc1f9055c502cf675416ae8046dbc15bf2db6627e26a032da437e85",
+      "sizeBytes": 317181,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/238551/files/7099725/download"
+    },
+    {
+      "fileId": 4770828,
+      "fileName": "appleskin-forge-mc1.20.1-2.5.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/248787/files/4770828",
+      "originHashes": {},
+      "path": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
+      "projectId": 248787,
+      "required": true,
+      "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426",
+      "sizeBytes": 47428,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/248787/files/4770828/download"
+    },
+    {
+      "fileId": 8449808,
+      "fileName": "xaerominimap-forge-1.20.1-26.4.2.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/263420/files/8449808",
+      "originHashes": {},
+      "path": "mods/xaerominimap-forge-1.20.1-26.4.2.jar",
+      "projectId": 263420,
+      "required": true,
+      "sha256": "8143f332ed20a61a518692b42c793e021b6bd2d0d9d61cf3938fb9cfa07eb59c",
+      "sizeBytes": 2195245,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/263420/files/8449808/download"
+    },
+    {
+      "fileId": 6500100,
+      "fileName": "AgeOfWeapons - Reforged v.1.3.2c.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/265090/files/6500100",
+      "originHashes": {},
+      "path": "mods/AgeOfWeapons - Reforged v.1.3.2c.jar",
+      "projectId": 265090,
+      "required": true,
+      "sha256": "7cdd3830e40d4d7f5a2fb19dbad26097f49e1daebc67c55cad4acbb15fc50a1c",
+      "sizeBytes": 2857829,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/265090/files/6500100/download"
+    },
+    {
+      "fileId": 6274231,
+      "fileName": "Placebo-1.20.1-8.6.3.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/283644/files/6274231",
+      "originHashes": {},
+      "path": "mods/Placebo-1.20.1-8.6.3.jar",
+      "projectId": 283644,
+      "required": true,
+      "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571",
+      "sizeBytes": 282474,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/283644/files/6274231/download"
+    },
+    {
+      "fileId": 7731017,
+      "fileName": "Patchouli-1.20.1-85-FORGE.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/306770/files/7731017",
+      "originHashes": {},
+      "path": "mods/Patchouli-1.20.1-85-FORGE.jar",
+      "projectId": 306770,
+      "required": true,
+      "sha256": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5",
+      "sizeBytes": 642732,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/306770/files/7731017/download"
+    },
+    {
+      "fileId": 5281700,
+      "fileName": "caelus-forge-3.2.0+1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/308989/files/5281700",
+      "originHashes": {},
+      "path": "mods/caelus-forge-3.2.0+1.20.1.jar",
+      "projectId": 308989,
+      "required": true,
+      "sha256": "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368",
+      "sizeBytes": 40125,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/308989/files/5281700/download"
+    },
+    {
+      "fileId": 6418456,
+      "fileName": "curios-forge-5.14.1+1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/309927/files/6418456",
+      "originHashes": {},
+      "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+      "projectId": 309927,
+      "required": true,
+      "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+      "sizeBytes": 398066,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/309927/files/6418456/download"
+    },
+    {
+      "fileId": 6461960,
+      "fileName": "Apotheosis-1.20.1-7.4.8.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/313970/files/6461960",
+      "originHashes": {},
+      "path": "mods/Apotheosis-1.20.1-7.4.8.jar",
+      "projectId": 313970,
+      "required": true,
+      "sha256": "5ed8c17cf62837bb649d1054e3e4fe93c4d9bdec98fe9f332e2637a260da30da",
+      "sizeBytes": 2803994,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/313970/files/6461960/download"
+    },
+    {
+      "fileId": 8698646,
+      "fileName": "xaeroworldmap-forge-1.20.1-1.45.0.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/317780/files/8698646",
+      "originHashes": {},
+      "path": "mods/xaeroworldmap-forge-1.20.1-1.45.0.jar",
+      "projectId": 317780,
+      "required": true,
+      "sha256": "747e2f3c203f8c294887fe400184ad48c02df008e1d69ad7f7d01809853a7ba2",
+      "sizeBytes": 1424881,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/317780/files/8698646/download"
+    },
+    {
+      "fileId": 8486646,
+      "fileName": "travelersbackpack-forge-1.20.1-9.1.56.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/321117/files/8486646",
+      "originHashes": {},
+      "path": "mods/travelersbackpack-forge-1.20.1-9.1.56.jar",
+      "projectId": 321117,
+      "required": true,
+      "sha256": "04e7b39179e95f1a69107a07a63d7bce52243149edffa3b03cfe6eb23503579e",
+      "sizeBytes": 1413418,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/321117/files/8486646/download"
+    },
+    {
+      "fileId": 5905130,
+      "fileName": "BSL_v8.4.zip",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/322506/files/5905130",
+      "originHashes": {},
+      "path": "shaderpacks/BSL_v8.4.zip",
+      "projectId": 322506,
+      "required": true,
+      "sha256": "f57821c6f0d744ca72b41d3ad9762452e53d5b0eb3a888c0636ad29b7d0d1548",
+      "sizeBytes": 1105442,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/322506/files/5905130/download"
+    },
+    {
+      "fileId": 8479276,
+      "fileName": "Jade-1.20.1-Forge-11.13.3.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/324717/files/8479276",
+      "originHashes": {},
+      "path": "mods/Jade-1.20.1-Forge-11.13.3.jar",
+      "projectId": 324717,
+      "required": true,
+      "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4",
+      "sizeBytes": 553487,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/324717/files/8479276/download"
+    },
+    {
+      "fileId": 4730035,
+      "fileName": "callablehorses-1.20.1-1.3.0.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/331746/files/4730035",
+      "originHashes": {},
+      "path": "mods/callablehorses-1.20.1-1.3.0.1.jar",
+      "projectId": 331746,
+      "required": true,
+      "sha256": "7f28c7d5255292c08cdf200295fd5c92689a5009a056e7a47c255e97d9de520b",
+      "sizeBytes": 137704,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/331746/files/4730035/download"
+    },
+    {
+      "fileId": 7476570,
+      "fileName": "citadel-2.6.3-1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/331936/files/7476570",
+      "originHashes": {},
+      "path": "mods/citadel-2.6.3-1.20.1.jar",
+      "projectId": 331936,
+      "required": true,
+      "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce",
+      "sizeBytes": 3185275,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/331936/files/7476570/download"
+    },
+    {
+      "fileId": 8341458,
+      "fileName": "collective-1.20.1-8.39.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/342584/files/8341458",
+      "originHashes": {},
+      "path": "mods/collective-1.20.1-8.39.jar",
+      "projectId": 342584,
+      "required": true,
+      "sha256": "594bc5d40f2a3fec1ad95732524f65e01a27ac2abeb9d59889cd9f01fd8db6cb",
+      "sizeBytes": 745947,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/342584/files/8341458/download"
+    },
+    {
+      "fileId": 5729105,
+      "fileName": "cloth-config-11.1.136-forge.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/348521/files/5729105",
+      "originHashes": {},
+      "path": "mods/cloth-config-11.1.136-forge.jar",
+      "projectId": 348521,
+      "required": true,
+      "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+      "sizeBytes": 1181413,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/348521/files/5729105/download"
+    },
+    {
+      "fileId": 5695203,
+      "fileName": "whisperwoods-1.20.1-2.1.2-forge.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/349597/files/5695203",
+      "originHashes": {},
+      "path": "mods/whisperwoods-1.20.1-2.1.2-forge.jar",
+      "projectId": 349597,
+      "required": true,
+      "sha256": "211f99245543494e063ce64a8d4f964a0999df6adb53304d259d97413406358c",
+      "sizeBytes": 1240454,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/349597/files/5695203/download"
+    },
+    {
+      "fileId": 7291067,
+      "fileName": "kotlinforforge-4.12.0-all.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/351264/files/7291067",
+      "originHashes": {},
+      "path": "mods/kotlinforforge-4.12.0-all.jar",
+      "projectId": 351264,
+      "required": true,
+      "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
+      "sizeBytes": 7442998,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/351264/files/7291067/download"
+    },
+    {
+      "fileId": 5639966,
+      "fileName": "inventoryhud.forge.1.20.1-3.4.26.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/357540/files/5639966",
+      "originHashes": {},
+      "path": "mods/inventoryhud.forge.1.20.1-3.4.26.jar",
+      "projectId": 357540,
+      "required": true,
+      "sha256": "01d9a2d1e26fffff78eb47f3e4837189e7567dde849810b1bf6d278520c1e971",
+      "sizeBytes": 238088,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/357540/files/5639966/download"
+    },
+    {
+      "fileId": 6133781,
+      "fileName": "incubation-1.20.1-4.0.4.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/361718/files/6133781",
+      "originHashes": {},
+      "path": "mods/incubation-1.20.1-4.0.4.jar",
+      "projectId": 361718,
+      "required": true,
+      "sha256": "1fd211be85e00b8aadd5ac07f99d5e3d7b70e1d1fe411ac49a268ee89526d8dc",
+      "sizeBytes": 482946,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/361718/files/6133781/download"
+    },
+    {
+      "fileId": 6247611,
+      "fileName": "UShader_v2.2.zip",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/363825/files/6247611",
+      "originHashes": {},
+      "path": "shaderpacks/UShader_v2.2.zip",
+      "projectId": 363825,
+      "required": true,
+      "sha256": "89afb9c0a7ad56810b01c4113a24443f312fd614647031c5ab01c6e6dc975419",
+      "sizeBytes": 1160247,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/363825/files/6247611/download"
+    },
+    {
+      "fileId": 6184914,
+      "fileName": "treeharvester-1.20.1-9.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/367178/files/6184914",
+      "originHashes": {},
+      "path": "mods/treeharvester-1.20.1-9.1.jar",
+      "projectId": 367178,
+      "required": true,
+      "sha256": "97632ffc055a41970ad3d3390ea726d6629636abe7c07321a0eb94cfea21d186",
+      "sizeBytes": 82743,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/367178/files/6184914/download"
+    },
+    {
+      "fileId": 8048579,
+      "fileName": "blueprint-1.20.1-7.1.4.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/382216/files/8048579",
+      "originHashes": {},
+      "path": "mods/blueprint-1.20.1-7.1.4.jar",
+      "projectId": 382216,
+      "required": true,
+      "sha256": "41152bfac14637edbf3dd868e92c19a48c6c0a25513a2ecdada2366593c883c0",
+      "sizeBytes": 1165189,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/382216/files/8048579/download"
+    },
+    {
+      "fileId": 8123288,
+      "fileName": "ComplementaryUnbound_r5.8.1.zip",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/385587/files/8123288",
+      "originHashes": {},
+      "path": "shaderpacks/ComplementaryUnbound_r5.8.1.zip",
+      "projectId": 385587,
+      "required": true,
+      "sha256": "bb89b1fc54687d4147a837fb2e3c3f7261a13bee51819761e9b6a91cb7915965",
+      "sizeBytes": 546928,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/385587/files/8123288/download"
+    },
+    {
+      "fileId": 8285794,
+      "fileName": "geckolib-forge-1.20.1-4.8.4.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/388172/files/8285794",
+      "originHashes": {},
+      "path": "mods/geckolib-forge-1.20.1-4.8.4.jar",
+      "projectId": 388172,
+      "required": true,
+      "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747",
+      "sizeBytes": 1038209,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/388172/files/8285794/download"
+    },
+    {
+      "fileId": 6450982,
+      "fileName": "polymorph-forge-0.49.10+1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/388800/files/6450982",
+      "originHashes": {},
+      "path": "mods/polymorph-forge-0.49.10+1.20.1.jar",
+      "projectId": 388800,
+      "required": true,
+      "sha256": "cbe63a0a1cb6ae8dbc0e29bb96d149a137cd4e714b295fa49d230994091d157f",
+      "sizeBytes": 299601,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/388800/files/6450982/download"
+    },
+    {
+      "fileId": 8672742,
+      "fileName": "FarmersDelight-1.20.1-1.3.3.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/398521/files/8672742",
+      "originHashes": {},
+      "path": "mods/FarmersDelight-1.20.1-1.3.3.jar",
+      "projectId": 398521,
+      "required": true,
+      "sha256": "a287d9fc0315c1958d0582c4585468e3c0b9f7dbbff54898189068f3c96c01dd",
+      "sizeBytes": 3311381,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/398521/files/8672742/download"
+    },
+    {
+      "fileId": 5326126,
+      "fileName": "Better_Dogs_V0.41.zip",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/407973/files/5326126",
+      "originHashes": {},
+      "path": "resourcepacks/Better_Dogs_V0.41.zip",
+      "projectId": 407973,
+      "required": true,
+      "sha256": "27f19f08cd13a42786722dc18b0a14aaf83411b9a3e4efa51f3f92caa3bb3523",
+      "sizeBytes": 11447859,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/407973/files/5326126/download"
+    },
+    {
+      "fileId": 7884611,
+      "fileName": "supplementaries-1.20-3.1.43-forge.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/412082/files/7884611",
+      "originHashes": {},
+      "path": "mods/supplementaries-1.20-3.1.43-forge.jar",
+      "projectId": 412082,
+      "required": true,
+      "sha256": "6132fc23a2fe1da0ca57439b35526ee9a1a8d898397ff8e61b2d08fb951cdf6a",
+      "sizeBytes": 13667742,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/412082/files/7884611/download"
+    },
+    {
+      "fileId": 5137938,
+      "fileName": "architectury-9.2.14-forge.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/419699/files/5137938",
+      "originHashes": {},
+      "path": "mods/architectury-9.2.14-forge.jar",
+      "projectId": 419699,
+      "required": true,
+      "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+      "sizeBytes": 580602,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/419699/files/5137938/download"
+    },
+    {
+      "fileId": 5769971,
+      "fileName": "YungsApi-1.20-Forge-4.0.6.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/421850/files/5769971",
+      "originHashes": {},
+      "path": "mods/YungsApi-1.20-Forge-4.0.6.jar",
+      "projectId": 421850,
+      "required": true,
+      "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1",
+      "sizeBytes": 370524,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/421850/files/5769971/download"
+    },
+    {
+      "fileId": 5698791,
+      "fileName": "alexsmobs-1.22.9.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/426558/files/5698791",
+      "originHashes": {},
+      "path": "mods/alexsmobs-1.22.9.jar",
+      "projectId": 426558,
+      "required": true,
+      "sha256": "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c",
+      "sizeBytes": 26350793,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/426558/files/5698791/download"
+    },
+    {
+      "fileId": 4810975,
+      "fileName": "ferritecore-6.0.1-forge.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/429235/files/4810975",
+      "originHashes": {},
+      "path": "mods/ferritecore-6.0.1-forge.jar",
+      "projectId": 429235,
+      "required": true,
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "sizeBytes": 123034,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/429235/files/4810975/download"
+    },
+    {
+      "fileId": 8274895,
+      "fileName": "notenoughanimations-forge-1.12.4-mc1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/433760/files/8274895",
+      "originHashes": {},
+      "path": "mods/notenoughanimations-forge-1.12.4-mc1.20.1.jar",
+      "projectId": 433760,
+      "required": true,
+      "sha256": "510537a4149e3e838077750dd94906e582195eb55200344077218bddddd688c7",
+      "sizeBytes": 1944068,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/433760/files/8274895/download"
+    },
+    {
+      "fileId": 4983862,
+      "fileName": "DungeonsArise-1.20.x-2.1.58-release.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/442508/files/4983862",
+      "originHashes": {},
+      "path": "mods/DungeonsArise-1.20.x-2.1.58-release.jar",
+      "projectId": 442508,
+      "required": true,
+      "sha256": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90",
+      "sizeBytes": 8762342,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/442508/files/4983862/download"
+    },
+    {
+      "fileId": 5180900,
+      "fileName": "configured-forge-1.20.1-2.2.3.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/457570/files/5180900",
+      "originHashes": {},
+      "path": "mods/configured-forge-1.20.1-2.2.3.jar",
+      "projectId": 457570,
+      "required": true,
+      "sha256": "05dceddd57825f911135c929504ef320b75953d05e7dc918dba58a0574e5315f",
+      "sizeBytes": 418929,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/457570/files/5180900/download"
+    },
+    {
+      "fileId": 5320028,
+      "fileName": "Chunky-1.3.146.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/485681/files/5320028",
+      "originHashes": {},
+      "path": "mods/Chunky-1.3.146.jar",
+      "projectId": 485681,
+      "required": true,
+      "sha256": "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141",
+      "sizeBytes": 341451,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/485681/files/5320028/download"
+    },
+    {
+      "fileId": 7565992,
+      "fileName": "InventoryProfilesNext-forge-1.20-1.10.20.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/495267/files/7565992",
+      "originHashes": {},
+      "path": "mods/InventoryProfilesNext-forge-1.20-1.10.20.jar",
+      "projectId": 495267,
+      "required": true,
+      "sha256": "2f664f23ed031f6cfacce01b0461c450e2248435936cb6b7e2e0463c6ec56343",
+      "sizeBytes": 1457354,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/495267/files/7565992/download"
+    },
+    {
+      "fileId": 8261419,
+      "fileName": "moonlight-1.20-2.16.34-forge.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/499980/files/8261419",
+      "originHashes": {},
+      "path": "mods/moonlight-1.20-2.16.34-forge.jar",
+      "projectId": 499980,
+      "required": true,
+      "sha256": "007c05ae799417ca7aa26669c5d97be9dface5b6fc27aca4ca8031cafe4ddd6e",
+      "sizeBytes": 1419416,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/499980/files/8261419/download"
+    },
+    {
+      "fileId": 5271360,
+      "fileName": "YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/510089/files/5271360",
+      "originHashes": {},
+      "path": "mods/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+      "projectId": 510089,
+      "required": true,
+      "sha256": "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5",
+      "sizeBytes": 792381,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/510089/files/5271360/download"
+    },
+    {
+      "fileId": 8274803,
+      "fileName": "skinlayers3d-forge-1.11.2-mc1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/521480/files/8274803",
+      "originHashes": {},
+      "path": "mods/skinlayers3d-forge-1.11.2-mc1.20.1.jar",
+      "projectId": 521480,
+      "required": true,
+      "sha256": "2d35eff3e2642e8a6f7fb4cc7461211699ee2e32b9644e0d3b3bd6ba1574551c",
+      "sizeBytes": 2168901,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/521480/files/8274803/download"
+    },
+    {
+      "fileId": 5114579,
+      "fileName": "The_Graveyard_3.1_(FORGE)_for_1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/531188/files/5114579",
+      "originHashes": {},
+      "path": "mods/The_Graveyard_3.1_(FORGE)_for_1.20.1.jar",
+      "projectId": 531188,
+      "required": true,
+      "sha256": "f26aace5460890b9a46094586530708517b58fc1e8752055882fd4f03912f07d",
+      "sizeBytes": 10298153,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/531188/files/5114579/download"
+    },
+    {
+      "fileId": 7573740,
+      "fileName": "framework-forge-1.20.1-0.8.0.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/549225/files/7573740",
+      "originHashes": {},
+      "path": "mods/framework-forge-1.20.1-0.8.0.jar",
+      "projectId": 549225,
+      "required": true,
+      "sha256": "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0",
+      "sizeBytes": 383868,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/549225/files/7573740/download"
+    },
+    {
+      "fileId": 5543547,
+      "fileName": "farmersrespite-1.20.1-2.1.2.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/551453/files/5543547",
+      "originHashes": {},
+      "path": "mods/farmersrespite-1.20.1-2.1.2.jar",
+      "projectId": 551453,
+      "required": true,
+      "sha256": "21c15ef71f66684cbd94080e04649741bdf2b2ea6a6d542783e8961365d090bb",
+      "sizeBytes": 537307,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/551453/files/5543547/download"
+    },
+    {
+      "fileId": 6290448,
+      "fileName": "TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/563928/files/6290448",
+      "originHashes": {},
+      "path": "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "projectId": 563928,
+      "required": true,
+      "sha256": "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1",
+      "sizeBytes": 107532,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/563928/files/6290448/download"
+    },
+    {
+      "fileId": 8350221,
+      "fileName": "ecologics-forge-1.20.1-2.2.7.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/570463/files/8350221",
+      "originHashes": {},
+      "path": "mods/ecologics-forge-1.20.1-2.2.7.jar",
+      "projectId": 570463,
+      "required": true,
+      "sha256": "1d9f7d1f460c1550fc67687c71881f567e6e0f66bb852156e44580e880fe97f6",
+      "sizeBytes": 1865435,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/570463/files/8350221/download"
+    },
+    {
+      "fileId": 6020952,
+      "fileName": "oculus-mc1.20.1-1.8.0.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/581495/files/6020952",
+      "originHashes": {},
+      "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+      "projectId": 581495,
+      "required": true,
+      "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+      "sizeBytes": 2851119,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/581495/files/6020952/download"
+    },
+    {
+      "fileId": 8203724,
+      "fileName": "JadeAddons-1.20.1-Forge-5.5.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/583345/files/8203724",
+      "originHashes": {},
+      "path": "mods/JadeAddons-1.20.1-Forge-5.5.1.jar",
+      "projectId": 583345,
+      "required": true,
+      "sha256": "faf39cd0326e5127004be0b0c96ba7d52fa40cf9c7f85854bd47e3ebfc402f4c",
+      "sizeBytes": 91754,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/583345/files/8203724/download"
+    },
+    {
+      "fileId": 7354928,
+      "fileName": "Ribbits-1.20.1-Forge-3.0.5.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/622967/files/7354928",
+      "originHashes": {},
+      "path": "mods/Ribbits-1.20.1-Forge-3.0.5.jar",
+      "projectId": 622967,
+      "required": true,
+      "sha256": "e04aa665df7e96844fe8833f29cc343feefac8ad7b949399d7b4a60475123e2b",
+      "sizeBytes": 2223589,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/622967/files/7354928/download"
+    },
+    {
+      "fileId": 5870553,
+      "fileName": "largemeals-1.20.1-1.3.0.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/625110/files/5870553",
+      "originHashes": {},
+      "path": "mods/largemeals-1.20.1-1.3.0.jar",
+      "projectId": 625110,
+      "required": true,
+      "sha256": "50c8eb0f04b590861df7a3eea1f57f35fd0d823c7a325aff8b9af813b5756c4b",
+      "sizeBytes": 77128,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/625110/files/5870553/download"
+    },
+    {
+      "fileId": 8123287,
+      "fileName": "ComplementaryReimagined_r5.8.1.zip",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/627557/files/8123287",
+      "originHashes": {},
+      "path": "shaderpacks/ComplementaryReimagined_r5.8.1.zip",
+      "projectId": 627557,
+      "required": true,
+      "sha256": "3f1cd389e717b2e62f58edff222059b9c60de71b14bb49b517eb58318ce35b15",
+      "sizeBytes": 546925,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/627557/files/8123287/download"
+    },
+    {
+      "fileId": 6322818,
+      "fileName": "naturalist-5.0pre2+forge-1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/627986/files/6322818",
+      "originHashes": {},
+      "path": "mods/naturalist-5.0pre2+forge-1.20.1.jar",
+      "projectId": 627986,
+      "required": true,
+      "sha256": "2bdf7df54d5d0287016aa0f4228e426be74ce83a4ef30c7107d3010056a1d4d2",
+      "sizeBytes": 3793857,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/627986/files/6322818/download"
+    },
+    {
+      "fileId": 7287334,
+      "fileName": "bettercombat-forge-1.9.0+1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/639842/files/7287334",
+      "originHashes": {},
+      "path": "mods/bettercombat-forge-1.9.0+1.20.1.jar",
+      "projectId": 639842,
+      "required": true,
+      "sha256": "49c69dccf2c641246b4e3deca81ebac21f0ee119e81fc713b838b8e33569eea1",
+      "sizeBytes": 1054339,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/639842/files/7287334/download"
+    },
+    {
+      "fileId": 5621787,
+      "fileName": "Better_Farm_Animals_v0.08.zip",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/656215/files/5621787",
+      "originHashes": {},
+      "path": "resourcepacks/Better_Farm_Animals_v0.08.zip",
+      "projectId": 656215,
+      "required": true,
+      "sha256": "24a100e291fc748257ed53f018972f1fc9f489c5e18ecfe0a5563bfd45d08fcb",
+      "sizeBytes": 732475,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/656215/files/5621787/download"
+    },
+    {
+      "fileId": 4587214,
+      "fileName": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/658587/files/4587214",
+      "originHashes": {},
+      "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "projectId": 658587,
+      "required": true,
+      "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+      "sizeBytes": 181437,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/658587/files/4587214/download"
+    },
+    {
+      "fileId": 5558225,
+      "fileName": "RegionsUnexploredForge-0.5.6+1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/659110/files/5558225",
+      "originHashes": {},
+      "path": "mods/RegionsUnexploredForge-0.5.6+1.20.1.jar",
+      "projectId": 659110,
+      "required": true,
+      "sha256": "5ba96a83d12c0e2eb3b22c0fa11262ff6d49ba8d2ebd03e1c59ab47ea7dcc2c6",
+      "sizeBytes": 5726781,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/659110/files/5558225/download"
+    },
+    {
+      "fileId": 6924858,
+      "fileName": "darkquesting-forge-1.20.1-1.1.7b.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/661661/files/6924858",
+      "originHashes": {},
+      "path": "mods/darkquesting-forge-1.20.1-1.1.7b.jar",
+      "projectId": 661661,
+      "required": true,
+      "sha256": "841571c554b1fbae0d50fabefc0a2ec03d13c2cd5fee4b629f36cfff82c7b141",
+      "sizeBytes": 98447,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/661661/files/6924858/download"
+    },
+    {
+      "fileId": 8713668,
+      "fileName": "Solas Shader V3.7b.zip",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/678384/files/8713668",
+      "originHashes": {},
+      "path": "shaderpacks/Solas Shader V3.7b.zip",
+      "projectId": 678384,
+      "required": true,
+      "sha256": "b7dfe4c7353d677a92cc4c86b87bc0633f1014305d927ca6a482c303427bf825",
+      "sizeBytes": 1252311,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/678384/files/8713668/download"
+    },
+    {
+      "fileId": 5208511,
+      "fileName": "libIPN-forge-1.20-4.0.2.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/679177/files/5208511",
+      "originHashes": {},
+      "path": "mods/libIPN-forge-1.20-4.0.2.jar",
+      "projectId": 679177,
+      "required": true,
+      "sha256": "cb96fa15eddc74c243677f7f5b6e3ecaa87bb33f4854ae0353646f304058add6",
+      "sizeBytes": 693301,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/679177/files/5208511/download"
+    },
+    {
+      "fileId": 7197834,
+      "fileName": "tectonic-3.0.17-forge-1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/686836/files/7197834",
+      "originHashes": {},
+      "path": "mods/tectonic-3.0.17-forge-1.20.1.jar",
+      "projectId": 686836,
+      "required": true,
+      "sha256": "c6de479b27cf090510de3f029918afc9fe17226981bd703e0002f7a25f4d8969",
+      "sizeBytes": 322575,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/686836/files/7197834/download"
+    },
+    {
+      "fileId": 8726911,
+      "fileName": "DoggyTalentsNext-1.20.1-1.19.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/694492/files/8726911",
+      "originHashes": {},
+      "path": "mods/DoggyTalentsNext-1.20.1-1.19.1.jar",
+      "projectId": 694492,
+      "required": true,
+      "sha256": "4e4e0aeee636906dba48b0055cb44ec591308180f9bc509c9040b278a815cb96",
+      "sizeBytes": 11306320,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/694492/files/8726911/download"
+    },
+    {
+      "fileId": 8696268,
+      "fileName": "modernfix-forge-5.27.77+mc1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/790626/files/8696268",
+      "originHashes": {},
+      "path": "mods/modernfix-forge-5.27.77+mc1.20.1.jar",
+      "projectId": 790626,
+      "required": true,
+      "sha256": "d4be9281c569eb761a5764a27c7733e6cb6a34adaff5392b711edf09bba32636",
+      "sizeBytes": 1001858,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/790626/files/8696268/download"
+    },
+    {
+      "fileId": 4652060,
+      "fileName": "oceansdelight-1.0.2-1.20.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/841262/files/4652060",
+      "originHashes": {},
+      "path": "mods/oceansdelight-1.0.2-1.20.jar",
+      "projectId": 841262,
+      "required": true,
+      "sha256": "ea6ae6bd1459046b7d7fd2c515a80b6966ff2c629bdf22d6298f0a73432b932d",
+      "sizeBytes": 90353,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/841262/files/4652060/download"
+    },
+    {
+      "fileId": 6511872,
+      "fileName": "DragN_Bettas-1.20.1-1.3.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/842591/files/6511872",
+      "originHashes": {},
+      "path": "mods/DragN_Bettas-1.20.1-1.3.jar",
+      "projectId": 842591,
+      "required": true,
+      "sha256": "ad1fe4cfdc5423cd2d709e7e1368bba0859fe8f527f1dc1c4193b15abddc92be",
+      "sizeBytes": 943029,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/842591/files/6511872/download"
+    },
+    {
+      "fileId": 5869180,
+      "fileName": "cristellib-1.1.6-forge.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/856996/files/5869180",
+      "originHashes": {},
+      "path": "mods/cristellib-1.1.6-forge.jar",
+      "projectId": 856996,
+      "required": true,
+      "sha256": "3856ad565ea45d6189452d813e2f021b365b686d3b1adae5f747c56a1e535d9f",
+      "sizeBytes": 431318,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/856996/files/5869180/download"
+    },
+    {
+      "fileId": 5099570,
+      "fileName": "RTF_v.2.8.4_1.20.x.zip",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/871190/files/5099570",
+      "originHashes": {},
+      "path": "resourcepacks/RTF_v.2.8.4_1.20.x.zip",
+      "projectId": 871190,
+      "required": true,
+      "sha256": "fee98ce0d181d22ec9ab665092f6a7b0899a6d12d57893dda41e76eab097929e",
+      "sizeBytes": 1505685,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/871190/files/5099570/download"
+    },
+    {
+      "fileId": 8657397,
+      "fileName": "amendments-1.20-2.2.6.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/896746/files/8657397",
+      "originHashes": {},
+      "path": "mods/amendments-1.20-2.2.6.jar",
+      "projectId": 896746,
+      "required": true,
+      "sha256": "46c7e1276bc77a0843267a6aeee381af61f16bedc7949447fff49eeb7aeb7917",
+      "sizeBytes": 1315525,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/896746/files/8657397/download"
+    },
+    {
+      "fileId": 7110922,
+      "fileName": "refurbished_furniture-forge-1.20.1-1.0.20.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/897116/files/7110922",
+      "originHashes": {},
+      "path": "mods/refurbished_furniture-forge-1.20.1-1.0.20.jar",
+      "projectId": 897116,
+      "required": true,
+      "sha256": "480546202aa21fa07e6b1571f3e3263e5690e9804afb7c35984642bcf473bc6e",
+      "sizeBytes": 6689588,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/897116/files/7110922/download"
+    },
+    {
+      "fileId": 5331760,
+      "fileName": "YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/897669/files/5331760",
+      "originHashes": {},
+      "path": "mods/YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+      "projectId": 897669,
+      "required": true,
+      "sha256": "728c0a807742356887edf7d4f736b3870b7c84007ec9c495c27da1dc0b61078d",
+      "sizeBytes": 806652,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/897669/files/5331760/download"
+    },
+    {
+      "fileId": 5634071,
+      "fileName": "ApothicAttributes-1.20.1-1.3.7.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/898963/files/5634071",
+      "originHashes": {},
+      "path": "mods/ApothicAttributes-1.20.1-1.3.7.jar",
+      "projectId": 898963,
+      "required": true,
+      "sha256": "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a",
+      "sizeBytes": 227511,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/898963/files/5634071/download"
+    },
+    {
+      "fileId": 5681725,
+      "fileName": "embeddium-0.3.31+mc1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/908741/files/5681725",
+      "originHashes": {},
+      "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+      "projectId": 908741,
+      "required": true,
+      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+      "sizeBytes": 1320675,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/908741/files/5681725/download"
+    },
+    {
+      "fileId": 5375499,
+      "fileName": "Better_Dogs_X_Doggy_Talents_Next_v1.2.2 [Forge] - [1.20-1.20.1].jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/922672/files/5375499",
+      "originHashes": {},
+      "path": "mods/Better_Dogs_X_Doggy_Talents_Next_v1.2.2 [Forge] - [1.20-1.20.1].jar",
+      "projectId": 922672,
+      "required": true,
+      "sha256": "f2d880b56586ef64f8acc00513365b2ed8bc3976987b93f6aa7c4b2a4eb78882",
+      "sizeBytes": 857588,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/922672/files/5375499/download"
+    },
+    {
+      "fileId": 5848216,
+      "fileName": "alexscaves-2.0.2.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/924854/files/5848216",
+      "originHashes": {},
+      "path": "mods/alexscaves-2.0.2.jar",
+      "projectId": 924854,
+      "required": true,
+      "sha256": "131e205ce3eed384d701b336d8a0d4a671108ed56b6eff6014f0e407db2997f0",
+      "sizeBytes": 74871657,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/924854/files/5848216/download"
+    },
+    {
+      "fileId": 6742615,
+      "fileName": "lithostitched-forge-1.20.1-1.4.11.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/936015/files/6742615",
+      "originHashes": {},
+      "path": "mods/lithostitched-forge-1.20.1-1.4.11.jar",
+      "projectId": 936015,
+      "required": true,
+      "sha256": "c19a5a36c0e6cb3782cf7ca5b9648fb1bce5fc41fd737bed423a1f4971bccf75",
+      "sizeBytes": 476347,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/936015/files/6742615/download"
+    },
+    {
+      "fileId": 6953952,
+      "fileName": "constantmusic-forge-1.0.6+mc1.20.2.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/949032/files/6953952",
+      "originHashes": {},
+      "path": "mods/constantmusic-forge-1.0.6+mc1.20.2.jar",
+      "projectId": 949032,
+      "required": true,
+      "sha256": "8d5a553f77b5d1ffe139fe43a7a7c7bf8239bb4d879da45c2118165c73624b57",
+      "sizeBytes": 789461,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/949032/files/6953952/download"
+    },
+    {
+      "fileId": 5121305,
+      "fileName": "hamsters-forge-1.0.3-1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/952435/files/5121305",
+      "originHashes": {},
+      "path": "mods/hamsters-forge-1.0.3-1.20.1.jar",
+      "projectId": 952435,
+      "required": true,
+      "sha256": "68a81007153fa97e8986306a2e358fcaa8a240d2fe8f30d361acfc43f8f7c51f",
+      "sizeBytes": 439448,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/952435/files/5121305/download"
+    },
+    {
+      "fileId": 5787839,
+      "fileName": "GlitchCore-forge-1.20.1-0.0.1.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/955399/files/5787839",
+      "originHashes": {},
+      "path": "mods/GlitchCore-forge-1.20.1-0.0.1.1.jar",
+      "projectId": 955399,
+      "required": true,
+      "sha256": "e42a8b513da08a910c133caeafad9fc2fcc22fdaaa2eb3e2516e9112a5a0db61",
+      "sizeBytes": 87550,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/955399/files/5787839/download"
+    },
+    {
+      "fileId": 6259758,
+      "fileName": "aquaculturedelight-1.1.1-forge-1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/961988/files/6259758",
+      "originHashes": {},
+      "path": "mods/aquaculturedelight-1.1.1-forge-1.20.1.jar",
+      "projectId": 961988,
+      "required": true,
+      "sha256": "eae5e753536614fbcf968f3f11cae54779d07e8547199ea5800dbb17617bfeee",
+      "sizeBytes": 225149,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/961988/files/6259758/download"
+    },
+    {
+      "fileId": 5477331,
+      "fileName": "Xaeros Naturalist Icons - 1.20.1.zip",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/963438/files/5477331",
+      "originHashes": {},
+      "path": "resourcepacks/Xaeros Naturalist Icons - 1.20.1.zip",
+      "projectId": 963438,
+      "required": true,
+      "sha256": "5375adaf7224a278cd89d34e74faae61a057b2ec5431d229740bb9e4a61c9add",
+      "sizeBytes": 610992,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/963438/files/5477331/download"
+    },
+    {
+      "fileId": 7121055,
+      "fileName": "rustic_engineer-1.1.4-forge-1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1026067/files/7121055",
+      "originHashes": {},
+      "path": "mods/rustic_engineer-1.1.4-forge-1.20.1.jar",
+      "projectId": 1026067,
+      "required": true,
+      "sha256": "bd8034b3135c87d26ab3477d4231f9fbd64a747574f2427611052eefe23b26df",
+      "sizeBytes": 1726320,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1026067/files/7121055/download"
+    },
+    {
+      "fileId": 7430964,
+      "fileName": "vminus-3.3.2.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1072978/files/7430964",
+      "originHashes": {},
+      "path": "mods/vminus-3.3.2.jar",
+      "projectId": 1072978,
+      "required": true,
+      "sha256": "9028afdfcc0de38167e484db87c0a899dc97a70ae7f81b5ec9d2b5fd86519c5a",
+      "sizeBytes": 1221242,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1072978/files/7430964/download"
+    },
+    {
+      "fileId": 7280525,
+      "fileName": "FarmersStructures-1.0.4-1.20.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1088877/files/7280525",
+      "originHashes": {},
+      "path": "mods/FarmersStructures-1.0.4-1.20.jar",
+      "projectId": 1088877,
+      "required": true,
+      "sha256": "f2b928394535398a609ec91858fbc63d2233fa957db83fda3372eefa645d02df",
+      "sizeBytes": 425995,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1088877/files/7280525/download"
+    },
+    {
+      "fileId": 8165506,
+      "fileName": "Luminous Beasts V1.2.7 - Forge 1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1089627/files/8165506",
+      "originHashes": {},
+      "path": "mods/Luminous Beasts V1.2.7 - Forge 1.20.1.jar",
+      "projectId": 1089627,
+      "required": true,
+      "sha256": "dd27bea022dab3aca47011819e17e6252315c1c8b1c5bb5d969481f0470d34b3",
+      "sizeBytes": 29468377,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1089627/files/8165506/download"
+    },
+    {
+      "fileId": 7779893,
+      "fileName": "spiceoflife_classic-forge-2.11.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1109288/files/7779893",
+      "originHashes": {},
+      "path": "mods/spiceoflife_classic-forge-2.11.jar",
+      "projectId": 1109288,
+      "required": true,
+      "sha256": "9341cf0da09ec4d4fd92c03c99565820baed6cfc35dd7b8c92f115b16635cd45",
+      "sizeBytes": 114928,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1109288/files/7779893/download"
+    },
+    {
+      "fileId": 7890874,
+      "fileName": "Realistic Mobs - 6.0.zip",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1109370/files/7890874",
+      "originHashes": {},
+      "path": "resourcepacks/Realistic Mobs - 6.0.zip",
+      "projectId": 1109370,
+      "required": true,
+      "sha256": "23a6f7dc0950d3a23f5c6fad2a9d2d66431b168e6cd9edd7bb5640bd238830ed",
+      "sizeBytes": 477599,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1109370/files/7890874/download"
+    },
+    {
+      "fileId": 8497803,
+      "fileName": "faunify-forge-1.20.1-1.3.3.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1123041/files/8497803",
+      "originHashes": {},
+      "path": "mods/faunify-forge-1.20.1-1.3.3.jar",
+      "projectId": 1123041,
+      "required": true,
+      "sha256": "65e908c6c0aacb0178e949517c0b15ab951e738b0679d708aca13111e17d6246",
+      "sizeBytes": 5508923,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1123041/files/8497803/download"
+    },
+    {
+      "fileId": 6544424,
+      "fileName": "gravestonecurioscompat-1.20.x-Forge-3.0.0.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1139062/files/6544424",
+      "originHashes": {},
+      "path": "mods/gravestonecurioscompat-1.20.x-Forge-3.0.0.jar",
+      "projectId": 1139062,
+      "required": true,
+      "sha256": "8a31efb5ae9a899c6dffd97e5988a9b93c6171aa79ff17d6a558665750eca2ca",
+      "sizeBytes": 12430,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1139062/files/6544424/download"
+    },
+    {
+      "fileId": 5916903,
+      "fileName": "GalesBugcatching_0.0.2_Forge_1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1143437/files/5916903",
+      "originHashes": {},
+      "path": "mods/GalesBugcatching_0.0.2_Forge_1.20.1.jar",
+      "projectId": 1143437,
+      "required": true,
+      "sha256": "5d0e09efaf7257de76eb221b4d4e672a1b57c324a081155977a9cbbe6870a8be",
+      "sizeBytes": 226528,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1143437/files/5916903/download"
+    },
+    {
+      "fileId": 6281646,
+      "fileName": "GuardRibbits-1.20.1-Forge-1.0.7.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1148985/files/6281646",
+      "originHashes": {},
+      "path": "mods/GuardRibbits-1.20.1-Forge-1.0.7.jar",
+      "projectId": 1148985,
+      "required": true,
+      "sha256": "04d1dd24d82ce5a09139fd5568383616b9f3bbc43742d820b077f39c5634def2",
+      "sizeBytes": 45714,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1148985/files/6281646/download"
+    },
+    {
+      "fileId": 6915956,
+      "fileName": "Compat_AlexsMobs-Naturalist.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1150228/files/6915956",
+      "originHashes": {},
+      "path": "mods/Compat_AlexsMobs-Naturalist.jar",
+      "projectId": 1150228,
+      "required": true,
+      "sha256": "9e821f389effb3f32421985aeaab20905a6802e46ec92062a34848fa6419b67d",
+      "sizeBytes": 107423,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1150228/files/6915956/download"
+    },
+    {
+      "fileId": 6411988,
+      "fileName": "Pretty Rain-1.20.1-Forge-1.1.3.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1163800/files/6411988",
+      "originHashes": {},
+      "path": "mods/Pretty Rain-1.20.1-Forge-1.1.3.jar",
+      "projectId": 1163800,
+      "required": true,
+      "sha256": "4d61ef6e1d1b4a3fb4acfc876fe0cfe14d56afe2097f952332c8c23838096ddf",
+      "sizeBytes": 601125,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1163800/files/6411988/download"
+    },
+    {
+      "fileId": 8555848,
+      "fileName": "farmerd_naturalist_compat-0.3-1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1236964/files/8555848",
+      "originHashes": {},
+      "path": "mods/farmerd_naturalist_compat-0.3-1.20.1.jar",
+      "projectId": 1236964,
+      "required": true,
+      "sha256": "73dfc3d87426f0373530faf0cd20fd4da90bd7ba290ed7d89fac1062af25f1ee",
+      "sizeBytes": 54601,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1236964/files/8555848/download"
+    },
+    {
+      "fileId": 7544807,
+      "fileName": "baguettelib-1.20.1-Forge-1.1.6.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1264423/files/7544807",
+      "originHashes": {},
+      "path": "mods/baguettelib-1.20.1-Forge-1.1.6.jar",
+      "projectId": 1264423,
+      "required": true,
+      "sha256": "2e61c531121902499b558aa22b9860a5a1d7aaa26f9b5ea727d8a758d808470f",
+      "sizeBytes": 31898,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1264423/files/7544807/download"
+    },
+    {
+      "fileId": 7178171,
+      "fileName": "tf_dnv-1.2.3.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1271268/files/7178171",
+      "originHashes": {},
+      "path": "mods/tf_dnv-1.2.3.jar",
+      "projectId": 1271268,
+      "required": true,
+      "sha256": "f6c4780c214c098a20b5d666f8ef0b8d6e92fa67a36f68f8259de1d9a12ed6f8",
+      "sizeBytes": 257178,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1271268/files/7178171/download"
+    },
+    {
+      "fileId": 7927503,
+      "fileName": "photon_v1.3b.zip",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1312687/files/7927503",
+      "originHashes": {},
+      "path": "shaderpacks/photon_v1.3b.zip",
+      "projectId": 1312687,
+      "required": true,
+      "sha256": "120897768eaa8cb1f14a3e98f88dff009ae3204ee3b96904a4fe8586edfc1ead",
+      "sizeBytes": 3800987,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1312687/files/7927503/download"
+    },
+    {
+      "fileId": 6919387,
+      "fileName": "useful_ribbits-1.0.2-forge-1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1328119/files/6919387",
+      "originHashes": {},
+      "path": "mods/useful_ribbits-1.0.2-forge-1.20.1.jar",
+      "projectId": 1328119,
+      "required": true,
+      "sha256": "2b56007a985b162477113bb2ea1776d9ce2ce602886ea21a88d8b2500d2ded5d",
+      "sizeBytes": 416439,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1328119/files/6919387/download"
+    },
+    {
+      "fileId": 6892552,
+      "fileName": "EclipseShaders.zip",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1328330/files/6892552",
+      "originHashes": {},
+      "path": "shaderpacks/EclipseShaders.zip",
+      "projectId": 1328330,
+      "required": true,
+      "sha256": "de2326c6ba11f592cc50c925dee3b021950725a10b66797865aa2dc5c856d2c5",
+      "sizeBytes": 153587,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1328330/files/6892552/download"
+    },
+    {
+      "fileId": 7967143,
+      "fileName": "furniture_mod_tools_refurbished-1.0.1-forge-1.20.1.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1405249/files/7967143",
+      "originHashes": {},
+      "path": "mods/furniture_mod_tools_refurbished-1.0.1-forge-1.20.1.jar",
+      "projectId": 1405249,
+      "required": true,
+      "sha256": "fd5484beed0481f82757f6185f9762f11160f8fb062506a31cada69f8bc691e3",
+      "sizeBytes": 231598,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1405249/files/7967143/download"
+    },
+    {
+      "fileId": 8343650,
+      "fileName": "inhabitants-1.2.0.jar",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1436034/files/8343650",
+      "originHashes": {},
+      "path": "mods/inhabitants-1.2.0.jar",
+      "projectId": 1436034,
+      "required": true,
+      "sha256": "fc41995f1efc2dbf0d71a9f462bc77d1cc0396a6dc9e0fd9aa39e381e56e480c",
+      "sizeBytes": 4456341,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1436034/files/8343650/download"
+    },
+    {
+      "fileId": 7790420,
+      "fileName": "BDxDTN.zip",
+      "metadataUrl": "https://www.curseforge.com/api/v1/mods/1491852/files/7790420",
+      "originHashes": {},
+      "path": "resourcepacks/BDxDTN.zip",
+      "projectId": 1491852,
+      "required": true,
+      "sha256": "5c647ed9712bce7f7db3e31d59d1af1df3e16ce390dcefd8b96baca7cd7cc4ea",
+      "sizeBytes": 522144,
+      "sourceUrl": "https://www.curseforge.com/api/v1/mods/1491852/files/7790420/download"
+    }
+  ],
+  "overrides": [
+    {
+      "archivePath": "overrides/config/CoroUtil/General.toml",
+      "path": "config/CoroUtil/General.toml",
+      "sha256": "d86beab1176c367beeed3b8fb8a2a8dfbd8a1db7293f067c01bc38c73020e398",
+      "sizeBytes": 133
+    },
+    {
+      "archivePath": "overrides/config/DistantHorizons.toml",
+      "path": "config/DistantHorizons.toml",
+      "sha256": "e182a004a63151cf085bb2d363456f4bce75520ff88b2ab48ab6efba4c359b6f",
+      "sizeBytes": 32492
+    },
+    {
+      "archivePath": "overrides/config/InventoryHUD/curios.json",
+      "path": "config/InventoryHUD/curios.json",
+      "sha256": "1452f9fbba9542edb81bea9d617b848ee705035f22e28697d26016117ba9a3c4",
+      "sizeBytes": 930
+    },
+    {
+      "archivePath": "overrides/config/Luminous_Beasts_Configuration.toml",
+      "path": "config/Luminous_Beasts_Configuration.toml",
+      "sha256": "63d119973f1cb96ee612ed6d49d09a6bf19f8c292baed444749ffc9138127e69",
+      "sizeBytes": 3718
+    },
+    {
+      "archivePath": "overrides/config/MouseTweaks.cfg",
+      "path": "config/MouseTweaks.cfg",
+      "sha256": "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4",
+      "sizeBytes": 135
+    },
+    {
+      "archivePath": "overrides/config/ageofweapons-client.toml",
+      "path": "config/ageofweapons-client.toml",
+      "sha256": "58410369a530ab061e225e5fe77fa7dd95bd36e6fed434bb652f4e12a994ffc2",
+      "sizeBytes": 373
+    },
+    {
+      "archivePath": "overrides/config/aiimprovements-common.toml",
+      "path": "config/aiimprovements-common.toml",
+      "sha256": "08a9f7c6f63bd35d49b15fa5bccd8cdf667f21af0c9a8cb2ab5998eb598ee7c3",
+      "sizeBytes": 6211
+    },
+    {
+      "archivePath": "overrides/config/alexscaves-client.toml",
+      "path": "config/alexscaves-client.toml",
+      "sha256": "4c146ba6e12b1bdc2259f9bb8ee48ffc20719b8c506726e1c736eccc99c94758",
+      "sizeBytes": 1900
+    },
+    {
+      "archivePath": "overrides/config/alexscaves-general.toml",
+      "path": "config/alexscaves-general.toml",
+      "sha256": "232e6e03c16b2d664ffbca9014dc72da2ff952b514d514087288fda1237dbaed",
+      "sizeBytes": 6084
+    },
+    {
+      "archivePath": "overrides/config/alexscaves_biome_generation/abyssal_chasm.json",
+      "path": "config/alexscaves_biome_generation/abyssal_chasm.json",
+      "sha256": "d286a521c5fd852ef189e15f02952d3e6f529efbb67fe769d88d45183279c3b9",
+      "sizeBytes": 272
+    },
+    {
+      "archivePath": "overrides/config/alexscaves_biome_generation/candy_cavity.json",
+      "path": "config/alexscaves_biome_generation/candy_cavity.json",
+      "sha256": "02120d68d535ce346b1d66d42a039a0683ee4432b8537d70fbb2f1bf59c4d364",
+      "sizeBytes": 227
+    },
+    {
+      "archivePath": "overrides/config/alexscaves_biome_generation/forlorn_hollows.json",
+      "path": "config/alexscaves_biome_generation/forlorn_hollows.json",
+      "sha256": "5eea375f709ff5d7096b51fdc32b671952e1d2aed9f48c9bd9bc8e50ec2cb7f7",
+      "sizeBytes": 226
+    },
+    {
+      "archivePath": "overrides/config/alexscaves_biome_generation/magnetic_caves.json",
+      "path": "config/alexscaves_biome_generation/magnetic_caves.json",
+      "sha256": "cf811ff0e46881d7993eb4910d9891ff6472554b613d3b3940deb0c6f1e0a779",
+      "sizeBytes": 226
+    },
+    {
+      "archivePath": "overrides/config/alexscaves_biome_generation/primordial_caves.json",
+      "path": "config/alexscaves_biome_generation/primordial_caves.json",
+      "sha256": "f0e2da7cf5d77abef1bd270cb7c288e3f57c001005fe41e11d545d948b06474d",
+      "sizeBytes": 227
+    },
+    {
+      "archivePath": "overrides/config/alexscaves_biome_generation/toxic_caves.json",
+      "path": "config/alexscaves_biome_generation/toxic_caves.json",
+      "sha256": "d6d7d5becfd20cca48dabcb838021694740bd874fba80a259b05d37bcc720a43",
+      "sizeBytes": 226
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs.toml",
+      "path": "config/alexsmobs.toml",
+      "sha256": "7c01df704a66653df7793e4c6a856815be283106df03765f196c89bd962d463c",
+      "sizeBytes": 36192
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/alligator_snapping_turtle_spawns.json",
+      "path": "config/alexsmobs/alligator_snapping_turtle_spawns.json",
+      "sha256": "df14afd6e1e96ace0dc8e4c71bc325e3baec8dbeaebf61f682561a70fc145f9d",
+      "sizeBytes": 754
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/anaconda_spawns.json",
+      "path": "config/alexsmobs/anaconda_spawns.json",
+      "sha256": "ca961946a7b3c6e9abcb1bb82bbf36e1f9ce01d11769a06a7fbff6351293ff5d",
+      "sizeBytes": 1036
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/anteater_spawns.json",
+      "path": "config/alexsmobs/anteater_spawns.json",
+      "sha256": "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990",
+      "sizeBytes": 1166
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/bald_eagle_spawns.json",
+      "path": "config/alexsmobs/bald_eagle_spawns.json",
+      "sha256": "f8b51a798bfa4b51e0ee8fb78c860ca5b2677583db10584792a0e1548f17d396",
+      "sizeBytes": 2723
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/banana_slug_spawns.json",
+      "path": "config/alexsmobs/banana_slug_spawns.json",
+      "sha256": "1d5d0ce4ef42e94f0361c41b4b2402b64e87f0b1b987e1f1b2f6b2ac377211a7",
+      "sizeBytes": 1697
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/bison_spawns.json",
+      "path": "config/alexsmobs/bison_spawns.json",
+      "sha256": "78e726ed002a31f5084a7b49fcce467c5623a046981d6c59d9ed7c4eb6cdbb1e",
+      "sizeBytes": 1761
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/blobfish_spawns.json",
+      "path": "config/alexsmobs/blobfish_spawns.json",
+      "sha256": "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f",
+      "sizeBytes": 146
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/blue_jay_spawns.json",
+      "path": "config/alexsmobs/blue_jay_spawns.json",
+      "sha256": "7d1f784ab378e1e851e73dbb6f81866420c1328d25f754546d82c417bf304644",
+      "sizeBytes": 4020
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/bone_serpent_spawns.json",
+      "path": "config/alexsmobs/bone_serpent_spawns.json",
+      "sha256": "47eef91378d3d6455a911d58cc3afdbfcdda7fd49968a7921b22620faa8ff672",
+      "sizeBytes": 257
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/bunfungus_spawns.json",
+      "path": "config/alexsmobs/bunfungus_spawns.json",
+      "sha256": "5d5a9d2039b6df546b788f62cb376cc29312a7115a5553541652aad7259436a6",
+      "sizeBytes": 486
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/cachalot_whale_beached_spawns.json",
+      "path": "config/alexsmobs/cachalot_whale_beached_spawns.json",
+      "sha256": "73b8f83ddfa936642b38af1003e3c47eab6f089ad61612ee5181137409038f57",
+      "sizeBytes": 642
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/cachalot_whale_spawns.json",
+      "path": "config/alexsmobs/cachalot_whale_spawns.json",
+      "sha256": "fb901f1ea0bce7b9fb51dfaeb565539a3c1a9ee86bafb49caddac7ca1002e296",
+      "sizeBytes": 893
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/caiman_spawns.json",
+      "path": "config/alexsmobs/caiman_spawns.json",
+      "sha256": "542cca079ae671a6d928737b622b205deebfe2aed5864a01b5048f501aec2753",
+      "sizeBytes": 291
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/capuchin_monkey_spawns.json",
+      "path": "config/alexsmobs/capuchin_monkey_spawns.json",
+      "sha256": "83b68d395236771ae9276f48b2988cfa9eb65e14dc41531b37a6b4e77c64859a",
+      "sizeBytes": 1184
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/catfish_spawns.json",
+      "path": "config/alexsmobs/catfish_spawns.json",
+      "sha256": "3c097d29c1f74807815d4c13e3586a76528ac3c104670ce95852bd3b62f9e16e",
+      "sizeBytes": 1097
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/cave_centipede_spawns.json",
+      "path": "config/alexsmobs/cave_centipede_spawns.json",
+      "sha256": "973b8ebc19fa04e02b050f28359ee6bffbae93367f49ecac10892f4a2c1dad7d",
+      "sizeBytes": 2200
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/cockroach_spawns.json",
+      "path": "config/alexsmobs/cockroach_spawns.json",
+      "sha256": "97a67afb52f1398f2c55e2a74001e5b893394e28d3f0eb00695f049bdd19f204",
+      "sizeBytes": 2085
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/comb_jelly_spawns.json",
+      "path": "config/alexsmobs/comb_jelly_spawns.json",
+      "sha256": "cf9ba87b0d2001543fe09d8f6a4c602c03644643a9bd49d1e9ca0b041ab4dc02",
+      "sizeBytes": 414
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/cosmaw_spawns.json",
+      "path": "config/alexsmobs/cosmaw_spawns.json",
+      "sha256": "8e1d05a9b4ab8b923ff4951ef391665f3bdd218d943152f6f1f57509786bc0f7",
+      "sizeBytes": 371
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/cosmic_cod_spawns.json",
+      "path": "config/alexsmobs/cosmic_cod_spawns.json",
+      "sha256": "aed14e990ed38ee78214b1ea4a15e06bca1b8d098e1e440596be9ab14e4403b8",
+      "sizeBytes": 139
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/crimson_mosquito_spawns.json",
+      "path": "config/alexsmobs/crimson_mosquito_spawns.json",
+      "sha256": "104fa9ce71421c5023abba88ce382957828b22341b44c2d03b3300b760482c9d",
+      "sizeBytes": 785
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/crocodile_spawns.json",
+      "path": "config/alexsmobs/crocodile_spawns.json",
+      "sha256": "a73d36d1b5dd75eb20f6143193b991e942f4ef4cef725835b66ec01197d7074f",
+      "sizeBytes": 1007
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/crow_spawns.json",
+      "path": "config/alexsmobs/crow_spawns.json",
+      "sha256": "cace87b5d504be10d1fff107ad14349066ae1c39d5200a7a29bdd5476167d9b8",
+      "sizeBytes": 5146
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/devils_hole_pupfish_spawns.json",
+      "path": "config/alexsmobs/devils_hole_pupfish_spawns.json",
+      "sha256": "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402",
+      "sizeBytes": 145
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/dropbear_spawns.json",
+      "path": "config/alexsmobs/dropbear_spawns.json",
+      "sha256": "0fa8f72e4c73805727577a343758cfd39377cbdadebb88b6b2343183053e16cb",
+      "sizeBytes": 403
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/elephant_spawns.json",
+      "path": "config/alexsmobs/elephant_spawns.json",
+      "sha256": "cac271d780a6ed65db7b22e6944b6d456805d72b309865d6293ad6aa4f60c3e2",
+      "sizeBytes": 1163
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/emu_spawns.json",
+      "path": "config/alexsmobs/emu_spawns.json",
+      "sha256": "70e30e058709266e665eb6642df126eeee744d05e63d77344501e78cb4a37851",
+      "sizeBytes": 1661
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/endergrade_spawns.json",
+      "path": "config/alexsmobs/endergrade_spawns.json",
+      "sha256": "ca6e68bd3e74eb9cedcdbae4c82f594c4e85bdd54e1d0e35344a3febb9672980",
+      "sizeBytes": 250
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/enderiophage_spawns.json",
+      "path": "config/alexsmobs/enderiophage_spawns.json",
+      "sha256": "846748f4f352dead7fae39221d653713b7cbd775eaf10f80e0dea86f4e9ccb9a",
+      "sizeBytes": 603
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/farseer.json",
+      "path": "config/alexsmobs/farseer.json",
+      "sha256": "c245528d844458d8ac416572ee0df7575bb23d58beb07367d4cd55c66fec9000",
+      "sizeBytes": 266
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/flutter_spawns.json",
+      "path": "config/alexsmobs/flutter_spawns.json",
+      "sha256": "f729be2a0bc7bccc88cde40464f990d6074bfcf52a0d1d6719d8ebcd63c496ff",
+      "sizeBytes": 147
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/fly_spawns.json",
+      "path": "config/alexsmobs/fly_spawns.json",
+      "sha256": "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402",
+      "sizeBytes": 145
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/flying_fish_spawns.json",
+      "path": "config/alexsmobs/flying_fish_spawns.json",
+      "sha256": "69904b309696b6081cdec1ea87bdb62f84886cf6dac600a8bca231860c3a3f2f",
+      "sizeBytes": 716
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/frilled_shark_spawns.json",
+      "path": "config/alexsmobs/frilled_shark_spawns.json",
+      "sha256": "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f",
+      "sizeBytes": 146
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/froststalker_spawns.json",
+      "path": "config/alexsmobs/froststalker_spawns.json",
+      "sha256": "2cc43cdc9df3b20cc2eeb75a3c11736558f544571640607d08dec5c0a939c02d",
+      "sizeBytes": 934
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/gazelle_spawns.json",
+      "path": "config/alexsmobs/gazelle_spawns.json",
+      "sha256": "17a5c3263942410596f91fb0aece138e5115bfabfa2a5913a63406fcb64b42d0",
+      "sizeBytes": 1050
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/gelada_monkey_spawns.json",
+      "path": "config/alexsmobs/gelada_monkey_spawns.json",
+      "sha256": "cdd0380bfa9b754856150966a042f807ac48d2f9409f4f2b543be19e87f4c41f",
+      "sizeBytes": 1001
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/giant_squid_spawns.json",
+      "path": "config/alexsmobs/giant_squid_spawns.json",
+      "sha256": "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f",
+      "sizeBytes": 146
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/gorilla_spawns.json",
+      "path": "config/alexsmobs/gorilla_spawns.json",
+      "sha256": "8c90151f66a632b01e7b8f6998f72618720aae5362c1df0bdd7fefdb13cc20c8",
+      "sizeBytes": 1053
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/grizzly_bear_spawns.json",
+      "path": "config/alexsmobs/grizzly_bear_spawns.json",
+      "sha256": "7d1f784ab378e1e851e73dbb6f81866420c1328d25f754546d82c417bf304644",
+      "sizeBytes": 4020
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/guster_spawns.json",
+      "path": "config/alexsmobs/guster_spawns.json",
+      "sha256": "263974f58a4b48df633648246820681745da9f9e16f30fefe6e07f576251dfb1",
+      "sizeBytes": 1132
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/hammerhead_shark_spawns.json",
+      "path": "config/alexsmobs/hammerhead_shark_spawns.json",
+      "sha256": "a5eeb1a3843a12ef4fde1d8a3a5f13161034457c0901d3f938aa71a20e6712f3",
+      "sizeBytes": 254
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/hummingbird_spawns.json",
+      "path": "config/alexsmobs/hummingbird_spawns.json",
+      "sha256": "6aa305d47ca32364d445c04c8a20da36a7ccef97955c27e834d4114604d2785d",
+      "sizeBytes": 3029
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/jerboa_spawns.json",
+      "path": "config/alexsmobs/jerboa_spawns.json",
+      "sha256": "c4b2ef89d9ad5c4dffcebb51209837da430b166c5767c1a38d90911c4445b124",
+      "sizeBytes": 1252
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/kangaroo_spawns.json",
+      "path": "config/alexsmobs/kangaroo_spawns.json",
+      "sha256": "70e30e058709266e665eb6642df126eeee744d05e63d77344501e78cb4a37851",
+      "sizeBytes": 1661
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/komodo_dragon_spawns.json",
+      "path": "config/alexsmobs/komodo_dragon_spawns.json",
+      "sha256": "695a3eb4d61a8208cc634871c237b0e6efc980ac668793f4686848e32cda0907",
+      "sizeBytes": 775
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/laviathan_spawns.json",
+      "path": "config/alexsmobs/laviathan_spawns.json",
+      "sha256": "07d0215377f12f1299ec46b6277426c3cf957aa1d310c97fa943cdf5ace8d260",
+      "sizeBytes": 142
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/leafcutter_anthill_spawns.json",
+      "path": "config/alexsmobs/leafcutter_anthill_spawns.json",
+      "sha256": "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990",
+      "sizeBytes": 1166
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/lobster_spawns.json",
+      "path": "config/alexsmobs/lobster_spawns.json",
+      "sha256": "bb0c918e8dbd4d003417a1bcabb38b8433d1f9be95fe6f8feef95d30616b49a7",
+      "sizeBytes": 398
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/maned_wolf_spawns.json",
+      "path": "config/alexsmobs/maned_wolf_spawns.json",
+      "sha256": "8483d96341369b430ff2ebfebd7562b0c58c40b96be541cc88189fc696606a0d",
+      "sizeBytes": 1037
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/mantis_shrimp_spawns.json",
+      "path": "config/alexsmobs/mantis_shrimp_spawns.json",
+      "sha256": "4f6099fe4d9f99530f9f0f9bae7e55c0713506efdc47da69d227ae62137647e4",
+      "sizeBytes": 385
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/mimic_octopus_spawns.json",
+      "path": "config/alexsmobs/mimic_octopus_spawns.json",
+      "sha256": "9c68a433ab6f75ff9e8d46868480158e4c1f46949779cb0b0d973f7759dbfc2d",
+      "sizeBytes": 373
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/mimicube_spawns.json",
+      "path": "config/alexsmobs/mimicube_spawns.json",
+      "sha256": "fcace6e8c558df6eb13827f7a2b4a7f43c9fdfd3015331bd7e277329ca034c34",
+      "sizeBytes": 365
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/moose_spawns.json",
+      "path": "config/alexsmobs/moose_spawns.json",
+      "sha256": "abac051da2458ec848604b66a6d7889f7c715060bb9706c1d1822155127d096c",
+      "sizeBytes": 2291
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/mudskipper_spawns.json",
+      "path": "config/alexsmobs/mudskipper_spawns.json",
+      "sha256": "542cca079ae671a6d928737b622b205deebfe2aed5864a01b5048f501aec2753",
+      "sizeBytes": 291
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/mungus_spawns.json",
+      "path": "config/alexsmobs/mungus_spawns.json",
+      "sha256": "5d5a9d2039b6df546b788f62cb376cc29312a7115a5553541652aad7259436a6",
+      "sizeBytes": 486
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/murmur.json",
+      "path": "config/alexsmobs/murmur.json",
+      "sha256": "973b8ebc19fa04e02b050f28359ee6bffbae93367f49ecac10892f4a2c1dad7d",
+      "sizeBytes": 2200
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/orca_spawns.json",
+      "path": "config/alexsmobs/orca_spawns.json",
+      "sha256": "2e62ae273c3488a294068e5ed737dbf08791f4758cd3659308824d7bf4ece377",
+      "sizeBytes": 255
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/platypus_spawns.json",
+      "path": "config/alexsmobs/platypus_spawns.json",
+      "sha256": "b96f9e44f59f54b67460784fb1fdfa06d053f9ca9abb4fc3b04f222fd65ee958",
+      "sizeBytes": 625
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/potoo_spawns.json",
+      "path": "config/alexsmobs/potoo_spawns.json",
+      "sha256": "59c5832a40ef0e7212a4d499862f931a5dfcd3ff6d68598153f1274191b0939d",
+      "sizeBytes": 148
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/raccoon_spawns.json",
+      "path": "config/alexsmobs/raccoon_spawns.json",
+      "sha256": "2f353aa8720d03fbdef9d9e4932ecc4435b7923bbc72191fab6f46acb66d3a12",
+      "sizeBytes": 3712
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/rain_frog_spawns.json",
+      "path": "config/alexsmobs/rain_frog_spawns.json",
+      "sha256": "c4b2ef89d9ad5c4dffcebb51209837da430b166c5767c1a38d90911c4445b124",
+      "sizeBytes": 1252
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/rattlesnake_spawns.json",
+      "path": "config/alexsmobs/rattlesnake_spawns.json",
+      "sha256": "b8662bb3de9e2e5cc4af3773700fe6446c389980a80f6350f99d51f3fa2cef39",
+      "sizeBytes": 1646
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/rhinoceros_spawns.json",
+      "path": "config/alexsmobs/rhinoceros_spawns.json",
+      "sha256": "17a5c3263942410596f91fb0aece138e5115bfabfa2a5913a63406fcb64b42d0",
+      "sizeBytes": 1050
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/roadrunner_spawns.json",
+      "path": "config/alexsmobs/roadrunner_spawns.json",
+      "sha256": "b8662bb3de9e2e5cc4af3773700fe6446c389980a80f6350f99d51f3fa2cef39",
+      "sizeBytes": 1646
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/rocky_roller_spawns.json",
+      "path": "config/alexsmobs/rocky_roller_spawns.json",
+      "sha256": "98dc351abc061685560adc82bd3ffa6e4c87d4faab81e9bb6a9e2a6f07cdb177",
+      "sizeBytes": 673
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/seagull_spawns.json",
+      "path": "config/alexsmobs/seagull_spawns.json",
+      "sha256": "4dca182ebef46ea0076b8e8066add18f69527cf2f81da83e77e0409127c92dc4",
+      "sizeBytes": 1296
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/seal_spawns.json",
+      "path": "config/alexsmobs/seal_spawns.json",
+      "sha256": "ef706c1e2ba0b9356523f8aeb3679303ab98d85c9b761d0e55962e930be4d8e6",
+      "sizeBytes": 877
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/shoebill_spawns.json",
+      "path": "config/alexsmobs/shoebill_spawns.json",
+      "sha256": "0d8683c0a1b8176d4e89f88c4f3b1e6fbf6b269781497a190749904c7323eeec",
+      "sizeBytes": 623
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/skelewag_spawns.json",
+      "path": "config/alexsmobs/skelewag_spawns.json",
+      "sha256": "86aad88d05c283679e85900cab1bf3977d496849005ac068a14e40b93db35aa2",
+      "sizeBytes": 374
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/skreecher.json",
+      "path": "config/alexsmobs/skreecher.json",
+      "sha256": "f812e719afb24421c6853dacf4d1f66864305e335cfdf6193613d7c408ecab30",
+      "sizeBytes": 276
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/skunk_spawns.json",
+      "path": "config/alexsmobs/skunk_spawns.json",
+      "sha256": "01cc2eb4d92ba30b7301b9325a353cd96c5c7ff263c348795bfb34698cf8f11b",
+      "sizeBytes": 2037
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/snow_leopard_spawns.json",
+      "path": "config/alexsmobs/snow_leopard_spawns.json",
+      "sha256": "fdf546af7c7ff2307d0862c0802450eef1e99554af3a340e7a6af69fa5785ea5",
+      "sizeBytes": 1808
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/soul_vulture_spawns.json",
+      "path": "config/alexsmobs/soul_vulture_spawns.json",
+      "sha256": "45407796e49769550eef92fd3953daa191c85aaf032fb2be32fe591b0199a172",
+      "sizeBytes": 523
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/spectre_spawns.json",
+      "path": "config/alexsmobs/spectre_spawns.json",
+      "sha256": "ca6e68bd3e74eb9cedcdbae4c82f594c4e85bdd54e1d0e35344a3febb9672980",
+      "sizeBytes": 250
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/straddler_spawns.json",
+      "path": "config/alexsmobs/straddler_spawns.json",
+      "sha256": "5ee746cf50b358048a0243e4c45997285cf4a9b736758d388ad730d4ed493900",
+      "sizeBytes": 664
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/stradpole_spawns.json",
+      "path": "config/alexsmobs/stradpole_spawns.json",
+      "sha256": "5ee746cf50b358048a0243e4c45997285cf4a9b736758d388ad730d4ed493900",
+      "sizeBytes": 664
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/sugar_glider_spawns.json",
+      "path": "config/alexsmobs/sugar_glider_spawns.json",
+      "sha256": "cec5208e2e9f12aa8ce13d0f6d34a18500a77d143441c9b511df21c623fe368f",
+      "sizeBytes": 418
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/sunbird_spawns.json",
+      "path": "config/alexsmobs/sunbird_spawns.json",
+      "sha256": "7b82ff39e191bd213cd8ecf06ff9a78c4658e6f6b9d8b48a4fcc4017e7268cb5",
+      "sizeBytes": 3925
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/tarantula_hawk_spawns.json",
+      "path": "config/alexsmobs/tarantula_hawk_spawns.json",
+      "sha256": "c4b2ef89d9ad5c4dffcebb51209837da430b166c5767c1a38d90911c4445b124",
+      "sizeBytes": 1252
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/tasmanian_devil_spawns.json",
+      "path": "config/alexsmobs/tasmanian_devil_spawns.json",
+      "sha256": "40c769365424d492a4c17700bb8cfac4c8ce7fac2bc16728f0c4287e3a043130",
+      "sizeBytes": 1908
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/terrapin_spawns.json",
+      "path": "config/alexsmobs/terrapin_spawns.json",
+      "sha256": "b96f9e44f59f54b67460784fb1fdfa06d053f9ca9abb4fc3b04f222fd65ee958",
+      "sizeBytes": 625
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/tiger_spawns.json",
+      "path": "config/alexsmobs/tiger_spawns.json",
+      "sha256": "f88fc1b519759fe41347afca59030619365e173c577e8c1adfcb88777078d066",
+      "sizeBytes": 1209
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/toucan_spawns.json",
+      "path": "config/alexsmobs/toucan_spawns.json",
+      "sha256": "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990",
+      "sizeBytes": 1166
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/triops_spawns.json",
+      "path": "config/alexsmobs/triops_spawns.json",
+      "sha256": "c4b2ef89d9ad5c4dffcebb51209837da430b166c5767c1a38d90911c4445b124",
+      "sizeBytes": 1252
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/tusklin_spawns.json",
+      "path": "config/alexsmobs/tusklin_spawns.json",
+      "sha256": "9ab4772704660c679ea30dff2db2c1272843e00675e2a7e610adcc6486120c3c",
+      "sizeBytes": 882
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/underminer.json",
+      "path": "config/alexsmobs/underminer.json",
+      "sha256": "97a67afb52f1398f2c55e2a74001e5b893394e28d3f0eb00695f049bdd19f204",
+      "sizeBytes": 2085
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/void_worm_spawns.json",
+      "path": "config/alexsmobs/void_worm_spawns.json",
+      "sha256": "6712a2d6165ed52b7d251a8fc4cbfb6c1f834210a8bda82b55440402fd2d3273",
+      "sizeBytes": 18
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/warped_mosco_spawns.json",
+      "path": "config/alexsmobs/warped_mosco_spawns.json",
+      "sha256": "6712a2d6165ed52b7d251a8fc4cbfb6c1f834210a8bda82b55440402fd2d3273",
+      "sizeBytes": 18
+    },
+    {
+      "archivePath": "overrides/config/alexsmobs/warped_toad_spawns.json",
+      "path": "config/alexsmobs/warped_toad_spawns.json",
+      "sha256": "72126b26d7f3ae03b80df97dd103e0cec87d10829e86ac8b08da23abc7b318d8",
+      "sizeBytes": 661
+    },
+    {
+      "archivePath": "overrides/config/amendments-client.toml",
+      "path": "config/amendments-client.toml",
+      "sha256": "8eab3ba39b22456ffd9d28281d4cff6a56bd8732d354190d8445c99ad2c02851",
+      "sizeBytes": 4363
+    },
+    {
+      "archivePath": "overrides/config/amendments-common.toml",
+      "path": "config/amendments-common.toml",
+      "sha256": "7c0d6e5285fa81d9967a2562e03bc3e4aaf202b696defb3ad29973d38599c154",
+      "sizeBytes": 5008
+    },
+    {
+      "archivePath": "overrides/config/apotheosis/adventure.cfg",
+      "path": "config/apotheosis/adventure.cfg",
+      "sha256": "279e747ad9cb09255f3178d44661dc44f9f38e77a6c5ca7252adcbee923c1a8d",
+      "sizeBytes": 6653
+    },
+    {
+      "archivePath": "overrides/config/apotheosis/apotheosis.cfg",
+      "path": "config/apotheosis/apotheosis.cfg",
+      "sha256": "9665f22f77597b42cf5adc02e351253525fd76dd45b885f258dafbb038a24e26",
+      "sizeBytes": 1060
+    },
+    {
+      "archivePath": "overrides/config/apotheosis/ench.cfg",
+      "path": "config/apotheosis/ench.cfg",
+      "sha256": "6fbf05e2719f095908f8196a694f6a8f36bc39c7d5e71644b0ea55e025c8b80f",
+      "sizeBytes": 480
+    },
+    {
+      "archivePath": "overrides/config/apotheosis/enchantments.cfg",
+      "path": "config/apotheosis/enchantments.cfg",
+      "sha256": "046504f72bf295df3cddf0b70d0944f42c81a1a9a0901e7624b442f2fc4d5b76",
+      "sizeBytes": 157876
+    },
+    {
+      "archivePath": "overrides/config/apotheosis/garden.cfg",
+      "path": "config/apotheosis/garden.cfg",
+      "sha256": "8dea2945143e4e9e5bb0c6460296ad42a45ad95518d75a9ae36e2645c1f1e2be",
+      "sizeBytes": 730
+    },
+    {
+      "archivePath": "overrides/config/apotheosis/names.cfg",
+      "path": "config/apotheosis/names.cfg",
+      "sha256": "6a334d5118230519437f284a73017caf3b0979312d8e2dbf48bd84f4f4166baf",
+      "sizeBytes": 85588
+    },
+    {
+      "archivePath": "overrides/config/apotheosis/potion.cfg",
+      "path": "config/apotheosis/potion.cfg",
+      "sha256": "eb5ccfa9af9f8723d9012193f4fd623373038dc323b30262f6d9ab3e2286853c",
+      "sizeBytes": 840
+    },
+    {
+      "archivePath": "overrides/config/apotheosis/spawner.cfg",
+      "path": "config/apotheosis/spawner.cfg",
+      "sha256": "34b0d9e7634790b237c4bde3119028da00081b1090c5fcc0570d12936e0f0d8e",
+      "sizeBytes": 1039
+    },
+    {
+      "archivePath": "overrides/config/apotheosis/village.cfg",
+      "path": "config/apotheosis/village.cfg",
+      "sha256": "e107b59d9f2fc528d7f0f705fc96db903ca897af2151e91a1eb5e8ab2c338996",
+      "sizeBytes": 817
+    },
+    {
+      "archivePath": "overrides/config/appleskin-client.toml",
+      "path": "config/appleskin-client.toml",
+      "sha256": "e6609ffbea927ee6390b1317bb6f3abb3f31ee591ca5c1d5e748f5e625fefea1",
+      "sizeBytes": 1361
+    },
+    {
+      "archivePath": "overrides/config/aquaculture-common.toml",
+      "path": "config/aquaculture-common.toml",
+      "sha256": "aff201054383adfd67347e968dd6aeaccd339454d51dd50983654b2c732acc31",
+      "sizeBytes": 825
+    },
+    {
+      "archivePath": "overrides/config/attributeslib.cfg",
+      "path": "config/attributeslib.cfg",
+      "sha256": "fe85b449a9f8e1b5b74799822840aedfb5e2b8e269cbb1503f6d4c12a7a47fe7",
+      "sizeBytes": 2686
+    },
+    {
+      "archivePath": "overrides/config/bettas_aquatics-common.toml",
+      "path": "config/bettas_aquatics-common.toml",
+      "sha256": "f1ca1fe31c97f1e0a2b8f939d36305d31133c92778c50c5f323071f5b04b3719",
+      "sizeBytes": 415
+    },
+    {
+      "archivePath": "overrides/config/bettercombat/client.json5",
+      "path": "config/bettercombat/client.json5",
+      "sha256": "8b11818b19f97decfcb119cce4038bfe28e83fbf3d2173a5472df678fce1a842",
+      "sizeBytes": 554
+    },
+    {
+      "archivePath": "overrides/config/bettercombat/fallback_compatibility.json",
+      "path": "config/bettercombat/fallback_compatibility.json",
+      "sha256": "754feb4474a3f4d9fe6bd08f38c248fd5a796ed51f38d7d5704680250f3a34ca",
+      "sizeBytes": 2995
+    },
+    {
+      "archivePath": "overrides/config/bettercombat/server.json5",
+      "path": "config/bettercombat/server.json5",
+      "sha256": "cdf806c0ace89872a439f44f383132ed75003ae3445d55faa02a5f5b29aad4ef",
+      "sizeBytes": 5268
+    },
+    {
+      "archivePath": "overrides/config/betterdungeons-forge-1_20.toml",
+      "path": "config/betterdungeons-forge-1_20.toml",
+      "sha256": "946ce267d09bcedf40defb277de8b64ee72b37118230d47b20eabf55aa32f91a",
+      "sizeBytes": 3486
+    },
+    {
+      "archivePath": "overrides/config/betterjungletemples-forge-1_20.toml",
+      "path": "config/betterjungletemples-forge-1_20.toml",
+      "sha256": "1e558a006956669d6ab8dc9941eba2050365516c46f7008b3a9ee7b49764e273",
+      "sizeBytes": 126
+    },
+    {
+      "archivePath": "overrides/config/biomesoplenty/biome_toggles.json",
+      "path": "config/biomesoplenty/biome_toggles.json",
+      "sha256": "6184168c00c4f45e874e0043304992c67beb5d5306e6150dec4f79dd4dd24b71",
+      "sizeBytes": 1999
+    },
+    {
+      "archivePath": "overrides/config/biomesoplenty/generation.toml",
+      "path": "config/biomesoplenty/generation.toml",
+      "sha256": "9de600b6c85029f74a7549a6f7074065ac55310666c54bebd4c3bf573b0379d7",
+      "sizeBytes": 619
+    },
+    {
+      "archivePath": "overrides/config/blueprint-client.toml",
+      "path": "config/blueprint-client.toml",
+      "sha256": "8fbb7db508c2d5b5d7031e2143f5a4ec2f1656cabdee5b8165e3571160584fea",
+      "sizeBytes": 903
+    },
+    {
+      "archivePath": "overrides/config/blueprint-common.toml",
+      "path": "config/blueprint-common.toml",
+      "sha256": "d335fd00458005d989d55a6615073d5b390ea08d5e1d129229518f90d5d3ef9b",
+      "sizeBytes": 614
+    },
+    {
+      "archivePath": "overrides/config/callablehorses-common.toml",
+      "path": "config/callablehorses-common.toml",
+      "sha256": "25f6ff512b0cc12789eda736c153216c9566ecc8ee898cbd0d8edafd77d7b178",
+      "sizeBytes": 1510
+    },
+    {
+      "archivePath": "overrides/config/chunky/config.json",
+      "path": "config/chunky/config.json",
+      "sha256": "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8",
+      "sizeBytes": 146
+    },
+    {
+      "archivePath": "overrides/config/citadel-common.toml",
+      "path": "config/citadel-common.toml",
+      "sha256": "3fcd8013137a86c00953d4be1e56945b84b87594be722bbf3b3be8d752e2577f",
+      "sizeBytes": 648
+    },
+    {
+      "archivePath": "overrides/config/collective.json5",
+      "path": "config/collective.json5",
+      "sha256": "b6243b955bf123f86c947510d9f8f3a4b5f7b8fe3775d834f458d60a3223847f",
+      "sizeBytes": 827
+    },
+    {
+      "archivePath": "overrides/config/configured-client.toml",
+      "path": "config/configured-client.toml",
+      "sha256": "a823c528792d2fda677b9a05956a8c609b6279386b6b4b840d992fa43b931698",
+      "sizeBytes": 93
+    },
+    {
+      "archivePath": "overrides/config/create-client.toml",
+      "path": "config/create-client.toml",
+      "sha256": "7c40bc004ba478b13d0c99c2b644e50cf3a1d2d60d9b40df15822da8d8ad710c",
+      "sizeBytes": 4397
+    },
+    {
+      "archivePath": "overrides/config/create-common.toml",
+      "path": "config/create-common.toml",
+      "sha256": "36a4d9f5da68f6801b83ce0c4a1a8805fbeffb0dd997f2d405465d7774522296",
+      "sizeBytes": 157
+    },
+    {
+      "archivePath": "overrides/config/cristellib/minecraftED.json5",
+      "path": "config/cristellib/minecraftED.json5",
+      "sha256": "8e01cc9b7e46f74fd60ce36d3459628b8198cb988051ae52f14cda36ef0fd869",
+      "sizeBytes": 1476
+    },
+    {
+      "archivePath": "overrides/config/cristellib/minecraftP.json5",
+      "path": "config/cristellib/minecraftP.json5",
+      "sha256": "8fe09b83f2fe6bf9d547e99b8d883aef42bf3d9e2e6f5bd43ec3fcd4c7f756da",
+      "sizeBytes": 1752
+    },
+    {
+      "archivePath": "overrides/config/curios-client.toml",
+      "path": "config/curios-client.toml",
+      "sha256": "ebc96c813d601e9c61b6929a8490e71fa990dc64918c19e1f9937bb275510abc",
+      "sizeBytes": 706
+    },
+    {
+      "archivePath": "overrides/config/curios-common.toml",
+      "path": "config/curios-common.toml",
+      "sha256": "5fe808869d46a4b80e1191fbe40f40a4d63987beda0eaeb2d89b909a990ea2ea",
+      "sizeBytes": 161
+    },
+    {
+      "archivePath": "overrides/config/deeperdarker-common.toml",
+      "path": "config/deeperdarker-common.toml",
+      "sha256": "8cbd895ecaf34f553f3fc87b5009edcfad3f22fbc44c85d2364b3dd50b38d1b5",
+      "sizeBytes": 756
+    },
+    {
+      "archivePath": "overrides/config/diet-client.toml",
+      "path": "config/diet-client.toml",
+      "sha256": "aa0b175190d5197e6855c9470e2f24038dc3fc1334a46368647f7a7ec0ad2cef",
+      "sizeBytes": 389
+    },
+    {
+      "archivePath": "overrides/config/diet-server.toml",
+      "path": "config/diet-server.toml",
+      "sha256": "0f68a5a19ceee4efb0bd57ff7c31f889602d56e1826893dc35f0aef79906f347",
+      "sizeBytes": 1073
+    },
+    {
+      "archivePath": "overrides/config/doggytalents-client.toml",
+      "path": "config/doggytalents-client.toml",
+      "sha256": "14fc91989f506b8ec766907812ec2e8b2d1460808d4064d9835deb99cc803f59",
+      "sizeBytes": 7555
+    },
+    {
+      "archivePath": "overrides/config/doggytalents-dog_custom_skins_client.toml",
+      "path": "config/doggytalents-dog_custom_skins_client.toml",
+      "sha256": "922d6ea872ad4087927cfc62351886ad6b7b74550f4e6cb213c9fd0f3408f984",
+      "sizeBytes": 524
+    },
+    {
+      "archivePath": "overrides/config/ecologics-common.toml",
+      "path": "config/ecologics-common.toml",
+      "sha256": "ae240f92ae82e771f3390b37f404e632fb409270128f9ae1d1e9d283480e383d",
+      "sizeBytes": 816
+    },
+    {
+      "archivePath": "overrides/config/embeddium-fingerprint.json",
+      "path": "config/embeddium-fingerprint.json",
+      "sha256": "84452d1d4be6016c0757967a472e148c7d863bb17f09f83639c9fddc3010e7ea",
+      "sizeBytes": 427
+    },
+    {
+      "archivePath": "overrides/config/embeddium-mixins.properties",
+      "path": "config/embeddium-mixins.properties",
+      "sha256": "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619",
+      "sizeBytes": 269
+    },
+    {
+      "archivePath": "overrides/config/embeddium-options.json",
+      "path": "config/embeddium-options.json",
+      "sha256": "a5794a63238efd86df7053a257446d8bfaecbdce3c93dd4d7aa71c81110d67d1",
+      "sizeBytes": 848
+    },
+    {
+      "archivePath": "overrides/config/farmersdelight-client.toml",
+      "path": "config/farmersdelight-client.toml",
+      "sha256": "940f68676859e852c600974c4776e986453ce7d3b2cf27ac156535e26c160e11",
+      "sizeBytes": 478
+    },
+    {
+      "archivePath": "overrides/config/farmersdelight-common.toml",
+      "path": "config/farmersdelight-common.toml",
+      "sha256": "025092b2d2580893fb4ce9054a90f96e00e8636a47a734a7ece340a2a94f5734",
+      "sizeBytes": 3930
+    },
+    {
+      "archivePath": "overrides/config/farmersrespite-common.toml",
+      "path": "config/farmersrespite-common.toml",
+      "sha256": "4ae780256c98ad13138e0d1edfc6e2a10abfefee24b710e5a1056687641cb6e7",
+      "sizeBytes": 166
+    },
+    {
+      "archivePath": "overrides/config/faunify-client-1.toml.bak",
+      "path": "config/faunify-client-1.toml.bak",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "sizeBytes": 2
+    },
+    {
+      "archivePath": "overrides/config/faunify-client.toml",
+      "path": "config/faunify-client.toml",
+      "sha256": "fa42fe6bfe8c9cf0f3eea8ea7cf17e31d7689acf91c66da7d2871e4409581910",
+      "sizeBytes": 1252
+    },
+    {
+      "archivePath": "overrides/config/faunify-common.toml",
+      "path": "config/faunify-common.toml",
+      "sha256": "ab279721550937f3817375ffc725ed57a0f0926edca2274ff8e28aa063139aba",
+      "sizeBytes": 1016
+    },
+    {
+      "archivePath": "overrides/config/ferritecore-mixin.toml",
+      "path": "config/ferritecore-mixin.toml",
+      "sha256": "c164439c632aa7c95c07edec5cfef74b8e2d5671a8445a781deeb4de7ad0c8b6",
+      "sizeBytes": 1516
+    },
+    {
+      "archivePath": "overrides/config/flywheel-client.toml",
+      "path": "config/flywheel-client.toml",
+      "sha256": "a0c80c65d1a1ff071b00f52a9fc42a81d78ac63b4d7112b9ff2473bde5d24815",
+      "sizeBytes": 623
+    },
+    {
+      "archivePath": "overrides/config/fml.toml",
+      "path": "config/fml.toml",
+      "sha256": "506f0c4c714bf1528d45ab8202f303bde6ba5f9e53778c92a679efbc185afb12",
+      "sizeBytes": 1148
+    },
+    {
+      "archivePath": "overrides/config/forge-client.toml",
+      "path": "config/forge-client.toml",
+      "sha256": "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc",
+      "sizeBytes": 1628
+    },
+    {
+      "archivePath": "overrides/config/gravestone-client.toml",
+      "path": "config/gravestone-client.toml",
+      "sha256": "0f7657373c8cccc3e9f11a79533c0c85c84e68762b65e5c6f9728ca9226873d3",
+      "sizeBytes": 217
+    },
+    {
+      "archivePath": "overrides/config/gravestonecurioscompat-common.toml",
+      "path": "config/gravestonecurioscompat-common.toml",
+      "sha256": "8f1ac9f26c48f68802853018ae1e71a19e4b3cb6430da0fffd67bd5923b2a7d3",
+      "sizeBytes": 138
+    },
+    {
+      "archivePath": "overrides/config/graveyard/the-graveyard-3.0-config.json5",
+      "path": "config/graveyard/the-graveyard-3.0-config.json5",
+      "sha256": "d3c4b80ecc098946480ef5186657c671520a2d0592d30ad4b49a4ec2ae40aada",
+      "sizeBytes": 5084
+    },
+    {
+      "archivePath": "overrides/config/inventoryhud-client.toml",
+      "path": "config/inventoryhud-client.toml",
+      "sha256": "883008fbaa71084cbb03a49e9c732df025c855ef28cd4102a80db93fef201a37",
+      "sizeBytes": 5505
+    },
+    {
+      "archivePath": "overrides/config/inventoryprofilesnext/116.202.219.79&2480/villager-trading-config.json",
+      "path": "config/inventoryprofilesnext/116.202.219.79&2480/villager-trading-config.json",
+      "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef",
+      "sizeBytes": 1177
+    },
+    {
+      "archivePath": "overrides/config/inventoryprofilesnext/15.235.214.63&2284/lockSlots.txt",
+      "path": "config/inventoryprofilesnext/15.235.214.63&2284/lockSlots.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "archivePath": "overrides/config/inventoryprofilesnext/15.235.214.63&2284/villager-trading-config.json",
+      "path": "config/inventoryprofilesnext/15.235.214.63&2284/villager-trading-config.json",
+      "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef",
+      "sizeBytes": 1177
+    },
+    {
+      "archivePath": "overrides/config/inventoryprofilesnext/5.9.118.52&2498/lockSlots.txt",
+      "path": "config/inventoryprofilesnext/5.9.118.52&2498/lockSlots.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "archivePath": "overrides/config/inventoryprofilesnext/5.9.118.52&2498/prev-villager-trading-config.json",
+      "path": "config/inventoryprofilesnext/5.9.118.52&2498/prev-villager-trading-config.json",
+      "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef",
+      "sizeBytes": 1177
+    },
+    {
+      "archivePath": "overrides/config/inventoryprofilesnext/5.9.118.52&2498/villager-trading-config.json",
+      "path": "config/inventoryprofilesnext/5.9.118.52&2498/villager-trading-config.json",
+      "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef",
+      "sizeBytes": 1177
+    },
+    {
+      "archivePath": "overrides/config/inventoryprofilesnext/Sweetie Fox/prev-villager-trading-config.json",
+      "path": "config/inventoryprofilesnext/Sweetie Fox/prev-villager-trading-config.json",
+      "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef",
+      "sizeBytes": 1177
+    },
+    {
+      "archivePath": "overrides/config/inventoryprofilesnext/Sweetie Fox/villager-trading-config.json",
+      "path": "config/inventoryprofilesnext/Sweetie Fox/villager-trading-config.json",
+      "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef",
+      "sizeBytes": 1177
+    },
+    {
+      "archivePath": "overrides/config/inventoryprofilesnext/integrationHints/exampleIntegrationHints.json",
+      "path": "config/inventoryprofilesnext/integrationHints/exampleIntegrationHints.json",
+      "sha256": "ca413dea02cce69c69dccdc525fb0ec013236876eff2d142772c68db3d772d3a",
+      "sizeBytes": 1450
+    },
+    {
+      "archivePath": "overrides/config/inventoryprofilesnext/inventoryprofiles.json",
+      "path": "config/inventoryprofilesnext/inventoryprofiles.json",
+      "sha256": "d9b6f68ff0d6d7e67881c5de35b0f7537f04ad60b28d0697178f775c48231c91",
+      "sizeBytes": 134
+    },
+    {
+      "archivePath": "overrides/config/inventoryprofilesnext/villager-trading-config.json",
+      "path": "config/inventoryprofilesnext/villager-trading-config.json",
+      "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef",
+      "sizeBytes": 1177
+    },
+    {
+      "archivePath": "overrides/config/inventoryprofilesnext/Новый мир/lockSlots.txt",
+      "path": "config/inventoryprofilesnext/Новый мир/lockSlots.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "archivePath": "overrides/config/inventoryprofilesnext/Новый мир/prev-villager-trading-config.json",
+      "path": "config/inventoryprofilesnext/Новый мир/prev-villager-trading-config.json",
+      "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef",
+      "sizeBytes": 1177
+    },
+    {
+      "archivePath": "overrides/config/inventoryprofilesnext/Новый мир/villager-trading-config.json",
+      "path": "config/inventoryprofilesnext/Новый мир/villager-trading-config.json",
+      "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef",
+      "sizeBytes": 1177
+    },
+    {
+      "archivePath": "overrides/config/jade/hide-blocks.json",
+      "path": "config/jade/hide-blocks.json",
+      "sha256": "247df2699ebb5a0d4c9585aeeb267ef9388cd5bee2b13ca340f35124a135b35b",
+      "sizeBytes": 191
+    },
+    {
+      "archivePath": "overrides/config/jade/hide-entities.json",
+      "path": "config/jade/hide-entities.json",
+      "sha256": "22b4560c3dc05da35a70bb6611da0ce04cff295ab8c663afd58e725c396a24b3",
+      "sizeBytes": 325
+    },
+    {
+      "archivePath": "overrides/config/jade/jade.json",
+      "path": "config/jade/jade.json",
+      "sha256": "8a9c0403b385ca106d0c0b541ea2f2128bf39e3f9b05b342b176ca11834857a4",
+      "sizeBytes": 974
+    },
+    {
+      "archivePath": "overrides/config/jade/plugins.json",
+      "path": "config/jade/plugins.json",
+      "sha256": "e2cf0c6a20cbc5b004776e2ed763de5aaf63dec1d0b80485403cd726e9ac309a",
+      "sizeBytes": 1964
+    },
+    {
+      "archivePath": "overrides/config/jade/sort-order.json",
+      "path": "config/jade/sort-order.json",
+      "sha256": "66882ea3744ee78f97f2e34a6ab21a6c4b27275b975aadeb49792e6f017e41af",
+      "sizeBytes": 2456
+    },
+    {
+      "archivePath": "overrides/config/jei/blacklist.cfg",
+      "path": "config/jei/blacklist.cfg",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "archivePath": "overrides/config/jei/ingredient-list-mod-sort-order.ini",
+      "path": "config/jei/ingredient-list-mod-sort-order.ini",
+      "sha256": "8ba5206aee1ca766ce407cd009b7f47f73893c5a42146dd97a3018b0983728d4",
+      "sizeBytes": 718
+    },
+    {
+      "archivePath": "overrides/config/jei/ingredient-list-type-sort-order.ini",
+      "path": "config/jei/ingredient-list-type-sort-order.ini",
+      "sha256": "5a6c8729081e8fd7abaf634c9d238cab4700ef4dda04de73873edf4f6c997b3b",
+      "sizeBytes": 155
+    },
+    {
+      "archivePath": "overrides/config/jei/jei-client.ini",
+      "path": "config/jei/jei-client.ini",
+      "sha256": "8c5ae3646c07bfd87fe9259333c2df2b7eb2670cd0c64c21f48f69e0a5629a18",
+      "sizeBytes": 7991
+    },
+    {
+      "archivePath": "overrides/config/jei/jei-colors.ini",
+      "path": "config/jei/jei-colors.ini",
+      "sha256": "5f37aacd70460fdc2631ff45e98e8a2ce4e52d3e9a50917edf40eeed1236952e",
+      "sizeBytes": 1338
+    },
+    {
+      "archivePath": "overrides/config/jei/jei-debug.ini",
+      "path": "config/jei/jei-debug.ini",
+      "sha256": "ee9bb0f0f8465629951fe9a532f3ebe3327671a12d4cc6395860d7f7494b970b",
+      "sizeBytes": 918
+    },
+    {
+      "archivePath": "overrides/config/jei/jei-mod-id-format.ini",
+      "path": "config/jei/jei-mod-id-format.ini",
+      "sha256": "ffd6d561a0a11eb4aaae66b839b1307d07f34dad4fc7fdebb5810d70fcb0c56e",
+      "sizeBytes": 567
+    },
+    {
+      "archivePath": "overrides/config/jei/recipe-category-sort-order.ini",
+      "path": "config/jei/recipe-category-sort-order.ini",
+      "sha256": "aeda004a06742f8697b042a037d407c26077a147442ee3bb8670ef4504224fc2",
+      "sizeBytes": 1036
+    },
+    {
+      "archivePath": "overrides/config/jei/world/server/16GB_54e8059a/bookmarks.ini",
+      "path": "config/jei/world/server/16GB_54e8059a/bookmarks.ini",
+      "sha256": "625989016894fdc76eec9625f4f6d3f20df4293574651266878f05266a249d95",
+      "sizeBytes": 563
+    },
+    {
+      "archivePath": "overrides/config/lithostitched.json",
+      "path": "config/lithostitched.json",
+      "sha256": "d8a63933ec4757186a594debea59dd35724a0a895fe601b324f96217c28312df",
+      "sizeBytes": 284
+    },
+    {
+      "archivePath": "overrides/config/livestock-overhaul-client.toml",
+      "path": "config/livestock-overhaul-client.toml",
+      "sha256": "2fa5efe66e5e35e4fc68384f1d4e089ee84f221a8cdcd8f60e9340d79ce39d41",
+      "sizeBytes": 1548
+    },
+    {
+      "archivePath": "overrides/config/livestock-overhaul-common.toml",
+      "path": "config/livestock-overhaul-common.toml",
+      "sha256": "0b813c638ceec32147017c632a1e553062649f3a826ca950c730a93394c99681",
+      "sizeBytes": 9045
+    },
+    {
+      "archivePath": "overrides/config/midnightlib.json",
+      "path": "config/midnightlib.json",
+      "sha256": "9bcdd9f5ae6c9fecc3a0dfee7507bf17c56702f14e40db9cdde90148f1d3b387",
+      "sizeBytes": 34
+    },
+    {
+      "archivePath": "overrides/config/modernfix-common.toml",
+      "path": "config/modernfix-common.toml",
+      "sha256": "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66",
+      "sizeBytes": 107
+    },
+    {
+      "archivePath": "overrides/config/modernfix-mixins.properties",
+      "path": "config/modernfix-mixins.properties",
+      "sha256": "cc9db08ca3f44714cf14117fb1772eed88c9cc3272fea6d17e657292c8799fe0",
+      "sizeBytes": 6643
+    },
+    {
+      "archivePath": "overrides/config/moonlight-client.toml",
+      "path": "config/moonlight-client.toml",
+      "sha256": "47297d47ca3fa4525d1adbc7234b9b0dc2ee490b87216fe6002e34ff69acac08",
+      "sizeBytes": 1027
+    },
+    {
+      "archivePath": "overrides/config/moonlight-common.toml",
+      "path": "config/moonlight-common.toml",
+      "sha256": "02cd35fbcc371cf63303ae1264ad9f4613b3f73ace93417af825baf7d3ac7baf",
+      "sizeBytes": 1023
+    },
+    {
+      "archivePath": "overrides/config/naturalist.json",
+      "path": "config/naturalist.json",
+      "sha256": "022aeb6c92073255d6ad01f0f47eecf574bcb19aa9bc9d8d11eeae1479079226",
+      "sizeBytes": 3703
+    },
+    {
+      "archivePath": "overrides/config/notenoughanimations.json",
+      "path": "config/notenoughanimations.json",
+      "sha256": "a2d22cc7d19765757c890486eda58fcd7bbfa1501cda91a94297ec40c61db9bc",
+      "sizeBytes": 3303
+    },
+    {
+      "archivePath": "overrides/config/oculus.properties",
+      "path": "config/oculus.properties",
+      "sha256": "916bcd771336c32ad54185e1f0efca4fefd27a7d8f28d6b5f41e9b1b4fde931c",
+      "sizeBytes": 285
+    },
+    {
+      "archivePath": "overrides/config/patchouli-client.toml",
+      "path": "config/patchouli-client.toml",
+      "sha256": "d289f4c7540e3e24bcf6bbf3f5a2aaaf87ccf58027d2213e40497fc627422068",
+      "sizeBytes": 1091
+    },
+    {
+      "archivePath": "overrides/config/polymorph-integrations.toml",
+      "path": "config/polymorph-integrations.toml",
+      "sha256": "43a7425a314be7d78c2e31d44ab8f46c5ee824ab10906ab8909923d23646b6ad",
+      "sizeBytes": 333
+    },
+    {
+      "archivePath": "overrides/config/ponder-client.toml",
+      "path": "config/ponder-client.toml",
+      "sha256": "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8",
+      "sizeBytes": 619
+    },
+    {
+      "archivePath": "overrides/config/prettyrain.json5",
+      "path": "config/prettyrain.json5",
+      "sha256": "e2f27ba4f8f5b6a4b286308d87bb088d702d4cb709b4d96d5c5bb443a899a2d4",
+      "sizeBytes": 1623
+    },
+    {
+      "archivePath": "overrides/config/refurbished_furniture.client.toml",
+      "path": "config/refurbished_furniture.client.toml",
+      "sha256": "f151762bc99261b0244618cb3cc856e4d1fe089b6cf9eaf7b23c42a9fbc57970",
+      "sizeBytes": 1177
+    },
+    {
+      "archivePath": "overrides/config/refurbished_furniture.server.toml",
+      "path": "config/refurbished_furniture.server.toml",
+      "sha256": "0d98269ba744289506ee29b98418032730c072b3e79ac938c88ab6152d0b901b",
+      "sizeBytes": 8209
+    },
+    {
+      "archivePath": "overrides/config/regions_unexplored/ru-common.toml",
+      "path": "config/regions_unexplored/ru-common.toml",
+      "sha256": "f172a7acb56bb4a3ce23925f1ef85b6441e47f94956c24e4db4c34bf8366745c",
+      "sizeBytes": 3644
+    },
+    {
+      "archivePath": "overrides/config/regions_unexplored/ru-primary-region.toml",
+      "path": "config/regions_unexplored/ru-primary-region.toml",
+      "sha256": "03a3a59b20d66a1be08da11863340029ea42060a92e413f145eaa5daf9a582d4",
+      "sizeBytes": 13851
+    },
+    {
+      "archivePath": "overrides/config/regions_unexplored/ru-secondary-region.toml",
+      "path": "config/regions_unexplored/ru-secondary-region.toml",
+      "sha256": "77d4b1625ba1754bc129bc47a98186ad1869e86737867dac98cabd8621ed916f",
+      "sizeBytes": 13786
+    },
+    {
+      "archivePath": "overrides/config/ribbits-forge-1_20_1.toml",
+      "path": "config/ribbits-forge-1_20_1.toml",
+      "sha256": "a3a347104c669a4847fbcea06cabe3a5fb79c474164137b01074fde0c1e649be",
+      "sizeBytes": 420
+    },
+    {
+      "archivePath": "overrides/config/ribbits-options.json",
+      "path": "config/ribbits-options.json",
+      "sha256": "671ee75b5333f98d3a9b92fcfcc79c7df7a6b4c0e5cda025a7b449ab79562b2b",
+      "sizeBytes": 33
+    },
+    {
+      "archivePath": "overrides/config/skinlayers.json",
+      "path": "config/skinlayers.json",
+      "sha256": "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166",
+      "sizeBytes": 497
+    },
+    {
+      "archivePath": "overrides/config/sliceanddice-client.toml",
+      "path": "config/sliceanddice-client.toml",
+      "sha256": "257fbdd7a536a41ce332c3416da84946c6825c88cb81a28ae96956f79f36e6e2",
+      "sizeBytes": 33
+    },
+    {
+      "archivePath": "overrides/config/sliceanddice-common.toml",
+      "path": "config/sliceanddice-common.toml",
+      "sha256": "ac1a4e660c8a567b4c945962d063eeced1a0040615214ea4aebb947ff6af7d33",
+      "sizeBytes": 427
+    },
+    {
+      "archivePath": "overrides/config/sophisticatedbackpacks-common.toml",
+      "path": "config/sophisticatedbackpacks-common.toml",
+      "sha256": "6674ec92f625296aa8accc93d71fdf1eecfc8050111c5ae7b6d9a94b4fe14506",
+      "sizeBytes": 122
+    },
+    {
+      "archivePath": "overrides/config/sophisticatedcore-client.toml",
+      "path": "config/sophisticatedcore-client.toml",
+      "sha256": "3175ac14ac1da55ba706d1f0321c0b5620cd968a381e60323b283778e7b6d9e6",
+      "sizeBytes": 478
+    },
+    {
+      "archivePath": "overrides/config/sophisticatedcore-common.toml",
+      "path": "config/sophisticatedcore-common.toml",
+      "sha256": "8edbf16478c9ade332f83c079df38fda74eb5d7aefa10f8d510f6f08f78aa24c",
+      "sizeBytes": 3084
+    },
+    {
+      "archivePath": "overrides/config/supplementaries-client.toml",
+      "path": "config/supplementaries-client.toml",
+      "sha256": "5e524d3fb9ebcd0a0fb25655adfb0134919267781db239c3098b5734340ddbaa",
+      "sizeBytes": 9370
+    },
+    {
+      "archivePath": "overrides/config/supplementaries-common.toml",
+      "path": "config/supplementaries-common.toml",
+      "sha256": "4ca79cfa521663d93dce1f48f4fce79cf56f4069a2ebc9b231f724997bf9a10f",
+      "sizeBytes": 24952
+    },
+    {
+      "archivePath": "overrides/config/tectonic.json",
+      "path": "config/tectonic.json",
+      "sha256": "9edbc0a7900f8446e515e3a603eb6dde591b471fed228d69e38417d772eb93c3",
+      "sizeBytes": 1267
+    },
+    {
+      "archivePath": "overrides/config/terrablender.toml",
+      "path": "config/terrablender.toml",
+      "sha256": "11ef4c2666fa094b456310710c2b5cb8babbd71982d4d187c9a80ad4011d8014",
+      "sizeBytes": 552
+    },
+    {
+      "archivePath": "overrides/config/tombstone-client.toml",
+      "path": "config/tombstone-client.toml",
+      "sha256": "c41ac0417803d2da2654159bb9b4d434ef0decb31df44c35217eb573a5b32a90",
+      "sizeBytes": 4199
+    },
+    {
+      "archivePath": "overrides/config/tombstone-common.toml",
+      "path": "config/tombstone-common.toml",
+      "sha256": "bf89a2de32b9dced35a544323e06dd2fae84af6de66934276fb0462d2ab5a757",
+      "sizeBytes": 9204
+    },
+    {
+      "archivePath": "overrides/config/tombstone-server.toml",
+      "path": "config/tombstone-server.toml",
+      "sha256": "6929e854bd0482841841441bc332d8dc2612a22bcc78a96f1892f34ee2ddc689",
+      "sizeBytes": 8025
+    },
+    {
+      "archivePath": "overrides/config/tombstone/loottables/tombstone-pool-abandoned_grave.json",
+      "path": "config/tombstone/loottables/tombstone-pool-abandoned_grave.json",
+      "sha256": "b995ca8d1192f93498cf5d8cca647edf015cc30b1c89d5b449752c8e783352ed",
+      "sizeBytes": 2368
+    },
+    {
+      "archivePath": "overrides/config/tombstone/loottables/tombstone-pool-archaeology.json",
+      "path": "config/tombstone/loottables/tombstone-pool-archaeology.json",
+      "sha256": "e64c7d709051435913d23ccd8140e66f254c17dc21960d905838dad8147bac40",
+      "sizeBytes": 1768
+    },
+    {
+      "archivePath": "overrides/config/tombstone/loottables/tombstone-pool-cat_morning.json",
+      "path": "config/tombstone/loottables/tombstone-pool-cat_morning.json",
+      "sha256": "8d253ce685ad28a58357b8ad90d8e1d8785d34269dc03754572078a2ad92b7d2",
+      "sizeBytes": 1345
+    },
+    {
+      "archivePath": "overrides/config/tombstone/loottables/tombstone-pool-chest_treasure.json",
+      "path": "config/tombstone/loottables/tombstone-pool-chest_treasure.json",
+      "sha256": "c7e6661ecc18f0c2ad0d909aee2283cb0168fec9f3c46aadfa0aae26471abb22",
+      "sizeBytes": 2132
+    },
+    {
+      "archivePath": "overrides/config/tombstone/loottables/tombstone-pool-lost_treasure.json",
+      "path": "config/tombstone/loottables/tombstone-pool-lost_treasure.json",
+      "sha256": "4b23aca924b8dab51fb579c0193ee19f00dbc581c23fa73f72f559a2098814ee",
+      "sizeBytes": 3122
+    },
+    {
+      "archivePath": "overrides/config/tombstone/loottables/tombstone-pool-seeker_rod.json",
+      "path": "config/tombstone/loottables/tombstone-pool-seeker_rod.json",
+      "sha256": "321d6dc8c422b5af62ab74c3eaeb47141cb30dcc8540d9bba97d907584df4893",
+      "sizeBytes": 1403
+    },
+    {
+      "archivePath": "overrides/config/tombstone/loottables/tombstone-pool-sniffer_digging.json",
+      "path": "config/tombstone/loottables/tombstone-pool-sniffer_digging.json",
+      "sha256": "9aa1237ed538a44cf2c82aa942f710baf570e7c3732ff7bb7c574a2523e7d0ea",
+      "sizeBytes": 362
+    },
+    {
+      "archivePath": "overrides/config/tombstone/loottables/tombstone-pool-undead_boss.json",
+      "path": "config/tombstone/loottables/tombstone-pool-undead_boss.json",
+      "sha256": "60b3f43300037905fd956dc887e20446d3c2fb88a7d17d56279f0e10080a4ab6",
+      "sizeBytes": 1950
+    },
+    {
+      "archivePath": "overrides/config/tombstone/loottables/tombstone-pool-undead_mob.json",
+      "path": "config/tombstone/loottables/tombstone-pool-undead_mob.json",
+      "sha256": "f3ae8a0dffc7e714ac4722d8920315071f01d6a1d6528ecc234cab827afe2913",
+      "sizeBytes": 1484
+    },
+    {
+      "archivePath": "overrides/config/tombstone/loottables/tombstone-table-chest_treasure.json",
+      "path": "config/tombstone/loottables/tombstone-table-chest_treasure.json",
+      "sha256": "65a966c772c845b7e1a5f45b3a1c25e458d6be1ae83b3284e122d2531027dfa8",
+      "sizeBytes": 959
+    },
+    {
+      "archivePath": "overrides/config/tombstone/version.info",
+      "path": "config/tombstone/version.info",
+      "sha256": "c9ed3d7266ceb5bf2a39cb49f1e253260601afc0b08882ae8400ff22004901c8",
+      "sizeBytes": 5
+    },
+    {
+      "archivePath": "overrides/config/towns_and_towers/structure_enable_or_disable_new.json5",
+      "path": "config/towns_and_towers/structure_enable_or_disable_new.json5",
+      "sha256": "3aaa6ac8835dbbce97928c4d0d03f9957749a7a57a3f1668597310e9227900da",
+      "sizeBytes": 3088
+    },
+    {
+      "archivePath": "overrides/config/towns_and_towers/structure_rarity_new.json5",
+      "path": "config/towns_and_towers/structure_rarity_new.json5",
+      "sha256": "1f6cddbcb2d89fbcc774d7bdae9987ccb031ba8fe024307357076ca617b17eeb",
+      "sizeBytes": 1581
+    },
+    {
+      "archivePath": "overrides/config/transition.json",
+      "path": "config/transition.json",
+      "sha256": "6c0060c7301372bbc414f86a139b383e34fb620f0621badd71bb19efc3f26767",
+      "sizeBytes": 62
+    },
+    {
+      "archivePath": "overrides/config/travelersbackpack-client.toml",
+      "path": "config/travelersbackpack-client.toml",
+      "sha256": "a7eb671e8f23c353e2d2ef3b0976e18dbd8f7139313bd8df9bdc31a1106c1b6a",
+      "sizeBytes": 1526
+    },
+    {
+      "archivePath": "overrides/config/travelersbackpack-common.toml",
+      "path": "config/travelersbackpack-common.toml",
+      "sha256": "97f3f2c756e2ecc39642f664f7bf0ede8a90f906c8c8fa9f90ad354c6c045358",
+      "sizeBytes": 201
+    },
+    {
+      "archivePath": "overrides/config/treeharvester.json5",
+      "path": "config/treeharvester.json5",
+      "sha256": "53815f56d66e3ec1c307d94b025a9df1521d690520bd2c28f6cc4db1e5967fed",
+      "sizeBytes": 2687
+    },
+    {
+      "archivePath": "overrides/config/treeharvester/harvestable_axe_blacklist.txt",
+      "path": "config/treeharvester/harvestable_axe_blacklist.txt",
+      "sha256": "eb8da9c743eacfccf8135b9e8d127bb2a4520ea8747d7139c2a6a1b41f1f76b1",
+      "sizeBytes": 2483
+    },
+    {
+      "archivePath": "overrides/config/trender.json",
+      "path": "config/trender.json",
+      "sha256": "fe0bed19bd0927b3d519816c73378730689080a8f07e66a6167c266ffde29dd2",
+      "sizeBytes": 44
+    },
+    {
+      "archivePath": "overrides/config/twilightforest-client.toml",
+      "path": "config/twilightforest-client.toml",
+      "sha256": "7df74722394aa6f9b662317ad4840fc9b0a2e11c394ef6da2b3d9eabb62808d3",
+      "sizeBytes": 1565
+    },
+    {
+      "archivePath": "overrides/config/twilightforest-common.toml",
+      "path": "config/twilightforest-common.toml",
+      "sha256": "2d8051f2d41dd6ee7b9e6570e84cd18a3e2d013c0890c95c0b66e7ecce0346b8",
+      "sizeBytes": 7758
+    },
+    {
+      "archivePath": "overrides/config/undergarden-client-1.toml.bak",
+      "path": "config/undergarden-client-1.toml.bak",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "sizeBytes": 2
+    },
+    {
+      "archivePath": "overrides/config/undergarden-client.toml",
+      "path": "config/undergarden-client.toml",
+      "sha256": "9bf3df7a7d80fc63a918bd9715383e995d50821acc2264ca3a0b3af8a0a0d486",
+      "sizeBytes": 144
+    },
+    {
+      "archivePath": "overrides/config/undergarden-common.toml",
+      "path": "config/undergarden-common.toml",
+      "sha256": "b95da66dfc4bf280a6cab22d1456479c2ebee05a5ef7ffc196740ec25b23cc01",
+      "sizeBytes": 343
+    },
+    {
+      "archivePath": "overrides/config/xaero/lib/client.cfg",
+      "path": "config/xaero/lib/client.cfg",
+      "sha256": "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336",
+      "sizeBytes": 26
+    },
+    {
+      "archivePath": "overrides/config/xaero/lib/common.cfg",
+      "path": "config/xaero/lib/common.cfg",
+      "sha256": "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2",
+      "sizeBytes": 236
+    },
+    {
+      "archivePath": "overrides/config/xaero/lib/profiles/default.cfg",
+      "path": "config/xaero/lib/profiles/default.cfg",
+      "sha256": "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907",
+      "sizeBytes": 121
+    },
+    {
+      "archivePath": "overrides/config/xaero/lib/server_profiles/default.cfg",
+      "path": "config/xaero/lib/server_profiles/default.cfg",
+      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+      "sizeBytes": 75
+    },
+    {
+      "archivePath": "overrides/config/xaero/minimap/client.cfg",
+      "path": "config/xaero/minimap/client.cfg",
+      "sha256": "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f",
+      "sizeBytes": 235
+    },
+    {
+      "archivePath": "overrides/config/xaero/minimap/common.cfg",
+      "path": "config/xaero/minimap/common.cfg",
+      "sha256": "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0",
+      "sizeBytes": 147
+    },
+    {
+      "archivePath": "overrides/config/xaero/minimap/default_radar_categories_client.json",
+      "path": "config/xaero/minimap/default_radar_categories_client.json",
+      "sha256": "8ec85ecdff2a7b60389a80cbffa420876fcf83b3a72120e3564076da50dc3fca",
+      "sizeBytes": 5531
+    },
+    {
+      "archivePath": "overrides/config/xaero/minimap/default_radar_categories_server.json",
+      "path": "config/xaero/minimap/default_radar_categories_server.json",
+      "sha256": "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd",
+      "sizeBytes": 4597
+    },
+    {
+      "archivePath": "overrides/config/xaero/minimap/profiles/default.cfg",
+      "path": "config/xaero/minimap/profiles/default.cfg",
+      "sha256": "f1ff62b22cfc97486d00e8bd3367a3207f0a8da235e7b365c5aa2a54e3f8dc25",
+      "sizeBytes": 3825
+    },
+    {
+      "archivePath": "overrides/config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+      "path": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+      "sha256": "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6",
+      "sizeBytes": 684
+    },
+    {
+      "archivePath": "overrides/config/xaero/minimap/server_profiles/default.cfg",
+      "path": "config/xaero/minimap/server_profiles/default.cfg",
+      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+      "sizeBytes": 75
+    },
+    {
+      "archivePath": "overrides/config/xaero/world-map/client.cfg",
+      "path": "config/xaero/world-map/client.cfg",
+      "sha256": "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d",
+      "sizeBytes": 521
+    },
+    {
+      "archivePath": "overrides/config/xaero/world-map/common.cfg",
+      "path": "config/xaero/world-map/common.cfg",
+      "sha256": "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d",
+      "sizeBytes": 141
+    },
+    {
+      "archivePath": "overrides/config/xaero/world-map/profiles/default.cfg",
+      "path": "config/xaero/world-map/profiles/default.cfg",
+      "sha256": "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf",
+      "sizeBytes": 1619
+    },
+    {
+      "archivePath": "overrides/config/xaero/world-map/server_profiles/default.cfg",
+      "path": "config/xaero/world-map/server_profiles/default.cfg",
+      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+      "sizeBytes": 75
+    },
+    {
+      "archivePath": "overrides/config/xaerohud.txt",
+      "path": "config/xaerohud.txt",
+      "sha256": "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c",
+      "sizeBytes": 123
+    },
+    {
+      "archivePath": "overrides/config/xaeropatreon.txt",
+      "path": "config/xaeropatreon.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "archivePath": "overrides/config/zombieawareness/ClientConfig.toml",
+      "path": "config/zombieawareness/ClientConfig.toml",
+      "sha256": "159ca0c651a10c34dc82f6b8ab4f9f07785a8ec3ca7a3a9330f21fcce439fc91",
+      "sizeBytes": 111
+    },
+    {
+      "archivePath": "overrides/config/zombieawareness/Features.toml",
+      "path": "config/zombieawareness/Features.toml",
+      "sha256": "3f4938ff5d04ba142ae2a40f54cc85ac003077f4dfbb101db67857a03fde060e",
+      "sizeBytes": 1605
+    },
+    {
+      "archivePath": "overrides/config/zombieawareness/General.toml",
+      "path": "config/zombieawareness/General.toml",
+      "sha256": "07725145b9998ab503bcbf1a4d66e9777a388302370cbe5483273da715a6a394",
+      "sizeBytes": 3059
+    },
+    {
+      "archivePath": "overrides/config/zombieawareness/MobLists.toml",
+      "path": "config/zombieawareness/MobLists.toml",
+      "sha256": "9394acc41128b34fa69099fab24df471e7948606a0fc34be78fa300e3ea99ff4",
+      "sizeBytes": 5631
+    },
+    {
+      "archivePath": "overrides/config/zombieawareness/PlayerRulesAndLists.toml",
+      "path": "config/zombieawareness/PlayerRulesAndLists.toml",
+      "sha256": "e766740f523b7da0d0cdc9db47f6e69c16489509c6b5e1eee63742c295f5f508",
+      "sizeBytes": 412
+    }
+  ],
+  "pack": {
+    "loader": {
+      "type": "forge",
+      "version": "47.4.10"
+    },
+    "minecraftVersion": "1.20.1",
+    "name": "Sweetie Pack",
+    "version": "cf-8729117"
+  },
+  "schemaVersion": 1,
+  "status": "complete"
+}

@@ -1,0 +1,1947 @@
+[
+  {
+    "path": "config/ageofweapons-client.toml",
+    "sizeBytes": 373,
+    "sha256": "58410369a530ab061e225e5fe77fa7dd95bd36e6fed434bb652f4e12a994ffc2"
+  },
+  {
+    "path": "config/aiimprovements-common.toml",
+    "sizeBytes": 6211,
+    "sha256": "08a9f7c6f63bd35d49b15fa5bccd8cdf667f21af0c9a8cb2ab5998eb598ee7c3"
+  },
+  {
+    "path": "config/alexscaves-client.toml",
+    "sizeBytes": 1900,
+    "sha256": "4c146ba6e12b1bdc2259f9bb8ee48ffc20719b8c506726e1c736eccc99c94758"
+  },
+  {
+    "path": "config/alexscaves-general.toml",
+    "sizeBytes": 6084,
+    "sha256": "232e6e03c16b2d664ffbca9014dc72da2ff952b514d514087288fda1237dbaed"
+  },
+  {
+    "path": "config/alexscaves_biome_generation/abyssal_chasm.json",
+    "sizeBytes": 272,
+    "sha256": "d286a521c5fd852ef189e15f02952d3e6f529efbb67fe769d88d45183279c3b9"
+  },
+  {
+    "path": "config/alexscaves_biome_generation/candy_cavity.json",
+    "sizeBytes": 227,
+    "sha256": "02120d68d535ce346b1d66d42a039a0683ee4432b8537d70fbb2f1bf59c4d364"
+  },
+  {
+    "path": "config/alexscaves_biome_generation/forlorn_hollows.json",
+    "sizeBytes": 226,
+    "sha256": "5eea375f709ff5d7096b51fdc32b671952e1d2aed9f48c9bd9bc8e50ec2cb7f7"
+  },
+  {
+    "path": "config/alexscaves_biome_generation/magnetic_caves.json",
+    "sizeBytes": 226,
+    "sha256": "cf811ff0e46881d7993eb4910d9891ff6472554b613d3b3940deb0c6f1e0a779"
+  },
+  {
+    "path": "config/alexscaves_biome_generation/primordial_caves.json",
+    "sizeBytes": 227,
+    "sha256": "f0e2da7cf5d77abef1bd270cb7c288e3f57c001005fe41e11d545d948b06474d"
+  },
+  {
+    "path": "config/alexscaves_biome_generation/toxic_caves.json",
+    "sizeBytes": 226,
+    "sha256": "d6d7d5becfd20cca48dabcb838021694740bd874fba80a259b05d37bcc720a43"
+  },
+  {
+    "path": "config/alexsmobs/alligator_snapping_turtle_spawns.json",
+    "sizeBytes": 754,
+    "sha256": "df14afd6e1e96ace0dc8e4c71bc325e3baec8dbeaebf61f682561a70fc145f9d"
+  },
+  {
+    "path": "config/alexsmobs/anaconda_spawns.json",
+    "sizeBytes": 1036,
+    "sha256": "ca961946a7b3c6e9abcb1bb82bbf36e1f9ce01d11769a06a7fbff6351293ff5d"
+  },
+  {
+    "path": "config/alexsmobs/anteater_spawns.json",
+    "sizeBytes": 1166,
+    "sha256": "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990"
+  },
+  {
+    "path": "config/alexsmobs/bald_eagle_spawns.json",
+    "sizeBytes": 2723,
+    "sha256": "f8b51a798bfa4b51e0ee8fb78c860ca5b2677583db10584792a0e1548f17d396"
+  },
+  {
+    "path": "config/alexsmobs/banana_slug_spawns.json",
+    "sizeBytes": 1697,
+    "sha256": "1d5d0ce4ef42e94f0361c41b4b2402b64e87f0b1b987e1f1b2f6b2ac377211a7"
+  },
+  {
+    "path": "config/alexsmobs/bison_spawns.json",
+    "sizeBytes": 1761,
+    "sha256": "78e726ed002a31f5084a7b49fcce467c5623a046981d6c59d9ed7c4eb6cdbb1e"
+  },
+  {
+    "path": "config/alexsmobs/blobfish_spawns.json",
+    "sizeBytes": 146,
+    "sha256": "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f"
+  },
+  {
+    "path": "config/alexsmobs/blue_jay_spawns.json",
+    "sizeBytes": 4020,
+    "sha256": "7d1f784ab378e1e851e73dbb6f81866420c1328d25f754546d82c417bf304644"
+  },
+  {
+    "path": "config/alexsmobs/bone_serpent_spawns.json",
+    "sizeBytes": 257,
+    "sha256": "47eef91378d3d6455a911d58cc3afdbfcdda7fd49968a7921b22620faa8ff672"
+  },
+  {
+    "path": "config/alexsmobs/bunfungus_spawns.json",
+    "sizeBytes": 486,
+    "sha256": "5d5a9d2039b6df546b788f62cb376cc29312a7115a5553541652aad7259436a6"
+  },
+  {
+    "path": "config/alexsmobs/cachalot_whale_beached_spawns.json",
+    "sizeBytes": 642,
+    "sha256": "73b8f83ddfa936642b38af1003e3c47eab6f089ad61612ee5181137409038f57"
+  },
+  {
+    "path": "config/alexsmobs/cachalot_whale_spawns.json",
+    "sizeBytes": 893,
+    "sha256": "fb901f1ea0bce7b9fb51dfaeb565539a3c1a9ee86bafb49caddac7ca1002e296"
+  },
+  {
+    "path": "config/alexsmobs/caiman_spawns.json",
+    "sizeBytes": 291,
+    "sha256": "542cca079ae671a6d928737b622b205deebfe2aed5864a01b5048f501aec2753"
+  },
+  {
+    "path": "config/alexsmobs/capuchin_monkey_spawns.json",
+    "sizeBytes": 1184,
+    "sha256": "83b68d395236771ae9276f48b2988cfa9eb65e14dc41531b37a6b4e77c64859a"
+  },
+  {
+    "path": "config/alexsmobs/catfish_spawns.json",
+    "sizeBytes": 1097,
+    "sha256": "3c097d29c1f74807815d4c13e3586a76528ac3c104670ce95852bd3b62f9e16e"
+  },
+  {
+    "path": "config/alexsmobs/cave_centipede_spawns.json",
+    "sizeBytes": 2200,
+    "sha256": "973b8ebc19fa04e02b050f28359ee6bffbae93367f49ecac10892f4a2c1dad7d"
+  },
+  {
+    "path": "config/alexsmobs/cockroach_spawns.json",
+    "sizeBytes": 2085,
+    "sha256": "97a67afb52f1398f2c55e2a74001e5b893394e28d3f0eb00695f049bdd19f204"
+  },
+  {
+    "path": "config/alexsmobs/comb_jelly_spawns.json",
+    "sizeBytes": 414,
+    "sha256": "cf9ba87b0d2001543fe09d8f6a4c602c03644643a9bd49d1e9ca0b041ab4dc02"
+  },
+  {
+    "path": "config/alexsmobs/cosmaw_spawns.json",
+    "sizeBytes": 371,
+    "sha256": "8e1d05a9b4ab8b923ff4951ef391665f3bdd218d943152f6f1f57509786bc0f7"
+  },
+  {
+    "path": "config/alexsmobs/cosmic_cod_spawns.json",
+    "sizeBytes": 139,
+    "sha256": "aed14e990ed38ee78214b1ea4a15e06bca1b8d098e1e440596be9ab14e4403b8"
+  },
+  {
+    "path": "config/alexsmobs/crimson_mosquito_spawns.json",
+    "sizeBytes": 785,
+    "sha256": "104fa9ce71421c5023abba88ce382957828b22341b44c2d03b3300b760482c9d"
+  },
+  {
+    "path": "config/alexsmobs/crocodile_spawns.json",
+    "sizeBytes": 1007,
+    "sha256": "a73d36d1b5dd75eb20f6143193b991e942f4ef4cef725835b66ec01197d7074f"
+  },
+  {
+    "path": "config/alexsmobs/crow_spawns.json",
+    "sizeBytes": 5146,
+    "sha256": "cace87b5d504be10d1fff107ad14349066ae1c39d5200a7a29bdd5476167d9b8"
+  },
+  {
+    "path": "config/alexsmobs/devils_hole_pupfish_spawns.json",
+    "sizeBytes": 145,
+    "sha256": "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402"
+  },
+  {
+    "path": "config/alexsmobs/dropbear_spawns.json",
+    "sizeBytes": 403,
+    "sha256": "0fa8f72e4c73805727577a343758cfd39377cbdadebb88b6b2343183053e16cb"
+  },
+  {
+    "path": "config/alexsmobs/elephant_spawns.json",
+    "sizeBytes": 1163,
+    "sha256": "cac271d780a6ed65db7b22e6944b6d456805d72b309865d6293ad6aa4f60c3e2"
+  },
+  {
+    "path": "config/alexsmobs/emu_spawns.json",
+    "sizeBytes": 1661,
+    "sha256": "70e30e058709266e665eb6642df126eeee744d05e63d77344501e78cb4a37851"
+  },
+  {
+    "path": "config/alexsmobs/endergrade_spawns.json",
+    "sizeBytes": 250,
+    "sha256": "ca6e68bd3e74eb9cedcdbae4c82f594c4e85bdd54e1d0e35344a3febb9672980"
+  },
+  {
+    "path": "config/alexsmobs/enderiophage_spawns.json",
+    "sizeBytes": 603,
+    "sha256": "846748f4f352dead7fae39221d653713b7cbd775eaf10f80e0dea86f4e9ccb9a"
+  },
+  {
+    "path": "config/alexsmobs/farseer.json",
+    "sizeBytes": 266,
+    "sha256": "c245528d844458d8ac416572ee0df7575bb23d58beb07367d4cd55c66fec9000"
+  },
+  {
+    "path": "config/alexsmobs/flutter_spawns.json",
+    "sizeBytes": 147,
+    "sha256": "f729be2a0bc7bccc88cde40464f990d6074bfcf52a0d1d6719d8ebcd63c496ff"
+  },
+  {
+    "path": "config/alexsmobs/fly_spawns.json",
+    "sizeBytes": 145,
+    "sha256": "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402"
+  },
+  {
+    "path": "config/alexsmobs/flying_fish_spawns.json",
+    "sizeBytes": 716,
+    "sha256": "69904b309696b6081cdec1ea87bdb62f84886cf6dac600a8bca231860c3a3f2f"
+  },
+  {
+    "path": "config/alexsmobs/frilled_shark_spawns.json",
+    "sizeBytes": 146,
+    "sha256": "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f"
+  },
+  {
+    "path": "config/alexsmobs/froststalker_spawns.json",
+    "sizeBytes": 934,
+    "sha256": "2cc43cdc9df3b20cc2eeb75a3c11736558f544571640607d08dec5c0a939c02d"
+  },
+  {
+    "path": "config/alexsmobs/gazelle_spawns.json",
+    "sizeBytes": 1050,
+    "sha256": "17a5c3263942410596f91fb0aece138e5115bfabfa2a5913a63406fcb64b42d0"
+  },
+  {
+    "path": "config/alexsmobs/gelada_monkey_spawns.json",
+    "sizeBytes": 1001,
+    "sha256": "cdd0380bfa9b754856150966a042f807ac48d2f9409f4f2b543be19e87f4c41f"
+  },
+  {
+    "path": "config/alexsmobs/giant_squid_spawns.json",
+    "sizeBytes": 146,
+    "sha256": "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f"
+  },
+  {
+    "path": "config/alexsmobs/gorilla_spawns.json",
+    "sizeBytes": 1053,
+    "sha256": "8c90151f66a632b01e7b8f6998f72618720aae5362c1df0bdd7fefdb13cc20c8"
+  },
+  {
+    "path": "config/alexsmobs/grizzly_bear_spawns.json",
+    "sizeBytes": 4020,
+    "sha256": "7d1f784ab378e1e851e73dbb6f81866420c1328d25f754546d82c417bf304644"
+  },
+  {
+    "path": "config/alexsmobs/guster_spawns.json",
+    "sizeBytes": 1132,
+    "sha256": "263974f58a4b48df633648246820681745da9f9e16f30fefe6e07f576251dfb1"
+  },
+  {
+    "path": "config/alexsmobs/hammerhead_shark_spawns.json",
+    "sizeBytes": 254,
+    "sha256": "a5eeb1a3843a12ef4fde1d8a3a5f13161034457c0901d3f938aa71a20e6712f3"
+  },
+  {
+    "path": "config/alexsmobs/hummingbird_spawns.json",
+    "sizeBytes": 3029,
+    "sha256": "6aa305d47ca32364d445c04c8a20da36a7ccef97955c27e834d4114604d2785d"
+  },
+  {
+    "path": "config/alexsmobs/jerboa_spawns.json",
+    "sizeBytes": 1252,
+    "sha256": "c4b2ef89d9ad5c4dffcebb51209837da430b166c5767c1a38d90911c4445b124"
+  },
+  {
+    "path": "config/alexsmobs/kangaroo_spawns.json",
+    "sizeBytes": 1661,
+    "sha256": "70e30e058709266e665eb6642df126eeee744d05e63d77344501e78cb4a37851"
+  },
+  {
+    "path": "config/alexsmobs/komodo_dragon_spawns.json",
+    "sizeBytes": 775,
+    "sha256": "695a3eb4d61a8208cc634871c237b0e6efc980ac668793f4686848e32cda0907"
+  },
+  {
+    "path": "config/alexsmobs/laviathan_spawns.json",
+    "sizeBytes": 142,
+    "sha256": "07d0215377f12f1299ec46b6277426c3cf957aa1d310c97fa943cdf5ace8d260"
+  },
+  {
+    "path": "config/alexsmobs/leafcutter_anthill_spawns.json",
+    "sizeBytes": 1166,
+    "sha256": "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990"
+  },
+  {
+    "path": "config/alexsmobs/lobster_spawns.json",
+    "sizeBytes": 398,
+    "sha256": "bb0c918e8dbd4d003417a1bcabb38b8433d1f9be95fe6f8feef95d30616b49a7"
+  },
+  {
+    "path": "config/alexsmobs/maned_wolf_spawns.json",
+    "sizeBytes": 1037,
+    "sha256": "8483d96341369b430ff2ebfebd7562b0c58c40b96be541cc88189fc696606a0d"
+  },
+  {
+    "path": "config/alexsmobs/mantis_shrimp_spawns.json",
+    "sizeBytes": 385,
+    "sha256": "4f6099fe4d9f99530f9f0f9bae7e55c0713506efdc47da69d227ae62137647e4"
+  },
+  {
+    "path": "config/alexsmobs/mimic_octopus_spawns.json",
+    "sizeBytes": 373,
+    "sha256": "9c68a433ab6f75ff9e8d46868480158e4c1f46949779cb0b0d973f7759dbfc2d"
+  },
+  {
+    "path": "config/alexsmobs/mimicube_spawns.json",
+    "sizeBytes": 365,
+    "sha256": "fcace6e8c558df6eb13827f7a2b4a7f43c9fdfd3015331bd7e277329ca034c34"
+  },
+  {
+    "path": "config/alexsmobs/moose_spawns.json",
+    "sizeBytes": 2291,
+    "sha256": "abac051da2458ec848604b66a6d7889f7c715060bb9706c1d1822155127d096c"
+  },
+  {
+    "path": "config/alexsmobs/mudskipper_spawns.json",
+    "sizeBytes": 291,
+    "sha256": "542cca079ae671a6d928737b622b205deebfe2aed5864a01b5048f501aec2753"
+  },
+  {
+    "path": "config/alexsmobs/mungus_spawns.json",
+    "sizeBytes": 486,
+    "sha256": "5d5a9d2039b6df546b788f62cb376cc29312a7115a5553541652aad7259436a6"
+  },
+  {
+    "path": "config/alexsmobs/murmur.json",
+    "sizeBytes": 2200,
+    "sha256": "973b8ebc19fa04e02b050f28359ee6bffbae93367f49ecac10892f4a2c1dad7d"
+  },
+  {
+    "path": "config/alexsmobs/orca_spawns.json",
+    "sizeBytes": 255,
+    "sha256": "2e62ae273c3488a294068e5ed737dbf08791f4758cd3659308824d7bf4ece377"
+  },
+  {
+    "path": "config/alexsmobs/platypus_spawns.json",
+    "sizeBytes": 625,
+    "sha256": "b96f9e44f59f54b67460784fb1fdfa06d053f9ca9abb4fc3b04f222fd65ee958"
+  },
+  {
+    "path": "config/alexsmobs/potoo_spawns.json",
+    "sizeBytes": 148,
+    "sha256": "59c5832a40ef0e7212a4d499862f931a5dfcd3ff6d68598153f1274191b0939d"
+  },
+  {
+    "path": "config/alexsmobs/raccoon_spawns.json",
+    "sizeBytes": 3712,
+    "sha256": "2f353aa8720d03fbdef9d9e4932ecc4435b7923bbc72191fab6f46acb66d3a12"
+  },
+  {
+    "path": "config/alexsmobs/rain_frog_spawns.json",
+    "sizeBytes": 1252,
+    "sha256": "c4b2ef89d9ad5c4dffcebb51209837da430b166c5767c1a38d90911c4445b124"
+  },
+  {
+    "path": "config/alexsmobs/rattlesnake_spawns.json",
+    "sizeBytes": 1646,
+    "sha256": "b8662bb3de9e2e5cc4af3773700fe6446c389980a80f6350f99d51f3fa2cef39"
+  },
+  {
+    "path": "config/alexsmobs/rhinoceros_spawns.json",
+    "sizeBytes": 1050,
+    "sha256": "17a5c3263942410596f91fb0aece138e5115bfabfa2a5913a63406fcb64b42d0"
+  },
+  {
+    "path": "config/alexsmobs/roadrunner_spawns.json",
+    "sizeBytes": 1646,
+    "sha256": "b8662bb3de9e2e5cc4af3773700fe6446c389980a80f6350f99d51f3fa2cef39"
+  },
+  {
+    "path": "config/alexsmobs/rocky_roller_spawns.json",
+    "sizeBytes": 673,
+    "sha256": "98dc351abc061685560adc82bd3ffa6e4c87d4faab81e9bb6a9e2a6f07cdb177"
+  },
+  {
+    "path": "config/alexsmobs/seagull_spawns.json",
+    "sizeBytes": 1296,
+    "sha256": "4dca182ebef46ea0076b8e8066add18f69527cf2f81da83e77e0409127c92dc4"
+  },
+  {
+    "path": "config/alexsmobs/seal_spawns.json",
+    "sizeBytes": 877,
+    "sha256": "ef706c1e2ba0b9356523f8aeb3679303ab98d85c9b761d0e55962e930be4d8e6"
+  },
+  {
+    "path": "config/alexsmobs/shoebill_spawns.json",
+    "sizeBytes": 623,
+    "sha256": "0d8683c0a1b8176d4e89f88c4f3b1e6fbf6b269781497a190749904c7323eeec"
+  },
+  {
+    "path": "config/alexsmobs/skelewag_spawns.json",
+    "sizeBytes": 374,
+    "sha256": "86aad88d05c283679e85900cab1bf3977d496849005ac068a14e40b93db35aa2"
+  },
+  {
+    "path": "config/alexsmobs/skreecher.json",
+    "sizeBytes": 276,
+    "sha256": "f812e719afb24421c6853dacf4d1f66864305e335cfdf6193613d7c408ecab30"
+  },
+  {
+    "path": "config/alexsmobs/skunk_spawns.json",
+    "sizeBytes": 2037,
+    "sha256": "01cc2eb4d92ba30b7301b9325a353cd96c5c7ff263c348795bfb34698cf8f11b"
+  },
+  {
+    "path": "config/alexsmobs/snow_leopard_spawns.json",
+    "sizeBytes": 1808,
+    "sha256": "fdf546af7c7ff2307d0862c0802450eef1e99554af3a340e7a6af69fa5785ea5"
+  },
+  {
+    "path": "config/alexsmobs/soul_vulture_spawns.json",
+    "sizeBytes": 523,
+    "sha256": "45407796e49769550eef92fd3953daa191c85aaf032fb2be32fe591b0199a172"
+  },
+  {
+    "path": "config/alexsmobs/spectre_spawns.json",
+    "sizeBytes": 250,
+    "sha256": "ca6e68bd3e74eb9cedcdbae4c82f594c4e85bdd54e1d0e35344a3febb9672980"
+  },
+  {
+    "path": "config/alexsmobs/straddler_spawns.json",
+    "sizeBytes": 664,
+    "sha256": "5ee746cf50b358048a0243e4c45997285cf4a9b736758d388ad730d4ed493900"
+  },
+  {
+    "path": "config/alexsmobs/stradpole_spawns.json",
+    "sizeBytes": 664,
+    "sha256": "5ee746cf50b358048a0243e4c45997285cf4a9b736758d388ad730d4ed493900"
+  },
+  {
+    "path": "config/alexsmobs/sugar_glider_spawns.json",
+    "sizeBytes": 418,
+    "sha256": "cec5208e2e9f12aa8ce13d0f6d34a18500a77d143441c9b511df21c623fe368f"
+  },
+  {
+    "path": "config/alexsmobs/sunbird_spawns.json",
+    "sizeBytes": 3925,
+    "sha256": "7b82ff39e191bd213cd8ecf06ff9a78c4658e6f6b9d8b48a4fcc4017e7268cb5"
+  },
+  {
+    "path": "config/alexsmobs/tarantula_hawk_spawns.json",
+    "sizeBytes": 1252,
+    "sha256": "c4b2ef89d9ad5c4dffcebb51209837da430b166c5767c1a38d90911c4445b124"
+  },
+  {
+    "path": "config/alexsmobs/tasmanian_devil_spawns.json",
+    "sizeBytes": 1908,
+    "sha256": "40c769365424d492a4c17700bb8cfac4c8ce7fac2bc16728f0c4287e3a043130"
+  },
+  {
+    "path": "config/alexsmobs/terrapin_spawns.json",
+    "sizeBytes": 625,
+    "sha256": "b96f9e44f59f54b67460784fb1fdfa06d053f9ca9abb4fc3b04f222fd65ee958"
+  },
+  {
+    "path": "config/alexsmobs/tiger_spawns.json",
+    "sizeBytes": 1209,
+    "sha256": "f88fc1b519759fe41347afca59030619365e173c577e8c1adfcb88777078d066"
+  },
+  {
+    "path": "config/alexsmobs/toucan_spawns.json",
+    "sizeBytes": 1166,
+    "sha256": "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990"
+  },
+  {
+    "path": "config/alexsmobs/triops_spawns.json",
+    "sizeBytes": 1252,
+    "sha256": "c4b2ef89d9ad5c4dffcebb51209837da430b166c5767c1a38d90911c4445b124"
+  },
+  {
+    "path": "config/alexsmobs/tusklin_spawns.json",
+    "sizeBytes": 882,
+    "sha256": "9ab4772704660c679ea30dff2db2c1272843e00675e2a7e610adcc6486120c3c"
+  },
+  {
+    "path": "config/alexsmobs/underminer.json",
+    "sizeBytes": 2085,
+    "sha256": "97a67afb52f1398f2c55e2a74001e5b893394e28d3f0eb00695f049bdd19f204"
+  },
+  {
+    "path": "config/alexsmobs/void_worm_spawns.json",
+    "sizeBytes": 18,
+    "sha256": "6712a2d6165ed52b7d251a8fc4cbfb6c1f834210a8bda82b55440402fd2d3273"
+  },
+  {
+    "path": "config/alexsmobs/warped_mosco_spawns.json",
+    "sizeBytes": 18,
+    "sha256": "6712a2d6165ed52b7d251a8fc4cbfb6c1f834210a8bda82b55440402fd2d3273"
+  },
+  {
+    "path": "config/alexsmobs/warped_toad_spawns.json",
+    "sizeBytes": 661,
+    "sha256": "72126b26d7f3ae03b80df97dd103e0cec87d10829e86ac8b08da23abc7b318d8"
+  },
+  {
+    "path": "config/alexsmobs.toml",
+    "sizeBytes": 36192,
+    "sha256": "7c01df704a66653df7793e4c6a856815be283106df03765f196c89bd962d463c"
+  },
+  {
+    "path": "config/amendments-client.toml",
+    "sizeBytes": 4363,
+    "sha256": "8eab3ba39b22456ffd9d28281d4cff6a56bd8732d354190d8445c99ad2c02851"
+  },
+  {
+    "path": "config/amendments-common.toml",
+    "sizeBytes": 5008,
+    "sha256": "7c0d6e5285fa81d9967a2562e03bc3e4aaf202b696defb3ad29973d38599c154"
+  },
+  {
+    "path": "config/apotheosis/adventure.cfg",
+    "sizeBytes": 6653,
+    "sha256": "279e747ad9cb09255f3178d44661dc44f9f38e77a6c5ca7252adcbee923c1a8d"
+  },
+  {
+    "path": "config/apotheosis/apotheosis.cfg",
+    "sizeBytes": 1060,
+    "sha256": "9665f22f77597b42cf5adc02e351253525fd76dd45b885f258dafbb038a24e26"
+  },
+  {
+    "path": "config/apotheosis/ench.cfg",
+    "sizeBytes": 480,
+    "sha256": "6fbf05e2719f095908f8196a694f6a8f36bc39c7d5e71644b0ea55e025c8b80f"
+  },
+  {
+    "path": "config/apotheosis/enchantments.cfg",
+    "sizeBytes": 157876,
+    "sha256": "046504f72bf295df3cddf0b70d0944f42c81a1a9a0901e7624b442f2fc4d5b76"
+  },
+  {
+    "path": "config/apotheosis/garden.cfg",
+    "sizeBytes": 730,
+    "sha256": "8dea2945143e4e9e5bb0c6460296ad42a45ad95518d75a9ae36e2645c1f1e2be"
+  },
+  {
+    "path": "config/apotheosis/names.cfg",
+    "sizeBytes": 85588,
+    "sha256": "6a334d5118230519437f284a73017caf3b0979312d8e2dbf48bd84f4f4166baf"
+  },
+  {
+    "path": "config/apotheosis/potion.cfg",
+    "sizeBytes": 840,
+    "sha256": "eb5ccfa9af9f8723d9012193f4fd623373038dc323b30262f6d9ab3e2286853c"
+  },
+  {
+    "path": "config/apotheosis/spawner.cfg",
+    "sizeBytes": 1039,
+    "sha256": "34b0d9e7634790b237c4bde3119028da00081b1090c5fcc0570d12936e0f0d8e"
+  },
+  {
+    "path": "config/apotheosis/village.cfg",
+    "sizeBytes": 817,
+    "sha256": "e107b59d9f2fc528d7f0f705fc96db903ca897af2151e91a1eb5e8ab2c338996"
+  },
+  {
+    "path": "config/appleskin-client.toml",
+    "sizeBytes": 1361,
+    "sha256": "e6609ffbea927ee6390b1317bb6f3abb3f31ee591ca5c1d5e748f5e625fefea1"
+  },
+  {
+    "path": "config/aquaculture-common.toml",
+    "sizeBytes": 825,
+    "sha256": "aff201054383adfd67347e968dd6aeaccd339454d51dd50983654b2c732acc31"
+  },
+  {
+    "path": "config/attributeslib.cfg",
+    "sizeBytes": 2686,
+    "sha256": "fe85b449a9f8e1b5b74799822840aedfb5e2b8e269cbb1503f6d4c12a7a47fe7"
+  },
+  {
+    "path": "config/bettas_aquatics-common.toml",
+    "sizeBytes": 415,
+    "sha256": "f1ca1fe31c97f1e0a2b8f939d36305d31133c92778c50c5f323071f5b04b3719"
+  },
+  {
+    "path": "config/bettercombat/client.json5",
+    "sizeBytes": 554,
+    "sha256": "8b11818b19f97decfcb119cce4038bfe28e83fbf3d2173a5472df678fce1a842"
+  },
+  {
+    "path": "config/bettercombat/fallback_compatibility.json",
+    "sizeBytes": 2995,
+    "sha256": "754feb4474a3f4d9fe6bd08f38c248fd5a796ed51f38d7d5704680250f3a34ca"
+  },
+  {
+    "path": "config/bettercombat/server.json5",
+    "sizeBytes": 5268,
+    "sha256": "cdf806c0ace89872a439f44f383132ed75003ae3445d55faa02a5f5b29aad4ef"
+  },
+  {
+    "path": "config/betterdungeons-forge-1_20.toml",
+    "sizeBytes": 3486,
+    "sha256": "946ce267d09bcedf40defb277de8b64ee72b37118230d47b20eabf55aa32f91a"
+  },
+  {
+    "path": "config/betterjungletemples-forge-1_20.toml",
+    "sizeBytes": 126,
+    "sha256": "1e558a006956669d6ab8dc9941eba2050365516c46f7008b3a9ee7b49764e273"
+  },
+  {
+    "path": "config/biomesoplenty/biome_toggles.json",
+    "sizeBytes": 1999,
+    "sha256": "6184168c00c4f45e874e0043304992c67beb5d5306e6150dec4f79dd4dd24b71"
+  },
+  {
+    "path": "config/biomesoplenty/generation.toml",
+    "sizeBytes": 619,
+    "sha256": "9de600b6c85029f74a7549a6f7074065ac55310666c54bebd4c3bf573b0379d7"
+  },
+  {
+    "path": "config/blueprint-client.toml",
+    "sizeBytes": 903,
+    "sha256": "8fbb7db508c2d5b5d7031e2143f5a4ec2f1656cabdee5b8165e3571160584fea"
+  },
+  {
+    "path": "config/blueprint-common.toml",
+    "sizeBytes": 614,
+    "sha256": "d335fd00458005d989d55a6615073d5b390ea08d5e1d129229518f90d5d3ef9b"
+  },
+  {
+    "path": "config/callablehorses-common.toml",
+    "sizeBytes": 1510,
+    "sha256": "25f6ff512b0cc12789eda736c153216c9566ecc8ee898cbd0d8edafd77d7b178"
+  },
+  {
+    "path": "config/chunky/config.json",
+    "sizeBytes": 146,
+    "sha256": "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
+  },
+  {
+    "path": "config/citadel-common.toml",
+    "sizeBytes": 648,
+    "sha256": "3fcd8013137a86c00953d4be1e56945b84b87594be722bbf3b3be8d752e2577f"
+  },
+  {
+    "path": "config/collective.json5",
+    "sizeBytes": 827,
+    "sha256": "b6243b955bf123f86c947510d9f8f3a4b5f7b8fe3775d834f458d60a3223847f"
+  },
+  {
+    "path": "config/configured-client.toml",
+    "sizeBytes": 93,
+    "sha256": "a823c528792d2fda677b9a05956a8c609b6279386b6b4b840d992fa43b931698"
+  },
+  {
+    "path": "config/CoroUtil/General.toml",
+    "sizeBytes": 133,
+    "sha256": "d86beab1176c367beeed3b8fb8a2a8dfbd8a1db7293f067c01bc38c73020e398"
+  },
+  {
+    "path": "config/create-client.toml",
+    "sizeBytes": 4397,
+    "sha256": "7c40bc004ba478b13d0c99c2b644e50cf3a1d2d60d9b40df15822da8d8ad710c"
+  },
+  {
+    "path": "config/create-common.toml",
+    "sizeBytes": 157,
+    "sha256": "36a4d9f5da68f6801b83ce0c4a1a8805fbeffb0dd997f2d405465d7774522296"
+  },
+  {
+    "path": "config/cristellib/minecraftED.json5",
+    "sizeBytes": 1476,
+    "sha256": "8e01cc9b7e46f74fd60ce36d3459628b8198cb988051ae52f14cda36ef0fd869"
+  },
+  {
+    "path": "config/cristellib/minecraftP.json5",
+    "sizeBytes": 1752,
+    "sha256": "8fe09b83f2fe6bf9d547e99b8d883aef42bf3d9e2e6f5bd43ec3fcd4c7f756da"
+  },
+  {
+    "path": "config/curios-client.toml",
+    "sizeBytes": 706,
+    "sha256": "ebc96c813d601e9c61b6929a8490e71fa990dc64918c19e1f9937bb275510abc"
+  },
+  {
+    "path": "config/curios-common.toml",
+    "sizeBytes": 161,
+    "sha256": "5fe808869d46a4b80e1191fbe40f40a4d63987beda0eaeb2d89b909a990ea2ea"
+  },
+  {
+    "path": "config/deeperdarker-common.toml",
+    "sizeBytes": 756,
+    "sha256": "8cbd895ecaf34f553f3fc87b5009edcfad3f22fbc44c85d2364b3dd50b38d1b5"
+  },
+  {
+    "path": "config/diet-client.toml",
+    "sizeBytes": 389,
+    "sha256": "aa0b175190d5197e6855c9470e2f24038dc3fc1334a46368647f7a7ec0ad2cef"
+  },
+  {
+    "path": "config/diet-server.toml",
+    "sizeBytes": 1073,
+    "sha256": "0f68a5a19ceee4efb0bd57ff7c31f889602d56e1826893dc35f0aef79906f347"
+  },
+  {
+    "path": "config/DistantHorizons.toml",
+    "sizeBytes": 32492,
+    "sha256": "e182a004a63151cf085bb2d363456f4bce75520ff88b2ab48ab6efba4c359b6f"
+  },
+  {
+    "path": "config/doggytalents-client.toml",
+    "sizeBytes": 7555,
+    "sha256": "14fc91989f506b8ec766907812ec2e8b2d1460808d4064d9835deb99cc803f59"
+  },
+  {
+    "path": "config/doggytalents-dog_custom_skins_client.toml",
+    "sizeBytes": 524,
+    "sha256": "922d6ea872ad4087927cfc62351886ad6b7b74550f4e6cb213c9fd0f3408f984"
+  },
+  {
+    "path": "config/ecologics-common.toml",
+    "sizeBytes": 816,
+    "sha256": "ae240f92ae82e771f3390b37f404e632fb409270128f9ae1d1e9d283480e383d"
+  },
+  {
+    "path": "config/embeddium-fingerprint.json",
+    "sizeBytes": 427,
+    "sha256": "84452d1d4be6016c0757967a472e148c7d863bb17f09f83639c9fddc3010e7ea"
+  },
+  {
+    "path": "config/embeddium-mixins.properties",
+    "sizeBytes": 269,
+    "sha256": "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
+  },
+  {
+    "path": "config/embeddium-options.json",
+    "sizeBytes": 848,
+    "sha256": "a5794a63238efd86df7053a257446d8bfaecbdce3c93dd4d7aa71c81110d67d1"
+  },
+  {
+    "path": "config/farmersdelight-client.toml",
+    "sizeBytes": 478,
+    "sha256": "940f68676859e852c600974c4776e986453ce7d3b2cf27ac156535e26c160e11"
+  },
+  {
+    "path": "config/farmersdelight-common.toml",
+    "sizeBytes": 3930,
+    "sha256": "025092b2d2580893fb4ce9054a90f96e00e8636a47a734a7ece340a2a94f5734"
+  },
+  {
+    "path": "config/farmersrespite-common.toml",
+    "sizeBytes": 166,
+    "sha256": "4ae780256c98ad13138e0d1edfc6e2a10abfefee24b710e5a1056687641cb6e7"
+  },
+  {
+    "path": "config/faunify-client-1.toml.bak",
+    "sizeBytes": 2,
+    "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+  },
+  {
+    "path": "config/faunify-client.toml",
+    "sizeBytes": 1252,
+    "sha256": "fa42fe6bfe8c9cf0f3eea8ea7cf17e31d7689acf91c66da7d2871e4409581910"
+  },
+  {
+    "path": "config/faunify-common.toml",
+    "sizeBytes": 1016,
+    "sha256": "ab279721550937f3817375ffc725ed57a0f0926edca2274ff8e28aa063139aba"
+  },
+  {
+    "path": "config/ferritecore-mixin.toml",
+    "sizeBytes": 1516,
+    "sha256": "c164439c632aa7c95c07edec5cfef74b8e2d5671a8445a781deeb4de7ad0c8b6"
+  },
+  {
+    "path": "config/flywheel-client.toml",
+    "sizeBytes": 623,
+    "sha256": "a0c80c65d1a1ff071b00f52a9fc42a81d78ac63b4d7112b9ff2473bde5d24815"
+  },
+  {
+    "path": "config/fml.toml",
+    "sizeBytes": 1148,
+    "sha256": "506f0c4c714bf1528d45ab8202f303bde6ba5f9e53778c92a679efbc185afb12"
+  },
+  {
+    "path": "config/forge-client.toml",
+    "sizeBytes": 1628,
+    "sha256": "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc"
+  },
+  {
+    "path": "config/gravestone-client.toml",
+    "sizeBytes": 217,
+    "sha256": "0f7657373c8cccc3e9f11a79533c0c85c84e68762b65e5c6f9728ca9226873d3"
+  },
+  {
+    "path": "config/gravestonecurioscompat-common.toml",
+    "sizeBytes": 138,
+    "sha256": "8f1ac9f26c48f68802853018ae1e71a19e4b3cb6430da0fffd67bd5923b2a7d3"
+  },
+  {
+    "path": "config/graveyard/the-graveyard-3.0-config.json5",
+    "sizeBytes": 5084,
+    "sha256": "d3c4b80ecc098946480ef5186657c671520a2d0592d30ad4b49a4ec2ae40aada"
+  },
+  {
+    "path": "config/InventoryHUD/curios.json",
+    "sizeBytes": 930,
+    "sha256": "1452f9fbba9542edb81bea9d617b848ee705035f22e28697d26016117ba9a3c4"
+  },
+  {
+    "path": "config/inventoryhud-client.toml",
+    "sizeBytes": 5505,
+    "sha256": "883008fbaa71084cbb03a49e9c732df025c855ef28cd4102a80db93fef201a37"
+  },
+  {
+    "path": "config/inventoryprofilesnext/116.202.219.79&2480/villager-trading-config.json",
+    "sizeBytes": 1177,
+    "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
+  },
+  {
+    "path": "config/inventoryprofilesnext/15.235.214.63&2284/lockSlots.txt",
+    "sizeBytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "config/inventoryprofilesnext/15.235.214.63&2284/villager-trading-config.json",
+    "sizeBytes": 1177,
+    "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
+  },
+  {
+    "path": "config/inventoryprofilesnext/5.9.118.52&2498/lockSlots.txt",
+    "sizeBytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "config/inventoryprofilesnext/5.9.118.52&2498/prev-villager-trading-config.json",
+    "sizeBytes": 1177,
+    "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
+  },
+  {
+    "path": "config/inventoryprofilesnext/5.9.118.52&2498/villager-trading-config.json",
+    "sizeBytes": 1177,
+    "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
+  },
+  {
+    "path": "config/inventoryprofilesnext/integrationHints/exampleIntegrationHints.json",
+    "sizeBytes": 1450,
+    "sha256": "ca413dea02cce69c69dccdc525fb0ec013236876eff2d142772c68db3d772d3a"
+  },
+  {
+    "path": "config/inventoryprofilesnext/inventoryprofiles.json",
+    "sizeBytes": 134,
+    "sha256": "d9b6f68ff0d6d7e67881c5de35b0f7537f04ad60b28d0697178f775c48231c91"
+  },
+  {
+    "path": "config/inventoryprofilesnext/Sweetie Fox/prev-villager-trading-config.json",
+    "sizeBytes": 1177,
+    "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
+  },
+  {
+    "path": "config/inventoryprofilesnext/Sweetie Fox/villager-trading-config.json",
+    "sizeBytes": 1177,
+    "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
+  },
+  {
+    "path": "config/inventoryprofilesnext/villager-trading-config.json",
+    "sizeBytes": 1177,
+    "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
+  },
+  {
+    "path": "config/inventoryprofilesnext/Новый мир/lockSlots.txt",
+    "sizeBytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "config/inventoryprofilesnext/Новый мир/prev-villager-trading-config.json",
+    "sizeBytes": 1177,
+    "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
+  },
+  {
+    "path": "config/inventoryprofilesnext/Новый мир/villager-trading-config.json",
+    "sizeBytes": 1177,
+    "sha256": "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
+  },
+  {
+    "path": "config/jade/hide-blocks.json",
+    "sizeBytes": 191,
+    "sha256": "247df2699ebb5a0d4c9585aeeb267ef9388cd5bee2b13ca340f35124a135b35b"
+  },
+  {
+    "path": "config/jade/hide-entities.json",
+    "sizeBytes": 325,
+    "sha256": "22b4560c3dc05da35a70bb6611da0ce04cff295ab8c663afd58e725c396a24b3"
+  },
+  {
+    "path": "config/jade/jade.json",
+    "sizeBytes": 974,
+    "sha256": "8a9c0403b385ca106d0c0b541ea2f2128bf39e3f9b05b342b176ca11834857a4"
+  },
+  {
+    "path": "config/jade/plugins.json",
+    "sizeBytes": 1964,
+    "sha256": "e2cf0c6a20cbc5b004776e2ed763de5aaf63dec1d0b80485403cd726e9ac309a"
+  },
+  {
+    "path": "config/jade/sort-order.json",
+    "sizeBytes": 2456,
+    "sha256": "66882ea3744ee78f97f2e34a6ab21a6c4b27275b975aadeb49792e6f017e41af"
+  },
+  {
+    "path": "config/jei/blacklist.cfg",
+    "sizeBytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "config/jei/ingredient-list-mod-sort-order.ini",
+    "sizeBytes": 718,
+    "sha256": "8ba5206aee1ca766ce407cd009b7f47f73893c5a42146dd97a3018b0983728d4"
+  },
+  {
+    "path": "config/jei/ingredient-list-type-sort-order.ini",
+    "sizeBytes": 155,
+    "sha256": "5a6c8729081e8fd7abaf634c9d238cab4700ef4dda04de73873edf4f6c997b3b"
+  },
+  {
+    "path": "config/jei/jei-client.ini",
+    "sizeBytes": 7991,
+    "sha256": "8c5ae3646c07bfd87fe9259333c2df2b7eb2670cd0c64c21f48f69e0a5629a18"
+  },
+  {
+    "path": "config/jei/jei-colors.ini",
+    "sizeBytes": 1338,
+    "sha256": "5f37aacd70460fdc2631ff45e98e8a2ce4e52d3e9a50917edf40eeed1236952e"
+  },
+  {
+    "path": "config/jei/jei-debug.ini",
+    "sizeBytes": 918,
+    "sha256": "ee9bb0f0f8465629951fe9a532f3ebe3327671a12d4cc6395860d7f7494b970b"
+  },
+  {
+    "path": "config/jei/jei-mod-id-format.ini",
+    "sizeBytes": 567,
+    "sha256": "ffd6d561a0a11eb4aaae66b839b1307d07f34dad4fc7fdebb5810d70fcb0c56e"
+  },
+  {
+    "path": "config/jei/recipe-category-sort-order.ini",
+    "sizeBytes": 1036,
+    "sha256": "aeda004a06742f8697b042a037d407c26077a147442ee3bb8670ef4504224fc2"
+  },
+  {
+    "path": "config/jei/world/server/16GB_54e8059a/bookmarks.ini",
+    "sizeBytes": 563,
+    "sha256": "625989016894fdc76eec9625f4f6d3f20df4293574651266878f05266a249d95"
+  },
+  {
+    "path": "config/lanminecraft/experimental-world-confirmation.jar",
+    "sizeBytes": 385429,
+    "sha256": "50e0efc2d4850105b8e7dfa6fdfad39c48b1a86f39cd1234e7b066f15fd666cf"
+  },
+  {
+    "path": "config/lithostitched.json",
+    "sizeBytes": 284,
+    "sha256": "d8a63933ec4757186a594debea59dd35724a0a895fe601b324f96217c28312df"
+  },
+  {
+    "path": "config/livestock-overhaul-client.toml",
+    "sizeBytes": 1548,
+    "sha256": "2fa5efe66e5e35e4fc68384f1d4e089ee84f221a8cdcd8f60e9340d79ce39d41"
+  },
+  {
+    "path": "config/livestock-overhaul-common.toml",
+    "sizeBytes": 9045,
+    "sha256": "0b813c638ceec32147017c632a1e553062649f3a826ca950c730a93394c99681"
+  },
+  {
+    "path": "config/log4j2.xml",
+    "sizeBytes": 4617,
+    "sha256": "9e7b9918b6ede54f7393ed3d307e51a2edb032b98c12f069f5df976bcf940b89"
+  },
+  {
+    "path": "config/Luminous_Beasts_Configuration.toml",
+    "sizeBytes": 3718,
+    "sha256": "63d119973f1cb96ee612ed6d49d09a6bf19f8c292baed444749ffc9138127e69"
+  },
+  {
+    "path": "config/midnightlib.json",
+    "sizeBytes": 34,
+    "sha256": "9bcdd9f5ae6c9fecc3a0dfee7507bf17c56702f14e40db9cdde90148f1d3b387"
+  },
+  {
+    "path": "config/modernfix-common.toml",
+    "sizeBytes": 107,
+    "sha256": "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66"
+  },
+  {
+    "path": "config/modernfix-mixins.properties",
+    "sizeBytes": 6643,
+    "sha256": "cc9db08ca3f44714cf14117fb1772eed88c9cc3272fea6d17e657292c8799fe0"
+  },
+  {
+    "path": "config/moonlight-client.toml",
+    "sizeBytes": 1027,
+    "sha256": "47297d47ca3fa4525d1adbc7234b9b0dc2ee490b87216fe6002e34ff69acac08"
+  },
+  {
+    "path": "config/moonlight-common.toml",
+    "sizeBytes": 1023,
+    "sha256": "02cd35fbcc371cf63303ae1264ad9f4613b3f73ace93417af825baf7d3ac7baf"
+  },
+  {
+    "path": "config/MouseTweaks.cfg",
+    "sizeBytes": 135,
+    "sha256": "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
+  },
+  {
+    "path": "config/naturalist.json",
+    "sizeBytes": 3703,
+    "sha256": "022aeb6c92073255d6ad01f0f47eecf574bcb19aa9bc9d8d11eeae1479079226"
+  },
+  {
+    "path": "config/notenoughanimations.json",
+    "sizeBytes": 3303,
+    "sha256": "a2d22cc7d19765757c890486eda58fcd7bbfa1501cda91a94297ec40c61db9bc"
+  },
+  {
+    "path": "config/oculus.properties",
+    "sizeBytes": 285,
+    "sha256": "916bcd771336c32ad54185e1f0efca4fefd27a7d8f28d6b5f41e9b1b4fde931c"
+  },
+  {
+    "path": "config/patchouli-client.toml",
+    "sizeBytes": 1091,
+    "sha256": "d289f4c7540e3e24bcf6bbf3f5a2aaaf87ccf58027d2213e40497fc627422068"
+  },
+  {
+    "path": "config/polymorph-integrations.toml",
+    "sizeBytes": 333,
+    "sha256": "43a7425a314be7d78c2e31d44ab8f46c5ee824ab10906ab8909923d23646b6ad"
+  },
+  {
+    "path": "config/ponder-client.toml",
+    "sizeBytes": 619,
+    "sha256": "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
+  },
+  {
+    "path": "config/prettyrain.json5",
+    "sizeBytes": 1623,
+    "sha256": "e2f27ba4f8f5b6a4b286308d87bb088d702d4cb709b4d96d5c5bb443a899a2d4"
+  },
+  {
+    "path": "config/refurbished_furniture.client.toml",
+    "sizeBytes": 1177,
+    "sha256": "f151762bc99261b0244618cb3cc856e4d1fe089b6cf9eaf7b23c42a9fbc57970"
+  },
+  {
+    "path": "config/refurbished_furniture.server.toml",
+    "sizeBytes": 8209,
+    "sha256": "0d98269ba744289506ee29b98418032730c072b3e79ac938c88ab6152d0b901b"
+  },
+  {
+    "path": "config/regions_unexplored/ru-common.toml",
+    "sizeBytes": 3644,
+    "sha256": "f172a7acb56bb4a3ce23925f1ef85b6441e47f94956c24e4db4c34bf8366745c"
+  },
+  {
+    "path": "config/regions_unexplored/ru-primary-region.toml",
+    "sizeBytes": 13851,
+    "sha256": "03a3a59b20d66a1be08da11863340029ea42060a92e413f145eaa5daf9a582d4"
+  },
+  {
+    "path": "config/regions_unexplored/ru-secondary-region.toml",
+    "sizeBytes": 13786,
+    "sha256": "77d4b1625ba1754bc129bc47a98186ad1869e86737867dac98cabd8621ed916f"
+  },
+  {
+    "path": "config/ribbits-forge-1_20_1.toml",
+    "sizeBytes": 420,
+    "sha256": "a3a347104c669a4847fbcea06cabe3a5fb79c474164137b01074fde0c1e649be"
+  },
+  {
+    "path": "config/ribbits-options.json",
+    "sizeBytes": 33,
+    "sha256": "671ee75b5333f98d3a9b92fcfcc79c7df7a6b4c0e5cda025a7b449ab79562b2b"
+  },
+  {
+    "path": "config/skinlayers.json",
+    "sizeBytes": 497,
+    "sha256": "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166"
+  },
+  {
+    "path": "config/sliceanddice-client.toml",
+    "sizeBytes": 33,
+    "sha256": "257fbdd7a536a41ce332c3416da84946c6825c88cb81a28ae96956f79f36e6e2"
+  },
+  {
+    "path": "config/sliceanddice-common.toml",
+    "sizeBytes": 427,
+    "sha256": "ac1a4e660c8a567b4c945962d063eeced1a0040615214ea4aebb947ff6af7d33"
+  },
+  {
+    "path": "config/sophisticatedbackpacks-common.toml",
+    "sizeBytes": 122,
+    "sha256": "6674ec92f625296aa8accc93d71fdf1eecfc8050111c5ae7b6d9a94b4fe14506"
+  },
+  {
+    "path": "config/sophisticatedcore-client.toml",
+    "sizeBytes": 478,
+    "sha256": "3175ac14ac1da55ba706d1f0321c0b5620cd968a381e60323b283778e7b6d9e6"
+  },
+  {
+    "path": "config/sophisticatedcore-common.toml",
+    "sizeBytes": 3084,
+    "sha256": "8edbf16478c9ade332f83c079df38fda74eb5d7aefa10f8d510f6f08f78aa24c"
+  },
+  {
+    "path": "config/supplementaries-client.toml",
+    "sizeBytes": 9370,
+    "sha256": "5e524d3fb9ebcd0a0fb25655adfb0134919267781db239c3098b5734340ddbaa"
+  },
+  {
+    "path": "config/supplementaries-common.toml",
+    "sizeBytes": 24952,
+    "sha256": "4ca79cfa521663d93dce1f48f4fce79cf56f4069a2ebc9b231f724997bf9a10f"
+  },
+  {
+    "path": "config/tectonic.json",
+    "sizeBytes": 1267,
+    "sha256": "9edbc0a7900f8446e515e3a603eb6dde591b471fed228d69e38417d772eb93c3"
+  },
+  {
+    "path": "config/terrablender.toml",
+    "sizeBytes": 552,
+    "sha256": "11ef4c2666fa094b456310710c2b5cb8babbd71982d4d187c9a80ad4011d8014"
+  },
+  {
+    "path": "config/tombstone/loottables/tombstone-pool-abandoned_grave.json",
+    "sizeBytes": 2368,
+    "sha256": "b995ca8d1192f93498cf5d8cca647edf015cc30b1c89d5b449752c8e783352ed"
+  },
+  {
+    "path": "config/tombstone/loottables/tombstone-pool-archaeology.json",
+    "sizeBytes": 1768,
+    "sha256": "e64c7d709051435913d23ccd8140e66f254c17dc21960d905838dad8147bac40"
+  },
+  {
+    "path": "config/tombstone/loottables/tombstone-pool-cat_morning.json",
+    "sizeBytes": 1345,
+    "sha256": "8d253ce685ad28a58357b8ad90d8e1d8785d34269dc03754572078a2ad92b7d2"
+  },
+  {
+    "path": "config/tombstone/loottables/tombstone-pool-chest_treasure.json",
+    "sizeBytes": 2132,
+    "sha256": "c7e6661ecc18f0c2ad0d909aee2283cb0168fec9f3c46aadfa0aae26471abb22"
+  },
+  {
+    "path": "config/tombstone/loottables/tombstone-pool-lost_treasure.json",
+    "sizeBytes": 3122,
+    "sha256": "4b23aca924b8dab51fb579c0193ee19f00dbc581c23fa73f72f559a2098814ee"
+  },
+  {
+    "path": "config/tombstone/loottables/tombstone-pool-seeker_rod.json",
+    "sizeBytes": 1403,
+    "sha256": "321d6dc8c422b5af62ab74c3eaeb47141cb30dcc8540d9bba97d907584df4893"
+  },
+  {
+    "path": "config/tombstone/loottables/tombstone-pool-sniffer_digging.json",
+    "sizeBytes": 362,
+    "sha256": "9aa1237ed538a44cf2c82aa942f710baf570e7c3732ff7bb7c574a2523e7d0ea"
+  },
+  {
+    "path": "config/tombstone/loottables/tombstone-pool-undead_boss.json",
+    "sizeBytes": 1950,
+    "sha256": "60b3f43300037905fd956dc887e20446d3c2fb88a7d17d56279f0e10080a4ab6"
+  },
+  {
+    "path": "config/tombstone/loottables/tombstone-pool-undead_mob.json",
+    "sizeBytes": 1484,
+    "sha256": "f3ae8a0dffc7e714ac4722d8920315071f01d6a1d6528ecc234cab827afe2913"
+  },
+  {
+    "path": "config/tombstone/loottables/tombstone-table-chest_treasure.json",
+    "sizeBytes": 959,
+    "sha256": "65a966c772c845b7e1a5f45b3a1c25e458d6be1ae83b3284e122d2531027dfa8"
+  },
+  {
+    "path": "config/tombstone/version.info",
+    "sizeBytes": 5,
+    "sha256": "c9ed3d7266ceb5bf2a39cb49f1e253260601afc0b08882ae8400ff22004901c8"
+  },
+  {
+    "path": "config/tombstone-client.toml",
+    "sizeBytes": 4199,
+    "sha256": "c41ac0417803d2da2654159bb9b4d434ef0decb31df44c35217eb573a5b32a90"
+  },
+  {
+    "path": "config/tombstone-common.toml",
+    "sizeBytes": 9204,
+    "sha256": "bf89a2de32b9dced35a544323e06dd2fae84af6de66934276fb0462d2ab5a757"
+  },
+  {
+    "path": "config/tombstone-server.toml",
+    "sizeBytes": 8025,
+    "sha256": "6929e854bd0482841841441bc332d8dc2612a22bcc78a96f1892f34ee2ddc689"
+  },
+  {
+    "path": "config/towns_and_towers/structure_enable_or_disable_new.json5",
+    "sizeBytes": 3088,
+    "sha256": "3aaa6ac8835dbbce97928c4d0d03f9957749a7a57a3f1668597310e9227900da"
+  },
+  {
+    "path": "config/towns_and_towers/structure_rarity_new.json5",
+    "sizeBytes": 1581,
+    "sha256": "1f6cddbcb2d89fbcc774d7bdae9987ccb031ba8fe024307357076ca617b17eeb"
+  },
+  {
+    "path": "config/transition.json",
+    "sizeBytes": 62,
+    "sha256": "6c0060c7301372bbc414f86a139b383e34fb620f0621badd71bb19efc3f26767"
+  },
+  {
+    "path": "config/travelersbackpack-client.toml",
+    "sizeBytes": 1526,
+    "sha256": "a7eb671e8f23c353e2d2ef3b0976e18dbd8f7139313bd8df9bdc31a1106c1b6a"
+  },
+  {
+    "path": "config/travelersbackpack-common.toml",
+    "sizeBytes": 201,
+    "sha256": "97f3f2c756e2ecc39642f664f7bf0ede8a90f906c8c8fa9f90ad354c6c045358"
+  },
+  {
+    "path": "config/treeharvester/harvestable_axe_blacklist.txt",
+    "sizeBytes": 2483,
+    "sha256": "eb8da9c743eacfccf8135b9e8d127bb2a4520ea8747d7139c2a6a1b41f1f76b1"
+  },
+  {
+    "path": "config/treeharvester.json5",
+    "sizeBytes": 2687,
+    "sha256": "53815f56d66e3ec1c307d94b025a9df1521d690520bd2c28f6cc4db1e5967fed"
+  },
+  {
+    "path": "config/trender.json",
+    "sizeBytes": 44,
+    "sha256": "fe0bed19bd0927b3d519816c73378730689080a8f07e66a6167c266ffde29dd2"
+  },
+  {
+    "path": "config/twilightforest-client.toml",
+    "sizeBytes": 1565,
+    "sha256": "7df74722394aa6f9b662317ad4840fc9b0a2e11c394ef6da2b3d9eabb62808d3"
+  },
+  {
+    "path": "config/twilightforest-common.toml",
+    "sizeBytes": 7758,
+    "sha256": "2d8051f2d41dd6ee7b9e6570e84cd18a3e2d013c0890c95c0b66e7ecce0346b8"
+  },
+  {
+    "path": "config/undergarden-client-1.toml.bak",
+    "sizeBytes": 2,
+    "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+  },
+  {
+    "path": "config/undergarden-client.toml",
+    "sizeBytes": 144,
+    "sha256": "9bf3df7a7d80fc63a918bd9715383e995d50821acc2264ca3a0b3af8a0a0d486"
+  },
+  {
+    "path": "config/undergarden-common.toml",
+    "sizeBytes": 343,
+    "sha256": "b95da66dfc4bf280a6cab22d1456479c2ebee05a5ef7ffc196740ec25b23cc01"
+  },
+  {
+    "path": "config/xaero/lib/client.cfg",
+    "sizeBytes": 26,
+    "sha256": "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+  },
+  {
+    "path": "config/xaero/lib/common.cfg",
+    "sizeBytes": 236,
+    "sha256": "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+  },
+  {
+    "path": "config/xaero/lib/profiles/default.cfg",
+    "sizeBytes": 121,
+    "sha256": "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+  },
+  {
+    "path": "config/xaero/lib/server_profiles/default.cfg",
+    "sizeBytes": 75,
+    "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+  },
+  {
+    "path": "config/xaero/minimap/client.cfg",
+    "sizeBytes": 235,
+    "sha256": "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
+  },
+  {
+    "path": "config/xaero/minimap/common.cfg",
+    "sizeBytes": 147,
+    "sha256": "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+  },
+  {
+    "path": "config/xaero/minimap/default_radar_categories_client.json",
+    "sizeBytes": 5531,
+    "sha256": "8ec85ecdff2a7b60389a80cbffa420876fcf83b3a72120e3564076da50dc3fca"
+  },
+  {
+    "path": "config/xaero/minimap/default_radar_categories_server.json",
+    "sizeBytes": 4597,
+    "sha256": "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+  },
+  {
+    "path": "config/xaero/minimap/profiles/default.cfg",
+    "sizeBytes": 3825,
+    "sha256": "f1ff62b22cfc97486d00e8bd3367a3207f0a8da235e7b365c5aa2a54e3f8dc25"
+  },
+  {
+    "path": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+    "sizeBytes": 684,
+    "sha256": "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
+  },
+  {
+    "path": "config/xaero/minimap/server_profiles/default.cfg",
+    "sizeBytes": 75,
+    "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+  },
+  {
+    "path": "config/xaero/world-map/client.cfg",
+    "sizeBytes": 521,
+    "sha256": "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
+  },
+  {
+    "path": "config/xaero/world-map/common.cfg",
+    "sizeBytes": 141,
+    "sha256": "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+  },
+  {
+    "path": "config/xaero/world-map/profiles/default.cfg",
+    "sizeBytes": 1619,
+    "sha256": "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
+  },
+  {
+    "path": "config/xaero/world-map/server_profiles/default.cfg",
+    "sizeBytes": 75,
+    "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+  },
+  {
+    "path": "config/xaerohud.txt",
+    "sizeBytes": 123,
+    "sha256": "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
+  },
+  {
+    "path": "config/xaeropatreon.txt",
+    "sizeBytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "config/zombieawareness/ClientConfig.toml",
+    "sizeBytes": 111,
+    "sha256": "159ca0c651a10c34dc82f6b8ab4f9f07785a8ec3ca7a3a9330f21fcce439fc91"
+  },
+  {
+    "path": "config/zombieawareness/Features.toml",
+    "sizeBytes": 1605,
+    "sha256": "3f4938ff5d04ba142ae2a40f54cc85ac003077f4dfbb101db67857a03fde060e"
+  },
+  {
+    "path": "config/zombieawareness/General.toml",
+    "sizeBytes": 3059,
+    "sha256": "07725145b9998ab503bcbf1a4d66e9777a388302370cbe5483273da715a6a394"
+  },
+  {
+    "path": "config/zombieawareness/MobLists.toml",
+    "sizeBytes": 5631,
+    "sha256": "9394acc41128b34fa69099fab24df471e7948606a0fc34be78fa300e3ea99ff4"
+  },
+  {
+    "path": "config/zombieawareness/PlayerRulesAndLists.toml",
+    "sizeBytes": 412,
+    "sha256": "e766740f523b7da0d0cdc9db47f6e69c16489509c6b5e1eee63742c295f5f508"
+  },
+  {
+    "path": "launcher/controls-preset.txt",
+    "sizeBytes": 6746,
+    "sha256": "9bb94baefe32eb3847b4dd6df7325832ff1f8eb742fb2c20477064f2fbfe8ce2"
+  },
+  {
+    "path": "launcher/jvm-args.txt",
+    "sizeBytes": 111,
+    "sha256": "6d1dd3ea430f376463bda0836f9b2cdcb5ee6d032c17b1fdf9100b647d5323d2"
+  },
+  {
+    "path": "launcher/options-default.txt",
+    "sizeBytes": 28,
+    "sha256": "76ce5d1c4d77dca3b7725d6b2078e68e0e58f9c8c6a1c158dee44e5057d89a2e"
+  },
+  {
+    "path": "launcher/pack-owned.txt",
+    "sizeBytes": 74,
+    "sha256": "6157be94a8289c8638cff19b3428ad3c634b25ca744080ccd210b71a3dbd3ed1"
+  },
+  {
+    "path": "mods/AgeOfWeapons - Reforged v.1.3.2c.jar",
+    "sizeBytes": 2857829,
+    "sha256": "7cdd3830e40d4d7f5a2fb19dbad26097f49e1daebc67c55cad4acbb15fc50a1c"
+  },
+  {
+    "path": "mods/AI-Improvements-1.20-0.5.2.jar",
+    "sizeBytes": 29553,
+    "sha256": "575a4a8e00f982c064d54bb3e73e5cda2d14414de054a471a3daf3f58bdf560a"
+  },
+  {
+    "path": "mods/alexscaves-2.0.2.jar",
+    "sizeBytes": 74871657,
+    "sha256": "131e205ce3eed384d701b336d8a0d4a671108ed56b6eff6014f0e407db2997f0"
+  },
+  {
+    "path": "mods/alexsmobs-1.22.9.jar",
+    "sizeBytes": 26350793,
+    "sha256": "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c"
+  },
+  {
+    "path": "mods/amendments-1.20-2.2.6.jar",
+    "sizeBytes": 1315525,
+    "sha256": "46c7e1276bc77a0843267a6aeee381af61f16bedc7949447fff49eeb7aeb7917"
+  },
+  {
+    "path": "mods/Apotheosis-1.20.1-7.4.8.jar",
+    "sizeBytes": 2803994,
+    "sha256": "5ed8c17cf62837bb649d1054e3e4fe93c4d9bdec98fe9f332e2637a260da30da"
+  },
+  {
+    "path": "mods/ApothicAttributes-1.20.1-1.3.7.jar",
+    "sizeBytes": 227511,
+    "sha256": "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a"
+  },
+  {
+    "path": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
+    "sizeBytes": 47428,
+    "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426"
+  },
+  {
+    "path": "mods/Aquaculture-1.20.1-2.5.7.jar",
+    "sizeBytes": 601839,
+    "sha256": "4c96cf0dd3363a8e15f9ef6b6bfc00ac7d4791e8e9eeebe19b8092c59e800f8f"
+  },
+  {
+    "path": "mods/aquaculturedelight-1.1.1-forge-1.20.1.jar",
+    "sizeBytes": 225149,
+    "sha256": "eae5e753536614fbcf968f3f11cae54779d07e8547199ea5800dbb17617bfeee"
+  },
+  {
+    "path": "mods/architectury-9.2.14-forge.jar",
+    "sizeBytes": 580602,
+    "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+  },
+  {
+    "path": "mods/baguettelib-1.20.1-Forge-1.1.6.jar",
+    "sizeBytes": 31898,
+    "sha256": "2e61c531121902499b558aa22b9860a5a1d7aaa26f9b5ea727d8a758d808470f"
+  },
+  {
+    "path": "mods/Better_Dogs_X_Doggy_Talents_Next_v1.2.2 [Forge] - [1.20-1.20.1].jar",
+    "sizeBytes": 857588,
+    "sha256": "f2d880b56586ef64f8acc00513365b2ed8bc3976987b93f6aa7c4b2a4eb78882"
+  },
+  {
+    "path": "mods/bettercombat-forge-1.9.0+1.20.1.jar",
+    "sizeBytes": 1054339,
+    "sha256": "49c69dccf2c641246b4e3deca81ebac21f0ee119e81fc713b838b8e33569eea1"
+  },
+  {
+    "path": "mods/BiomesOPlenty-1.20.1-18.0.0.592.jar",
+    "sizeBytes": 21800460,
+    "sha256": "c587b49931e62f89c2673936a5e7269c6daabb713dbcc30813cb0f76da37e01d"
+  },
+  {
+    "path": "mods/blueprint-1.20.1-7.1.4.jar",
+    "sizeBytes": 1165189,
+    "sha256": "41152bfac14637edbf3dd868e92c19a48c6c0a25513a2ecdada2366593c883c0"
+  },
+  {
+    "path": "mods/caelus-forge-3.2.0+1.20.1.jar",
+    "sizeBytes": 40125,
+    "sha256": "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368"
+  },
+  {
+    "path": "mods/callablehorses-1.20.1-1.3.0.1.jar",
+    "sizeBytes": 137704,
+    "sha256": "7f28c7d5255292c08cdf200295fd5c92689a5009a056e7a47c255e97d9de520b"
+  },
+  {
+    "path": "mods/Chunky-1.3.146.jar",
+    "sizeBytes": 341451,
+    "sha256": "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141"
+  },
+  {
+    "path": "mods/citadel-2.6.3-1.20.1.jar",
+    "sizeBytes": 3185275,
+    "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce"
+  },
+  {
+    "path": "mods/cloth-config-11.1.136-forge.jar",
+    "sizeBytes": 1181413,
+    "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2"
+  },
+  {
+    "path": "mods/collective-1.20.1-8.39.jar",
+    "sizeBytes": 745947,
+    "sha256": "594bc5d40f2a3fec1ad95732524f65e01a27ac2abeb9d59889cd9f01fd8db6cb"
+  },
+  {
+    "path": "mods/Compat_AlexsMobs-Naturalist.jar",
+    "sizeBytes": 107423,
+    "sha256": "9e821f389effb3f32421985aeaab20905a6802e46ec92062a34848fa6419b67d"
+  },
+  {
+    "path": "mods/configured-forge-1.20.1-2.2.3.jar",
+    "sizeBytes": 418929,
+    "sha256": "05dceddd57825f911135c929504ef320b75953d05e7dc918dba58a0574e5315f"
+  },
+  {
+    "path": "mods/constantmusic-forge-1.0.6+mc1.20.2.jar",
+    "sizeBytes": 789461,
+    "sha256": "8d5a553f77b5d1ffe139fe43a7a7c7bf8239bb4d879da45c2118165c73624b57"
+  },
+  {
+    "path": "mods/coroutil-forge-1.20.1-1.3.7.jar",
+    "sizeBytes": 64187,
+    "sha256": "11448808a42c17425cf2ea39701841008683d6ad6e2838a34eef0253251a870f"
+  },
+  {
+    "path": "mods/cristellib-1.1.6-forge.jar",
+    "sizeBytes": 431318,
+    "sha256": "3856ad565ea45d6189452d813e2f021b365b686d3b1adae5f747c56a1e535d9f"
+  },
+  {
+    "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+    "sizeBytes": 398066,
+    "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
+  },
+  {
+    "path": "mods/darkquesting-forge-1.20.1-1.1.7b.jar",
+    "sizeBytes": 98447,
+    "sha256": "841571c554b1fbae0d50fabefc0a2ec03d13c2cd5fee4b629f36cfff82c7b141"
+  },
+  {
+    "path": "mods/DoggyTalentsNext-1.20.1-1.19.1.jar",
+    "sizeBytes": 11306320,
+    "sha256": "4e4e0aeee636906dba48b0055cb44ec591308180f9bc509c9040b278a815cb96"
+  },
+  {
+    "path": "mods/DragN_Bettas-1.20.1-1.3.jar",
+    "sizeBytes": 943029,
+    "sha256": "ad1fe4cfdc5423cd2d709e7e1368bba0859fe8f527f1dc1c4193b15abddc92be"
+  },
+  {
+    "path": "mods/DungeonsArise-1.20.x-2.1.58-release.jar",
+    "sizeBytes": 8762342,
+    "sha256": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90"
+  },
+  {
+    "path": "mods/ecologics-forge-1.20.1-2.2.7.jar",
+    "sizeBytes": 1865435,
+    "sha256": "1d9f7d1f460c1550fc67687c71881f567e6e0f66bb852156e44580e880fe97f6"
+  },
+  {
+    "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+    "sizeBytes": 1320675,
+    "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
+  },
+  {
+    "path": "mods/farmerd_naturalist_compat-0.3-1.20.1.jar",
+    "sizeBytes": 54601,
+    "sha256": "73dfc3d87426f0373530faf0cd20fd4da90bd7ba290ed7d89fac1062af25f1ee"
+  },
+  {
+    "path": "mods/FarmersDelight-1.20.1-1.3.3.jar",
+    "sizeBytes": 3311381,
+    "sha256": "a287d9fc0315c1958d0582c4585468e3c0b9f7dbbff54898189068f3c96c01dd"
+  },
+  {
+    "path": "mods/farmersrespite-1.20.1-2.1.2.jar",
+    "sizeBytes": 537307,
+    "sha256": "21c15ef71f66684cbd94080e04649741bdf2b2ea6a6d542783e8961365d090bb"
+  },
+  {
+    "path": "mods/FarmersStructures-1.0.4-1.20.jar",
+    "sizeBytes": 425995,
+    "sha256": "f2b928394535398a609ec91858fbc63d2233fa957db83fda3372eefa645d02df"
+  },
+  {
+    "path": "mods/faunify-forge-1.20.1-1.3.3.jar",
+    "sizeBytes": 5508923,
+    "sha256": "65e908c6c0aacb0178e949517c0b15ab951e738b0679d708aca13111e17d6246"
+  },
+  {
+    "path": "mods/ferritecore-6.0.1-forge.jar",
+    "sizeBytes": 123034,
+    "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+  },
+  {
+    "path": "mods/framework-forge-1.20.1-0.8.0.jar",
+    "sizeBytes": 383868,
+    "sha256": "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0"
+  },
+  {
+    "path": "mods/furniture_mod_tools_refurbished-1.0.1-forge-1.20.1.jar",
+    "sizeBytes": 231598,
+    "sha256": "fd5484beed0481f82757f6185f9762f11160f8fb062506a31cada69f8bc691e3"
+  },
+  {
+    "path": "mods/GalesBugcatching_0.0.2_Forge_1.20.1.jar",
+    "sizeBytes": 226528,
+    "sha256": "5d0e09efaf7257de76eb221b4d4e672a1b57c324a081155977a9cbbe6870a8be"
+  },
+  {
+    "path": "mods/geckolib-forge-1.20.1-4.8.4.jar",
+    "sizeBytes": 1038209,
+    "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747"
+  },
+  {
+    "path": "mods/GlitchCore-forge-1.20.1-0.0.1.1.jar",
+    "sizeBytes": 87550,
+    "sha256": "e42a8b513da08a910c133caeafad9fc2fcc22fdaaa2eb3e2516e9112a5a0db61"
+  },
+  {
+    "path": "mods/gravestone-forge-1.20.1-1.0.35.jar",
+    "sizeBytes": 317181,
+    "sha256": "3d31bd224bc1f9055c502cf675416ae8046dbc15bf2db6627e26a032da437e85"
+  },
+  {
+    "path": "mods/gravestonecurioscompat-1.20.x-Forge-3.0.0.jar",
+    "sizeBytes": 12430,
+    "sha256": "8a31efb5ae9a899c6dffd97e5988a9b93c6171aa79ff17d6a558665750eca2ca"
+  },
+  {
+    "path": "mods/GuardRibbits-1.20.1-Forge-1.0.7.jar",
+    "sizeBytes": 45714,
+    "sha256": "04d1dd24d82ce5a09139fd5568383616b9f3bbc43742d820b077f39c5634def2"
+  },
+  {
+    "path": "mods/hamsters-forge-1.0.3-1.20.1.jar",
+    "sizeBytes": 439448,
+    "sha256": "68a81007153fa97e8986306a2e358fcaa8a240d2fe8f30d361acfc43f8f7c51f"
+  },
+  {
+    "path": "mods/incubation-1.20.1-4.0.4.jar",
+    "sizeBytes": 482946,
+    "sha256": "1fd211be85e00b8aadd5ac07f99d5e3d7b70e1d1fe411ac49a268ee89526d8dc"
+  },
+  {
+    "path": "mods/inhabitants-1.2.0.jar",
+    "sizeBytes": 4456341,
+    "sha256": "fc41995f1efc2dbf0d71a9f462bc77d1cc0396a6dc9e0fd9aa39e381e56e480c"
+  },
+  {
+    "path": "mods/inventoryhud.forge.1.20.1-3.4.26.jar",
+    "sizeBytes": 238088,
+    "sha256": "01d9a2d1e26fffff78eb47f3e4837189e7567dde849810b1bf6d278520c1e971"
+  },
+  {
+    "path": "mods/InventoryProfilesNext-forge-1.20-1.10.20.jar",
+    "sizeBytes": 1457354,
+    "sha256": "2f664f23ed031f6cfacce01b0461c450e2248435936cb6b7e2e0463c6ec56343"
+  },
+  {
+    "path": "mods/Jade-1.20.1-Forge-11.13.3.jar",
+    "sizeBytes": 553487,
+    "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4"
+  },
+  {
+    "path": "mods/JadeAddons-1.20.1-Forge-5.5.1.jar",
+    "sizeBytes": 91754,
+    "sha256": "faf39cd0326e5127004be0b0c96ba7d52fa40cf9c7f85854bd47e3ebfc402f4c"
+  },
+  {
+    "path": "mods/jei-1.20.1-forge-15.20.0.112.jar",
+    "sizeBytes": 1385600,
+    "sha256": "2d3a86f503dbde51afa5142951525c37e227016ce8d9e7dfd10bbdd9233f0204"
+  },
+  {
+    "path": "mods/kotlinforforge-4.12.0-all.jar",
+    "sizeBytes": 7442998,
+    "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae"
+  },
+  {
+    "path": "mods/largemeals-1.20.1-1.3.0.jar",
+    "sizeBytes": 77128,
+    "sha256": "50c8eb0f04b590861df7a3eea1f57f35fd0d823c7a325aff8b9af813b5756c4b"
+  },
+  {
+    "path": "mods/libIPN-forge-1.20-4.0.2.jar",
+    "sizeBytes": 693301,
+    "sha256": "cb96fa15eddc74c243677f7f5b6e3ecaa87bb33f4854ae0353646f304058add6"
+  },
+  {
+    "path": "mods/lithostitched-forge-1.20.1-1.4.11.jar",
+    "sizeBytes": 476347,
+    "sha256": "c19a5a36c0e6cb3782cf7ca5b9648fb1bce5fc41fd737bed423a1f4971bccf75"
+  },
+  {
+    "path": "mods/Luminous Beasts V1.2.7 - Forge 1.20.1.jar",
+    "sizeBytes": 29468377,
+    "sha256": "dd27bea022dab3aca47011819e17e6252315c1c8b1c5bb5d969481f0470d34b3"
+  },
+  {
+    "path": "mods/modernfix-forge-5.27.77+mc1.20.1.jar",
+    "sizeBytes": 1001858,
+    "sha256": "d4be9281c569eb761a5764a27c7733e6cb6a34adaff5392b711edf09bba32636"
+  },
+  {
+    "path": "mods/moonlight-1.20-2.16.34-forge.jar",
+    "sizeBytes": 1419416,
+    "sha256": "007c05ae799417ca7aa26669c5d97be9dface5b6fc27aca4ca8031cafe4ddd6e"
+  },
+  {
+    "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+    "sizeBytes": 76237,
+    "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08"
+  },
+  {
+    "path": "mods/naturalist-5.0pre2+forge-1.20.1.jar",
+    "sizeBytes": 3793857,
+    "sha256": "2bdf7df54d5d0287016aa0f4228e426be74ce83a4ef30c7107d3010056a1d4d2"
+  },
+  {
+    "path": "mods/notenoughanimations-forge-1.12.4-mc1.20.1.jar",
+    "sizeBytes": 1944068,
+    "sha256": "510537a4149e3e838077750dd94906e582195eb55200344077218bddddd688c7"
+  },
+  {
+    "path": "mods/oceansdelight-1.0.2-1.20.jar",
+    "sizeBytes": 90353,
+    "sha256": "ea6ae6bd1459046b7d7fd2c515a80b6966ff2c629bdf22d6298f0a73432b932d"
+  },
+  {
+    "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+    "sizeBytes": 2851119,
+    "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
+  },
+  {
+    "path": "mods/Patchouli-1.20.1-85-FORGE.jar",
+    "sizeBytes": 642732,
+    "sha256": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5"
+  },
+  {
+    "path": "mods/Placebo-1.20.1-8.6.3.jar",
+    "sizeBytes": 282474,
+    "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571"
+  },
+  {
+    "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+    "sizeBytes": 181437,
+    "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691"
+  },
+  {
+    "path": "mods/polymorph-forge-0.49.10+1.20.1.jar",
+    "sizeBytes": 299601,
+    "sha256": "cbe63a0a1cb6ae8dbc0e29bb96d149a137cd4e714b295fa49d230994091d157f"
+  },
+  {
+    "path": "mods/Pretty Rain-1.20.1-Forge-1.1.3.jar",
+    "sizeBytes": 601125,
+    "sha256": "4d61ef6e1d1b4a3fb4acfc876fe0cfe14d56afe2097f952332c8c23838096ddf"
+  },
+  {
+    "path": "mods/refurbished_furniture-forge-1.20.1-1.0.20.jar",
+    "sizeBytes": 6689588,
+    "sha256": "480546202aa21fa07e6b1571f3e3263e5690e9804afb7c35984642bcf473bc6e"
+  },
+  {
+    "path": "mods/RegionsUnexploredForge-0.5.6+1.20.1.jar",
+    "sizeBytes": 5726781,
+    "sha256": "5ba96a83d12c0e2eb3b22c0fa11262ff6d49ba8d2ebd03e1c59ab47ea7dcc2c6"
+  },
+  {
+    "path": "mods/Ribbits-1.20.1-Forge-3.0.5.jar",
+    "sizeBytes": 2223589,
+    "sha256": "e04aa665df7e96844fe8833f29cc343feefac8ad7b949399d7b4a60475123e2b"
+  },
+  {
+    "path": "mods/rustic_engineer-1.1.4-forge-1.20.1.jar",
+    "sizeBytes": 1726320,
+    "sha256": "bd8034b3135c87d26ab3477d4231f9fbd64a747574f2427611052eefe23b26df"
+  },
+  {
+    "path": "mods/skinlayers3d-forge-1.11.2-mc1.20.1.jar",
+    "sizeBytes": 2168901,
+    "sha256": "2d35eff3e2642e8a6f7fb4cc7461211699ee2e32b9644e0d3b3bd6ba1574551c"
+  },
+  {
+    "path": "mods/spiceoflife_classic-forge-2.11.jar",
+    "sizeBytes": 114928,
+    "sha256": "9341cf0da09ec4d4fd92c03c99565820baed6cfc35dd7b8c92f115b16635cd45"
+  },
+  {
+    "path": "mods/supplementaries-1.20-3.1.43-forge.jar",
+    "sizeBytes": 13667742,
+    "sha256": "6132fc23a2fe1da0ca57439b35526ee9a1a8d898397ff8e61b2d08fb951cdf6a"
+  },
+  {
+    "path": "mods/tectonic-3.0.17-forge-1.20.1.jar",
+    "sizeBytes": 322575,
+    "sha256": "c6de479b27cf090510de3f029918afc9fe17226981bd703e0002f7a25f4d8969"
+  },
+  {
+    "path": "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar",
+    "sizeBytes": 107532,
+    "sha256": "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1"
+  },
+  {
+    "path": "mods/tf_dnv-1.2.3.jar",
+    "sizeBytes": 257178,
+    "sha256": "f6c4780c214c098a20b5d666f8ef0b8d6e92fa67a36f68f8259de1d9a12ed6f8"
+  },
+  {
+    "path": "mods/The_Graveyard_3.1_(FORGE)_for_1.20.1.jar",
+    "sizeBytes": 10298153,
+    "sha256": "f26aace5460890b9a46094586530708517b58fc1e8752055882fd4f03912f07d"
+  },
+  {
+    "path": "mods/travelersbackpack-forge-1.20.1-9.1.56.jar",
+    "sizeBytes": 1413418,
+    "sha256": "04e7b39179e95f1a69107a07a63d7bce52243149edffa3b03cfe6eb23503579e"
+  },
+  {
+    "path": "mods/treeharvester-1.20.1-9.1.jar",
+    "sizeBytes": 82743,
+    "sha256": "97632ffc055a41970ad3d3390ea726d6629636abe7c07321a0eb94cfea21d186"
+  },
+  {
+    "path": "mods/twilightforest-1.20.1-4.3.2508-universal.jar",
+    "sizeBytes": 23332091,
+    "sha256": "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778"
+  },
+  {
+    "path": "mods/useful_ribbits-1.0.2-forge-1.20.1.jar",
+    "sizeBytes": 416439,
+    "sha256": "2b56007a985b162477113bb2ea1776d9ce2ce602886ea21a88d8b2500d2ded5d"
+  },
+  {
+    "path": "mods/vminus-3.3.2.jar",
+    "sizeBytes": 1221242,
+    "sha256": "9028afdfcc0de38167e484db87c0a899dc97a70ae7f81b5ec9d2b5fd86519c5a"
+  },
+  {
+    "path": "mods/whisperwoods-1.20.1-2.1.2-forge.jar",
+    "sizeBytes": 1240454,
+    "sha256": "211f99245543494e063ce64a8d4f964a0999df6adb53304d259d97413406358c"
+  },
+  {
+    "path": "mods/xaerominimap-forge-1.20.1-26.4.2.jar",
+    "sizeBytes": 2195245,
+    "sha256": "8143f332ed20a61a518692b42c793e021b6bd2d0d9d61cf3938fb9cfa07eb59c"
+  },
+  {
+    "path": "mods/xaeroworldmap-forge-1.20.1-1.45.0.jar",
+    "sizeBytes": 1424881,
+    "sha256": "747e2f3c203f8c294887fe400184ad48c02df008e1d69ad7f7d01809853a7ba2"
+  },
+  {
+    "path": "mods/YungsApi-1.20-Forge-4.0.6.jar",
+    "sizeBytes": 370524,
+    "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1"
+  },
+  {
+    "path": "mods/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+    "sizeBytes": 792381,
+    "sha256": "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5"
+  },
+  {
+    "path": "mods/YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+    "sizeBytes": 806652,
+    "sha256": "728c0a807742356887edf7d4f736b3870b7c84007ec9c495c27da1dc0b61078d"
+  },
+  {
+    "path": "mods/zombieawareness-1.20.1-1.13.1.jar",
+    "sizeBytes": 291139,
+    "sha256": "4f5104f7d29e1d065364d2483885f3751da2bef09a734cead2fce81c82c46586"
+  },
+  {
+    "path": "portable-pack.json",
+    "sizeBytes": 188,
+    "sha256": "776044931259cd918db0493a4b3baed95770fdb627faf79e251bc4be9c487505"
+  },
+  {
+    "path": "resourcepacks/BDxDTN.zip",
+    "sizeBytes": 522144,
+    "sha256": "5c647ed9712bce7f7db3e31d59d1af1df3e16ce390dcefd8b96baca7cd7cc4ea"
+  },
+  {
+    "path": "resourcepacks/Better_Dogs_V0.41.zip",
+    "sizeBytes": 11447859,
+    "sha256": "27f19f08cd13a42786722dc18b0a14aaf83411b9a3e4efa51f3f92caa3bb3523"
+  },
+  {
+    "path": "resourcepacks/Better_Farm_Animals_v0.08.zip",
+    "sizeBytes": 732475,
+    "sha256": "24a100e291fc748257ed53f018972f1fc9f489c5e18ecfe0a5563bfd45d08fcb"
+  },
+  {
+    "path": "resourcepacks/Realistic Mobs - 6.0.zip",
+    "sizeBytes": 477599,
+    "sha256": "23a6f7dc0950d3a23f5c6fad2a9d2d66431b168e6cd9edd7bb5640bd238830ed"
+  },
+  {
+    "path": "resourcepacks/RTF_v.2.8.4_1.20.x.zip",
+    "sizeBytes": 1505685,
+    "sha256": "fee98ce0d181d22ec9ab665092f6a7b0899a6d12d57893dda41e76eab097929e"
+  },
+  {
+    "path": "resourcepacks/Xaeros Naturalist Icons - 1.20.1.zip",
+    "sizeBytes": 610992,
+    "sha256": "5375adaf7224a278cd89d34e74faae61a057b2ec5431d229740bb9e4a61c9add"
+  },
+  {
+    "path": "shaderpacks/BSL_v8.4.zip",
+    "sizeBytes": 1105442,
+    "sha256": "f57821c6f0d744ca72b41d3ad9762452e53d5b0eb3a888c0636ad29b7d0d1548"
+  },
+  {
+    "path": "shaderpacks/ComplementaryReimagined_r5.8.1.zip",
+    "sizeBytes": 546925,
+    "sha256": "3f1cd389e717b2e62f58edff222059b9c60de71b14bb49b517eb58318ce35b15"
+  },
+  {
+    "path": "shaderpacks/ComplementaryUnbound_r5.8.1.zip",
+    "sizeBytes": 546928,
+    "sha256": "bb89b1fc54687d4147a837fb2e3c3f7261a13bee51819761e9b6a91cb7915965"
+  },
+  {
+    "path": "shaderpacks/EclipseShaders.zip",
+    "sizeBytes": 153587,
+    "sha256": "de2326c6ba11f592cc50c925dee3b021950725a10b66797865aa2dc5c856d2c5"
+  },
+  {
+    "path": "shaderpacks/photon_v1.3b.zip",
+    "sizeBytes": 3800987,
+    "sha256": "120897768eaa8cb1f14a3e98f88dff009ae3204ee3b96904a4fe8586edfc1ead"
+  },
+  {
+    "path": "shaderpacks/Solas Shader V3.7b.zip",
+    "sizeBytes": 1252311,
+    "sha256": "b7dfe4c7353d677a92cc4c86b87bc0633f1014305d927ca6a482c303427bf825"
+  },
+  {
+    "path": "shaderpacks/UShader_v2.2.zip",
+    "sizeBytes": 1160247,
+    "sha256": "89afb9c0a7ad56810b01c4113a24443f312fd614647031c5ab01c6e6dc975419"
+  }
+]
